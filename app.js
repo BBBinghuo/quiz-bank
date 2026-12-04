@@ -412,8 +412,11 @@ function parseQuizHTML(html, filename) {
       q = { type: 'fill', text, hint, options: {} };
       if (inputs.length > 1) q.blanks = inputs.length;
     } else {
-      const qt = $('p.question-text', block) || $('.question-text', block);
-      const text = cleanText((qt?.textContent || '').replace(/^\s*\S{0,8}?\s*\d+\s*[.．、]\s*/, ''));
+      // 題目文字：選項以外的全部內容。題目那一行後面常接著 <pre>（矩陣大小、雜湊方法、虛擬碼），
+      // 只取 p.question-text 會把它丟掉，變成好幾題文字一模一樣，也和成績頁的題目對不上
+      const box = block.cloneNode(true);
+      $$('.options, label, input', box).forEach(n => n.remove());
+      const text = tidy(domText(box)).replace(/ +\n/g, '\n').replace(/^\s*\S{0,8}?\s*\d+\s*[.．、]\s*/, '');
       const options = {};
       const display = [];
       $$('label', block).forEach((lab, idx) => {
@@ -994,6 +997,13 @@ async function handleFiles(files) {
         item.status = 'exists';
         item.dbId = exist.id;
         item.display = remapDisplay(item, exist);
+        // 舊版匯入少了題目後面的 <pre>：這次的題目是舊題目的延伸，就補上完整題目
+        const oldK = normQ(exist.text), newK = normQ(item.text);
+        if (newK.length > oldK.length && newK.startsWith(oldK)) {
+          DB.questions[exist.id] = { ...exist, text: item.text, updatedAt: now };
+          item.repaired = true;
+          changed = true;
+        }
       } else {
         item.status = 'new';
         item.dbId = freeId(item, subject);
@@ -1159,6 +1169,7 @@ function renderImport() {
         return cardHTML(tmp, { cls: 'new', display: it.display, prefix, extraTags: tag, readonly: true, refs });
       }
       let tag = it.status === 'new' ? `<span class="tag warn">${it.variant ? '新選項版本' : '新加入'}</span>` : '<span class="tag ok">題庫已有</span>';
+      if (it.repaired) tag += '<span class="tag ok">已補上完整題目</span>';
       if (it.autoFilled) tag += '<span class="tag ok">已用文字題庫補上解答</span>';
       const refs = hasAnswer(q) ? [] : refsFor(q, it.display);
       return cardHTML(q, { cls: hasAnswer(q) ? 'known' : 'new', display: it.display, prefix, extraTags: tag, refs, moveable: true });
