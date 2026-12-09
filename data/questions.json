@@ -9251,6 +9251,1550 @@
    "createdAt": "2026-11-25T05:15:07.505Z",
    "updatedAt": "2026-11-25T05:21:17.309Z"
   },
+  "2054": {
+   "id": "2054",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Where must a program be brought from disk to be run?",
+   "hint": "",
+   "options": {
+    "A": "Registers",
+    "C": "Main Memory",
+    "D": "Auxiliary Memory",
+    "B": "Cache"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2055": {
+   "id": "2055",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪個硬體單元用於將邏輯地址轉換為物理地址？",
+   "hint": "",
+   "options": {
+    "A": "CPU (Central Processing Unit)",
+    "C": "MMU (Memory Management Unit)",
+    "D": "ALU (Arithmetic Logic Unit)",
+    "B": "FPU (Floating Point Unit)"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2056": {
+   "id": "2056",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "如果地址綁定在編譯時發生，則程式碼將生成為什麼類型？",
+   "hint": "",
+   "options": {
+    "C": "動態程式碼 (Dynamic Code)",
+    "B": "絕對程式碼 (Absolute Code)",
+    "D": "虛擬程式碼 (Virtual Code)",
+    "A": "可重定位程式碼 (Relocatable Code)"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2057": {
+   "id": "2057",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "The two registers used to define the range of legal addresses a program may access are:",
+   "hint": "",
+   "options": {
+    "B": "Base and Limit Register",
+    "A": "Index and Stack Pointer",
+    "C": "PC and Instruction Register",
+    "D": "Page and Segment Register"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2058": {
+   "id": "2058",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪個機制允許常式在被呼叫時才載入，以提高記憶體利用率？",
+   "hint": "",
+   "options": {
+    "C": "靜態連結 (Static Linking)",
+    "B": "動態載入 (Dynamic Loading)",
+    "A": "靜態載入 (Static Loading)",
+    "D": "絕對載入 (Absolute Loading)"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2059": {
+   "id": "2059",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "中等",
+   "type": "single",
+   "text": "交換 (Swapping) 機制中，主記憶體中的程序會被移到哪個儲存設備？",
+   "hint": "",
+   "options": {
+    "A": "快取 (Cache)",
+    "C": "暫存器 (Registers)",
+    "B": "後備儲存 (Backing Store)",
+    "D": "輔助記憶體 (Auxiliary Memory)"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:40:34.385Z",
+   "updatedAt": "2026-12-09T05:40:34.440Z"
+  },
+  "2060": {
+   "id": "2060",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "外部碎片 是哪種記憶體分配技術的主要缺點？",
+   "hint": "",
+   "options": {
+    "C": "倒置頁表 (Inverted Page Table)",
+    "B": "連續記憶體分配 (Contiguous Allocation)",
+    "A": "分頁 (Paging)",
+    "D": "雜湊頁表 (Hashed Page Table)"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2061": {
+   "id": "2061",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "In paging, physical memory is divided into fixed-size blocks called:",
+   "hint": "",
+   "options": {
+    "B": "Segments",
+    "D": "Sectors",
+    "A": "Pages",
+    "C": "Frames"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2062": {
+   "id": "2062",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "在分頁中，邏輯地址的哪個部分用於作為頁表的索引？",
+   "hint": "",
+   "options": {
+    "C": "頁號 (Page Number)",
+    "A": "分頁號 (Frame Number)",
+    "D": "基底地址 (Base Address)",
+    "B": "頁偏移量 (Page Offset)"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2063": {
+   "id": "2063",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "中等",
+   "type": "single",
+   "text": "轉譯後備緩衝區 (TLB) 的主要用途是？",
+   "hint": "",
+   "options": {
+    "A": "儲存完整頁表",
+    "D": "決定分頁大小",
+    "B": "快取最近使用的頁表條目",
+    "C": "進行交換操作"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:40:34.385Z",
+   "updatedAt": "2026-12-09T05:40:34.440Z"
+  },
+  "2064": {
+   "id": "2064",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "在分頁中，當分配給程序的一塊記憶體大於所需時，造成的浪費稱為？",
+   "hint": "",
+   "options": {
+    "C": "內部碎片 (Internal Fragmentation)",
+    "A": "外部碎片 (External Fragmentation)",
+    "B": "記憶體流失 (Memory Leakage)",
+    "D": "堆疊溢位 (Stack Overflow)"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2065": {
+   "id": "2065",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪個頁表結構在整個系統中只有一個頁表，且每個條目對應一個物理幀？",
+   "hint": "",
+   "options": {
+    "B": "雜湊頁表 (Hashed Page Table)",
+    "C": "倒置頁表 (Inverted Page Table)",
+    "A": "分層分頁 (Hierarchical Paging)",
+    "D": "二級頁表 (Two-level Page Table)"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2066": {
+   "id": "2066",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "In Segmentation memory management, which two parts compose the program's logical address?",
+   "hint": "",
+   "options": {
+    "C": "Segment & Offset",
+    "B": "Page & Offset",
+    "A": "Frame & Offset",
+    "D": "Base & Limit"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2067": {
+   "id": "2067",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "用於替換動態連結常式的代碼片段被稱為？",
+   "hint": "",
+   "options": {
+    "C": "Block",
+    "A": "Frame",
+    "D": "Buffer",
+    "B": "Stub"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2068": {
+   "id": "2068",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "簡單",
+   "type": "single",
+   "text": "如果程序在執行時可以被移動，那麼地址綁定必須在哪個時間發生？",
+   "hint": "",
+   "options": {
+    "D": "執行時間 (Execution Time)",
+    "C": "連結時間 (Linking Time)",
+    "B": "載入時間 (Load Time)",
+    "A": "編譯時間 (Compile Time)"
+   },
+   "answer": [
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:48:10.737Z",
+   "updatedAt": "2026-12-09T05:48:10.788Z"
+  },
+  "2069": {
+   "id": "2069",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪個記憶體管理技術將程式視為一組邏輯單元？",
+   "hint": "",
+   "options": {
+    "D": "交換 (Swapping)",
+    "A": "分頁 (Paging)",
+    "B": "連續分配 (Contiguous Allocation)",
+    "C": "分段 (Segmentation)"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:37:02.441Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "2070": {
+   "id": "2070",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Which register is used in contiguous memory allocation to mark the starting physical address of a program?",
+   "hint": "",
+   "options": {
+    "C": "Base Register",
+    "B": "Index Register",
+    "D": "Program Counter",
+    "A": "Limit Register"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2071": {
+   "id": "2071",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What is the primary purpose of the Valid/Invalid Bit in the page table in paging?",
+   "hint": "",
+   "options": {
+    "D": "I/O control",
+    "C": "Caching mechanism",
+    "B": "Memory protection",
+    "A": "Sharing mechanism"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:37:02.441Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "2072": {
+   "id": "2072",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "載入時間 (Load Time) 地址綁定通常需要編譯器產生哪種程式碼？",
+   "hint": "",
+   "options": {
+    "B": "可重定位程式碼 (Relocatable Code)",
+    "A": "絕對程式碼 (Absolute Code)",
+    "C": "虛擬程式碼 (Virtual Code)",
+    "D": "靜態程式碼 (Static Code)"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2073": {
+   "id": "2073",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What technology did Intel develop to extend the physical address space for 32-bit applications beyond 4GB?",
+   "hint": "",
+   "options": {
+    "B": "Address Binding",
+    "A": "Dynamic Loading",
+    "C": "Page Address Extension (PAE)",
+    "D": "Inverted Page Table"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2074": {
+   "id": "2074",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "In Hierarchical Paging, how is the page table itself treated?",
+   "hint": "",
+   "options": {
+    "D": "Stored in the backing store",
+    "C": "Paged",
+    "B": "Segmented",
+    "A": "Stored in the TLB"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2075": {
+   "id": "2075",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "簡單",
+   "type": "single",
+   "text": "Which memory allocation strategy leads to Internal Fragmentation?",
+   "hint": "",
+   "options": {
+    "D": "Swapping",
+    "A": "Paging",
+    "B": "Segmentation",
+    "C": "Dynamic Linking"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:44:13.761Z",
+   "updatedAt": "2026-12-09T05:44:13.812Z"
+  },
+  "2076": {
+   "id": "2076",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What typical page sizes are used in the ARM architecture?",
+   "hint": "",
+   "options": {
+    "B": "4KB and 16KB",
+    "C": "32KB and 64KB",
+    "A": "1KB and 2KB",
+    "D": "1MB and 2MB"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2077": {
+   "id": "2077",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪個是動態載入的主要優點？",
+   "hint": "",
+   "options": {
+    "B": "提高 I/O 速度",
+    "D": "消除外部碎片",
+    "C": "更好的記憶體利用率",
+    "A": "減少程式總體大小"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2078": {
+   "id": "2078",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "動態連結 中，將連結推遲到何時進行？",
+   "hint": "",
+   "options": {
+    "B": "載入時間 (Load Time)",
+    "C": "執行時間 (Execution Time)",
+    "A": "編譯時間 (Compile Time)",
+    "D": "啟動時間 (Startup Time)"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2079": {
+   "id": "2079",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "In memory protection, which conditions are jointly checked using the Base Register and Limit Register?",
+   "hint": "",
+   "options": {
+    "D": "Logical address < Base Register",
+    "C": "Logical address < Limit Register",
+    "B": "Logical address ≤ Limit Register",
+    "A": "Logical address ≥ 0"
+   },
+   "answer": [
+    "A",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2080": {
+   "id": "2080",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "What are the characteristics of Execution Time Address Binding?",
+   "hint": "",
+   "options": {
+    "A": "Code must be relocatable",
+    "D": "Generates absolute code",
+    "C": "Allows the process to be moved during execution",
+    "B": "Address translation is handled by the MMU"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2081": {
+   "id": "2081",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "交換 (Swapping) 機制的主要成本包括哪些？",
+   "hint": "",
+   "options": {
+    "A": "TLB 遺失的時間成本",
+    "C": "將程序從後備儲存傳輸到記憶體的時間",
+    "D": "上下文切換的時間開銷",
+    "B": "將程序從記憶體傳輸到後備儲存的時間"
+   },
+   "answer": [
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2082": {
+   "id": "2082",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "In contiguous memory allocation, which of the following are types of memory fragmentation?",
+   "hint": "",
+   "options": {
+    "A": "Logical Fragmentation",
+    "D": "Virtual Fragmentation",
+    "B": "Internal Fragmentation",
+    "C": "External Fragmentation"
+   },
+   "answer": [
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2083": {
+   "id": "2083",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "分頁 (Paging) 機制如何解決連續記憶體分配帶來的問題？",
+   "hint": "",
+   "options": {
+    "A": "消除外部碎片",
+    "B": "消除內部碎片",
+    "C": "允許程序在記憶體中不連續",
+    "D": "簡化記憶體保護"
+   },
+   "answer": [
+    "A",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2084": {
+   "id": "2084",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "分頁地址轉換中，頁表條目 (Page Table Entry) 通常包含哪些資訊？",
+   "hint": "",
+   "options": {
+    "C": "程序 ID (Process ID)",
+    "D": "保護位元 (Protection Bits)",
+    "A": "幀號 (Frame Number)",
+    "B": "有效/無效位元 (Valid/Invalid Bit)"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2085": {
+   "id": "2085",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "哪些是分層分頁 (Hierarchical Paging) 的特點？",
+   "hint": "",
+   "options": {
+    "C": "只需要一個單一的頁表",
+    "B": "用來處理大的虛擬地址空間",
+    "A": "允許頁表本身被分頁",
+    "D": "邏輯地址被分為多個部分 (例如：兩個頁號和一個偏移量)"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2086": {
+   "id": "2086",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "倒置頁表 (Inverted Page Table) 與傳統頁表相比，其主要優點有哪些？",
+   "hint": "",
+   "options": {
+    "A": "減少了每個程序所需頁表的記憶體空間",
+    "C": "地址轉換速度更快",
+    "D": "解決了外部碎片問題",
+    "B": "每個條目對應一個物理幀"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2087": {
+   "id": "2087",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "分段 (Segmentation) 記憶體管理中，段表 (Segment Table) 的每個條目包含哪些資訊？",
+   "hint": "",
+   "options": {
+    "D": "保護位元 (Protection Bits)",
+    "A": "基底地址 (Base Address)",
+    "B": "限制 (Limit)",
+    "C": "幀號 (Frame Number)"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:37:02.441Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "2088": {
+   "id": "2088",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "動態連結 (Dynamic Linking) 相較於靜態連結有哪些優勢？",
+   "hint": "",
+   "options": {
+    "C": "允許多個程序共享同一個庫",
+    "D": "消除內部碎片",
+    "B": "常式僅在需要時才載入",
+    "A": "程式執行檔較小"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2089": {
+   "id": "2089",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "In a paging system, which information is typically included in a TLB entry?",
+   "hint": "",
+   "options": {
+    "D": "Page Offset",
+    "C": "Process ID",
+    "A": "Page Number",
+    "B": "Frame Number"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2090": {
+   "id": "2090",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "哪些是記憶體保護 (Protection of Memory) 的目標？",
+   "hint": "",
+   "options": {
+    "C": "提高 CPU 的時脈速度",
+    "A": "確保作業系統不受使用者程序影響",
+    "B": "確保使用者程序之間互不影響",
+    "D": "確保程式執行的正確性"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2091": {
+   "id": "2091",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "當處理器從 TLB 遺失 (TLB Miss) 時，系統必須執行哪些步驟？",
+   "hint": "",
+   "options": {
+    "C": "執行 I/O 操作從磁碟載入頁面",
+    "B": "從 TLB 中刪除一個舊條目",
+    "A": "存取主記憶體中的頁表",
+    "D": "將新的頁表條目寫入 TLB"
+   },
+   "answer": [
+    "A",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:51:58.210Z",
+   "updatedAt": "2026-12-09T05:51:58.257Z"
+  },
+  "2092": {
+   "id": "2092",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Regarding paging in the Intel x86-64 architecture, which statements are correct?",
+   "hint": "",
+   "options": {
+    "C": "Uses a four-level paging hierarchy",
+    "B": "Page sizes include 4 KB, 2 MB, and 1 GB",
+    "A": "Only 48 bits of addressing are practically implemented",
+    "D": "Does not support Page Address Extension (PAE)"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2093": {
+   "id": "2093",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "What are the characteristics of Load Time Address Binding?",
+   "hint": "",
+   "options": {
+    "A": "Compiler generates relocatable code",
+    "C": "The program can be moved during execution",
+    "B": "The program's final physical address is determined at load time",
+    "D": "Does not require MMU hardware support"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2094": {
+   "id": "2094",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "簡單",
+   "type": "multi",
+   "text": "Which strategies can be used to deal with external fragmentation in contiguous memory allocation?",
+   "hint": "",
+   "options": {
+    "A": "Paging",
+    "D": "First-fit",
+    "C": "Compaction",
+    "B": "Segmentation"
+   },
+   "answer": [
+    "A",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:48:10.737Z",
+   "updatedAt": "2026-12-09T05:48:10.788Z"
+  },
+  "2095": {
+   "id": "2095",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "In the ARM Architecture paging, which statements are correct?",
+   "hint": "",
+   "options": {
+    "B": "1 MB and 16 MB pages are termed sections",
+    "D": "Uses only a single level of TLB",
+    "C": "Uses two-level paging for smaller pages",
+    "A": "Supports 4 KB and 16 KB pages"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2096": {
+   "id": "2096",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Why are simple linear page tables no longer practical in 64-bit systems?",
+   "hint": "",
+   "options": {
+    "C": "The logical address space is too enormous",
+    "D": "The page table must be stored on disk",
+    "B": "The memory space occupied by the page table is too large",
+    "A": "Memory access speed is too slow"
+   },
+   "answer": [
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2097": {
+   "id": "2097",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "關於 內部碎片 (Internal Fragmentation)，哪些敘述是正確的？",
+   "hint": "",
+   "options": {
+    "B": "發生在分段 (Segmentation) 機制中",
+    "A": "發生在分頁 (Paging) 機制中",
+    "C": "是因為分配的塊大於程序所需",
+    "D": "總可用空間足夠但不是連續的"
+   },
+   "answer": [
+    "A",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2098": {
+   "id": "2098",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "哪些是 動態載入 (Dynamic Loading) 的優點？",
+   "hint": "",
+   "options": {
+    "D": "解決了外部碎片",
+    "A": "允許建置大型程式",
+    "B": "只有在需要時才載入常式",
+    "C": "提高了記憶體利用率"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2099": {
+   "id": "2099",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "哪些是非連續記憶體分配 (Non-contiguous Memory Allocation) 的技術？",
+   "hint": "",
+   "options": {
+    "B": "分段 (Segmentation)",
+    "D": "連續分配 (Contiguous Allocation)",
+    "C": "分層分頁 (Hierarchical Paging)",
+    "A": "分頁 (Paging)"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2100": {
+   "id": "2100",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "在 倒置頁表 (Inverted Page Table) 中，尋找所需條目需要哪些資訊？",
+   "hint": "",
+   "options": {
+    "B": "虛擬地址的頁號 (Page Number of Virtual Address)",
+    "C": "頁偏移量 (Page Offset)",
+    "D": "頁表在主記憶體的基底地址 (Base Address of Page Table in Main Memory)",
+    "A": "程序 ID (Process ID)"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2101": {
+   "id": "2101",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "Memory protection is implemented by a pair of registers: the＿＿＿register holds the smallest legal physical address, and the＿＿＿register specifies the size of the program's address range. (Please answer in English lowercase, one space between letters)",
+   "hint": "",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "base",
+    "limit"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2102": {
+   "id": "2102",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "如果程序在執行期間可以從記憶體的一個位置移動到另一個位置，則地址綁定必須推遲到＿＿＿時間。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "execution"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2103": {
+   "id": "2103",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "動態載入使用一個稱為＿＿＿的代碼片段來定位和載入所需的庫常式，並在載入後用常式的地址替換它。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "stub"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2104": {
+   "id": "2104",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "交換 (Swapping) 將程序從主記憶體移到＿＿＿，這通常是一種快速＿＿＿設備。",
+   "hint": "請用小寫英文回答，字母間留一個空白",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "backing store",
+    "disk"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2105": {
+   "id": "2105",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "The main problem with contiguous memory allocation is＿＿＿fragmentation, where total available space is sufficient but not contiguous. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "external"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2106": {
+   "id": "2106",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "在分頁 (Paging) 中，邏輯記憶體被分成大小固定的塊稱為＿＿＿，物理記憶體被分成相同大小的塊稱為＿＿＿。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "pages",
+    "frames"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:51:58.210Z",
+   "updatedAt": "2026-12-09T05:51:58.257Z"
+  },
+  "2107": {
+   "id": "2107",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "中等",
+   "type": "fill",
+   "text": "The logical address generated by the CPU is divided into two parts during address translation: the＿＿＿and the＿＿＿. (Please answer in English lowercase, one space between letters)",
+   "hint": "",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "page number",
+    "page offset"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:40:34.385Z",
+   "updatedAt": "2026-12-09T05:40:34.440Z"
+  },
+  "2108": {
+   "id": "2108",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "＿＿＿是一種特殊的硬體快取，用於提高頁表條目的查詢速度。",
+   "hint": "請用英文簡寫並用大寫回答",
+   "options": {},
+   "answer": [
+    "TLB"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:59:36.777Z",
+   "updatedAt": "2026-12-09T05:59:36.821Z"
+  },
+  "2109": {
+   "id": "2109",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "在分頁中，頁表中的＿＿＿位元用於指示對應的頁面是合法還是非法的，從而提供記憶體保護。",
+   "hint": "請用小寫英文回答 字母間用-",
+   "options": {},
+   "answer": [
+    "valid-invalid"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2110": {
+   "id": "2110",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "Hierarchical paging solves the problem of an excessively large single page table by＿＿＿the page table itself. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "paging"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2111": {
+   "id": "2111",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "在＿＿＿頁表中，每個條目對應一個物理＿＿＿，且包含虛擬地址的頁號和擁有該頁的程序 ID。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "inverted",
+    "frame"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2112": {
+   "id": "2112",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "Segmentation is a memory management scheme that views memory as a collection of logical units called＿＿＿. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "segments"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2113": {
+   "id": "2113",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "In segmentation, the logical address consists of the＿＿＿and the＿＿＿. (Please answer in English lowercase, one space between letters)",
+   "hint": "",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "segment number",
+    "offset"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2114": {
+   "id": "2114",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "The Intel technology that allows 32-bit applications to access more than 4GB of physical memory space is＿＿＿. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "pae"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:37:02.441Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "2115": {
+   "id": "2115",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "Load Time address binding requires the compiler to generate＿＿＿code. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "relocatable"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2116": {
+   "id": "2116",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "在分頁中，由於分配給程序的塊大於其需求而導致的未使用空間，稱為＿＿＿碎片。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "internal"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2117": {
+   "id": "2117",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "中等",
+   "type": "fill",
+   "text": "動態連結中，連結過程被延遲到＿＿＿時間。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "execution"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T06:07:01.172Z",
+   "updatedAt": "2026-12-09T06:10:05.252Z"
+  },
+  "2118": {
+   "id": "2118",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "To handle excessively large page tables, Hashed Page Tables use the virtual address to perform a＿＿＿into a hash table, with each entry containing a linked list. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "lookup"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2119": {
+   "id": "2119",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "In Contiguous Memory Allocation, if a sufficiently large contiguous space cannot be found,＿＿＿must be performed to eliminate external fragmentation. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "compaction"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2120": {
+   "id": "2120",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "Intel x86-64 架構在實務上僅實作了＿＿＿位元的虛擬地址空間。",
+   "hint": "請用數字回答",
+   "options": {},
+   "answer": [
+    "48"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T06:06:41.128Z",
+   "updatedAt": "2026-12-09T06:06:41.176Z"
+  },
+  "2121": {
+   "id": "2121",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "The goal of Paging is to allow a program's＿＿＿address space to be non-contiguous in physical memory. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "logical"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2122": {
+   "id": "2122",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "記憶體管理單元 (MMU) 使用＿＿＿和＿＿＿暫存器來判斷程序的地址存取是否合法。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "base",
+    "limit"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2123": {
+   "id": "2123",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "In paging, the＿＿＿address generated by the CPU is translated into a＿＿＿address. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "logical",
+    "physical"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2124": {
+   "id": "2124",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "為了在 TLB 遺失時保護程序的頁表，頁表本身通常存儲在主記憶體的＿＿＿記憶體區域中。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "protected"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:19:39.121Z",
+   "updatedAt": "2026-12-09T05:19:39.204Z"
+  },
+  "2125": {
+   "id": "2125",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "The ARM architecture refers to 1 MB and 16 MB pages as＿＿＿. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "sections"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2126": {
+   "id": "2126",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "＿＿＿is the mechanism for mapping logical addresses to physical addresses in a program. (Please answer in English lowercase, one space between letters)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "address binding"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2127": {
+   "id": "2127",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "To distinguish between page table entries of different processes in the TLB, a＿＿＿field is often included. (Please answer using English abbreviations in uppercase.)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "PID"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
   "2128": {
    "id": "2128",
    "subject": "演算法",
@@ -56164,6 +57708,1437 @@
    "updatedAt": "2026-12-09T01:49:47.798Z",
    "deleted": true,
    "mergedInto": "2680"
+  },
+  "2074~17j3md": {
+   "id": "2074~17j3md",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "在分層分頁 (Hierarchical Paging) 中，頁表本身被如何處理？",
+   "hint": "",
+   "options": {
+    "D": "存儲在後備儲存中",
+    "B": "進行分段",
+    "A": "存儲在 TLB 中",
+    "C": "進行分頁"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:24:35.353Z",
+   "updatedAt": "2026-12-09T05:24:35.426Z"
+  },
+  "2072~3nfoaq": {
+   "id": "2072~3nfoaq",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Load Time address binding typically requires the compiler to generate which type of code?",
+   "hint": "",
+   "options": {
+    "C": "Virtual Code",
+    "B": "Relocatable Code",
+    "D": "Static Code",
+    "A": "Absolute Code"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2092~1xi82y6": {
+   "id": "2092~1xi82y6",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "關於 Intel x86-64 架構的分頁，哪些敘述是正確的？",
+   "hint": "",
+   "options": {
+    "B": "頁面大小包括 4 KB, 2 MB, 和 1 GB",
+    "D": "不支持頁地址擴展 (PAE)",
+    "C": "使用四級分頁層次結構",
+    "A": "實際僅實作 48 位元地址空間"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2096~dg8mao": {
+   "id": "2096~dg8mao",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "為什麼簡單的線性頁表 (Linear Page Table) 在 64 位元系統中不再實用？",
+   "hint": "",
+   "options": {
+    "C": "邏輯地址空間過於龐大",
+    "B": "頁表佔用的記憶體空間太大",
+    "D": "頁表必須儲存在磁碟上",
+    "A": "記憶體存取速度太慢"
+   },
+   "answer": [
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2078~kzmq10": {
+   "id": "2078~kzmq10",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "When is linking postponed until in Dynamic Linking?",
+   "hint": "",
+   "options": {
+    "C": "Execution Time",
+    "A": "Compile Time",
+    "D": "Startup Time",
+    "B": "Load Time"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2057~yj8dhs": {
+   "id": "2057~yj8dhs",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "用於定義程序合法存取地址範圍的兩個暫存器是？",
+   "hint": "",
+   "options": {
+    "A": "索引暫存器與堆疊指標 (Index & Stack Pointer)",
+    "B": "基底暫存器與限制暫存器 (Base & Limit Register)",
+    "D": "頁暫存器與段暫存器 (Page & Segment Register)",
+    "C": "程式計數器與指令暫存器 (PC & IR)"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2055~1k96kvg": {
+   "id": "2055~1k96kvg",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Which hardware unit is used for mapping logical addresses to physical addresses?",
+   "hint": "",
+   "options": {
+    "D": "ALU",
+    "A": "CPU",
+    "C": "MMU",
+    "B": "FPU"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2098~euycik": {
+   "id": "2098~euycik",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "What are the advantages of Dynamic Loading?",
+   "hint": "",
+   "options": {
+    "C": "Improves memory utilization",
+    "B": "Routines are loaded only when needed",
+    "A": "Allows the construction of large programs",
+    "D": "Solves external fragmentation"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:28:42.657Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "t2qefc4": {
+   "id": "t2qefc4",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "The unused space resulting from an allocated block being larger than the process requires in paging is called ＿＿＿ fragmentation. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "internal"
+   ],
+   "lines": [
+    "internal"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:28:42.727Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "tjflyrq": {
+   "id": "tjflyrq",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "在分頁中，CPU 產生的 ＿＿＿ 地址被轉換為 ＿＿＿ 地址。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "logical",
+    "physical"
+   ],
+   "lines": [
+    "logical/physical"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:28:42.727Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "tfjav6w": {
+   "id": "tfjav6w",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "載入時間 (Load Time) 地址綁定要求編譯器生成 ＿＿＿ 程式碼。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "relocatable"
+   ],
+   "lines": [
+    "relocatable"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:28:42.727Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "ttofw4g": {
+   "id": "ttofw4g",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "為了處理過大的頁表，雜湊頁表使用虛擬地址對雜湊表進行 ＿＿＿ ，其中每個條目包含一個鏈結串列。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "lookup"
+   ],
+   "lines": [
+    "lookup"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:28:42.727Z",
+   "updatedAt": "2026-12-09T05:28:42.727Z"
+  },
+  "2062~dtvb93": {
+   "id": "2062~dtvb93",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "In paging, which part of the logical address is used as an index into the page table?",
+   "hint": "",
+   "options": {
+    "D": "Base Address",
+    "C": "Page Number",
+    "A": "Frame Number",
+    "B": "Page Offset"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2089~1vr0ag0": {
+   "id": "2089~1vr0ag0",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "在分頁系統中，轉譯後備緩衝區 (TLB) 條目通常包含哪些資訊？",
+   "hint": "",
+   "options": {
+    "C": "程序 ID (Process ID)",
+    "A": "頁號 (Page Number)",
+    "D": "頁偏移量 (Page Offset)",
+    "B": "幀號 (Frame Number)"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2077~13t233l": {
+   "id": "2077~13t233l",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What is a main advantage of dynamic loading?",
+   "hint": "",
+   "options": {
+    "C": "Better memory utilization",
+    "A": "Reduce overall program size",
+    "D": "Eliminate external fragmentation",
+    "B": "Increase I/O speed"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2064~1nngpvx": {
+   "id": "2064~1nngpvx",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "In paging, the waste of space when an allocated memory block is larger than the required size is called:",
+   "hint": "",
+   "options": {
+    "B": "Memory Leakage",
+    "D": "Stack Overflow",
+    "C": "Internal Fragmentation",
+    "A": "External Fragmentation"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2100~snjty0": {
+   "id": "2100~snjty0",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "In an Inverted Page Table, which pieces of information are needed to search for the required entry?",
+   "hint": "",
+   "options": {
+    "D": "Base Address of Page Table in Main Memory",
+    "C": "Page Offset",
+    "A": "Process ID",
+    "B": "Page Number of Virtual Address"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2081~8f1ti2": {
+   "id": "2081~8f1ti2",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "What are the main costs associated with the Swapping mechanism?",
+   "hint": "",
+   "options": {
+    "B": "Time to transfer the process from memory to backing store",
+    "C": "Time to transfer the process from backing store to memory",
+    "A": "Time cost of TLB miss",
+    "D": "Time overhead of context switching"
+   },
+   "answer": [
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2076~kejayc": {
+   "id": "2076~kejayc",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "ARM 架構中，通常使用哪些大小的頁面 (Pages)？",
+   "hint": "",
+   "options": {
+    "B": "4KB 和 16KB",
+    "A": "1KB 和 2KB",
+    "D": "1MB 和 2MB",
+    "C": "32KB 和 64KB"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:33:35.873Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "t1cu1923": {
+   "id": "t1cu1923",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "連續記憶體分配的主要問題是 ＿＿＿ 碎片，即總可用空間足夠，但不是連續的。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "external"
+   ],
+   "lines": [
+    "external"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:33:35.937Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "thhcv1g": {
+   "id": "thhcv1g",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "分層分頁解決了單一頁表過大的問題，它將頁表本身進行了 ＿＿＿ 。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "paging"
+   ],
+   "lines": [
+    "paging"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:33:35.937Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "tdq00nk": {
+   "id": "tdq00nk",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "記憶體保護是透過一對暫存器實現的： ＿＿＿ 暫存器定義了程序最小的合法物理地址，而 ＿＿＿ 暫存器定義了程序的地址範圍大小。",
+   "hint": "請用小寫英文回答，字母間留一個空白",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "base",
+    "limit"
+   ],
+   "lines": [
+    "base/limit"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:33:35.937Z",
+   "updatedAt": "2026-12-09T05:33:35.937Z"
+  },
+  "2085~zjykav": {
+   "id": "2085~zjykav",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "What are the characteristics of Hierarchical Paging?",
+   "hint": "",
+   "options": {
+    "C": "Requires only a single page table",
+    "A": "Allows the page table itself to be paged",
+    "B": "Used to handle large virtual address spaces",
+    "D": "The logical address is divided into multiple parts (e.g., two page numbers and an offset)"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:37:02.441Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "2079~10xx0wx": {
+   "id": "2079~10xx0wx",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "記憶體保護機制中，基底暫存器 (Base Register) 和限制暫存器 (Limit Register) 共同用來檢查哪些條件？",
+   "hint": "",
+   "options": {
+    "A": "邏輯地址 ≥ 0",
+    "B": "邏輯地址 ≤ 限制暫存器",
+    "C": "邏輯地址 < 限制暫存器",
+    "D": "邏輯地址 < 基底暫存器"
+   },
+   "answer": [
+    "A",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:37:02.441Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "2058~1rikdxc": {
+   "id": "2058~1rikdxc",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Which mechanism allows routines to be loaded only when they are called, improving memory utilization?",
+   "hint": "",
+   "options": {
+    "B": "Dynamic Loading",
+    "C": "Static Linking",
+    "A": "Static Loading",
+    "D": "Absolute Loading"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:37:02.441Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "2097~cvltnf": {
+   "id": "2097~cvltnf",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Regarding Internal Fragmentation, which statements are correct?",
+   "hint": "",
+   "options": {
+    "B": "Occurs in the Segmentation mechanism",
+    "D": "Total available space is sufficient but not contiguous",
+    "C": "Is caused by the allocated block being larger than the process requires",
+    "A": "Occurs in the Paging mechanism"
+   },
+   "answer": [
+    "A",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:37:02.441Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "2056~1qudzu7": {
+   "id": "2056~1qudzu7",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "If address binding occurs at compile time, what type of code is generated?",
+   "hint": "",
+   "options": {
+    "C": "Dynamic Code",
+    "D": "Virtual Code",
+    "A": "Relocatable Code",
+    "B": "Absolute Code"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:37:02.441Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "2086~2kqxwm": {
+   "id": "2086~2kqxwm",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Compared to traditional page tables, what are the main advantages of an Inverted Page Table?",
+   "hint": "",
+   "options": {
+    "B": "Each entry corresponds to a physical frame",
+    "C": "Address translation is faster",
+    "A": "Reduces the memory space required for the page table per process",
+    "D": "Solves the external fragmentation problem"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:37:02.441Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "tabxvsh": {
+   "id": "tabxvsh",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "在 TLB 中，為了區分不同程序的頁表條目，通常會包含一個 ＿＿＿ 欄位。",
+   "hint": "請用英文簡寫並用大寫回答",
+   "options": {},
+   "answer": [
+    "PID"
+   ],
+   "lines": [
+    "PID"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:37:02.498Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "t151c8oj": {
+   "id": "t151c8oj",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "ARM 架構將 1 MB 和 16 MB 頁面稱為 ＿＿＿ 。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "sections"
+   ],
+   "lines": [
+    "sections"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:37:02.498Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "th79cb3": {
+   "id": "th79cb3",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "In paging, the ＿＿＿ bit in the page table is used to indicate whether the associated page is legal or illegal, thus providing memory protection. (Please answer in English lowercase with a - between words)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "valid-invalid"
+   ],
+   "lines": [
+    "valid-invalid"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:37:02.498Z",
+   "updatedAt": "2026-12-09T05:37:02.498Z"
+  },
+  "2090~2a344z": {
+   "id": "2090~2a344z",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "中等",
+   "type": "multi",
+   "text": "What are the goals of Memory Protection?",
+   "hint": "",
+   "options": {
+    "C": "To increase the CPU clock speed",
+    "A": "To ensure the OS is not affected by user processes",
+    "B": "To ensure user processes do not affect each other",
+    "D": "To ensure the correct operation of programs"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:40:34.385Z",
+   "updatedAt": "2026-12-09T05:40:34.440Z"
+  },
+  "2084~o5pxt0": {
+   "id": "2084~o5pxt0",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "中等",
+   "type": "multi",
+   "text": "In paging address translation, which information is typically included in a Page Table Entry?",
+   "hint": "",
+   "options": {
+    "D": "Protection Bits",
+    "A": "Frame Number",
+    "B": "Valid/Invalid Bit",
+    "C": "Process ID"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:40:34.385Z",
+   "updatedAt": "2026-12-09T05:40:34.440Z"
+  },
+  "2088~1gietwe": {
+   "id": "2088~1gietwe",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "中等",
+   "type": "multi",
+   "text": "What are the advantages of Dynamic Linking compared to static linking?",
+   "hint": "",
+   "options": {
+    "D": "Eliminates internal fragmentation",
+    "A": "Smaller executable program size",
+    "C": "Allows multiple programs to share the same library",
+    "B": "Routines are loaded only when needed"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:40:34.385Z",
+   "updatedAt": "2026-12-09T05:40:34.440Z"
+  },
+  "2069~qlwu65": {
+   "id": "2069~qlwu65",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "中等",
+   "type": "single",
+   "text": "Which memory management technique views a program as a collection of logical units?",
+   "hint": "",
+   "options": {
+    "A": "Paging",
+    "D": "Swapping",
+    "C": "Segmentation",
+    "B": "Contiguous Allocation"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:40:34.385Z",
+   "updatedAt": "2026-12-09T05:40:34.440Z"
+  },
+  "2099~1d7s4zr": {
+   "id": "2099~1d7s4zr",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "中等",
+   "type": "multi",
+   "text": "Which are techniques for Non-contiguous Memory Allocation?",
+   "hint": "",
+   "options": {
+    "A": "Paging",
+    "C": "Hierarchical Paging",
+    "D": "Contiguous Allocation",
+    "B": "Segmentation"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:40:34.385Z",
+   "updatedAt": "2026-12-09T05:40:34.440Z"
+  },
+  "t7lfse6": {
+   "id": "t7lfse6",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "分段 (Segmentation) 是一種記憶體管理方案，它將記憶體視為一組邏輯單元，稱為 ＿＿＿ 。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "segments"
+   ],
+   "lines": [
+    "segments"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:40:34.440Z",
+   "updatedAt": "2026-12-09T05:40:34.440Z"
+  },
+  "t1quzmsw": {
+   "id": "t1quzmsw",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "In the ＿＿＿ page table, each entry corresponds to a physical ＿＿＿ and contains the page number of the virtual address and the process ID that owns the page. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "inverted",
+    "frame"
+   ],
+   "lines": [
+    "inverted/frame"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:40:34.440Z",
+   "updatedAt": "2026-12-09T05:40:34.440Z"
+  },
+  "t98rfdf": {
+   "id": "t98rfdf",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "在分段中，邏輯地址由 ＿＿＿ 號和 ＿＿＿ 組成。",
+   "hint": "請用小寫英文回答，字母間留一個空白",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "segment number",
+    "offset"
+   ],
+   "lines": [
+    "segment number/offset"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:40:34.440Z",
+   "updatedAt": "2026-12-09T05:40:34.440Z"
+  },
+  "2059~78rf59": {
+   "id": "2059~78rf59",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "簡單",
+   "type": "single",
+   "text": "In the Swapping mechanism, where is a process in main memory moved to?",
+   "hint": "",
+   "options": {
+    "D": "Auxiliary Memory",
+    "A": "Cache",
+    "C": "Registers",
+    "B": "Backing Store"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:44:13.761Z",
+   "updatedAt": "2026-12-09T05:44:13.812Z"
+  },
+  "2095~dowy8g": {
+   "id": "2095~dowy8g",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "簡單",
+   "type": "multi",
+   "text": "在 ARM 架構 的分頁中，哪些是正確的？",
+   "hint": "",
+   "options": {
+    "B": "1 MB 和 16 MB 的頁面被稱為區段 (sections)",
+    "C": "對於較小的頁面使用兩級分頁",
+    "A": "支援 4 KB 和 16 KB 的頁面",
+    "D": "僅使用單一級別的 TLB"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:44:13.761Z",
+   "updatedAt": "2026-12-09T05:44:13.812Z"
+  },
+  "2054~lhgn03": {
+   "id": "2054~lhgn03",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "簡單",
+   "type": "single",
+   "text": "程式必須從磁碟載入到何處才能執行？",
+   "hint": "",
+   "options": {
+    "D": "輔助記憶體 (Auxiliary Memory)",
+    "C": "主記憶體 (Main Memory)",
+    "B": "快取 (Cache)",
+    "A": "暫存器 (Registers)"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:44:13.761Z",
+   "updatedAt": "2026-12-09T05:44:13.812Z"
+  },
+  "2070~1itblhm": {
+   "id": "2070~1itblhm",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "簡單",
+   "type": "single",
+   "text": "哪個暫存器用於在連續記憶體分配中標記程序的起始物理地址？",
+   "hint": "",
+   "options": {
+    "A": "限制暫存器 (Limit Register)",
+    "D": "程式計數器 (Program Counter)",
+    "C": "基底暫存器 (Base Register)",
+    "B": "索引暫存器 (Index Register)"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:44:13.761Z",
+   "updatedAt": "2026-12-09T05:44:13.812Z"
+  },
+  "2080~qswzcg": {
+   "id": "2080~qswzcg",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "簡單",
+   "type": "multi",
+   "text": "執行時地址綁定 (Execution Time Address Binding) 具有哪些特性？",
+   "hint": "",
+   "options": {
+    "C": "允許程序在執行期間移動",
+    "A": "程式碼必須是可重定位的",
+    "D": "生成絕對程式碼",
+    "B": "地址轉換由 MMU 處理"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:44:13.761Z",
+   "updatedAt": "2026-12-09T05:44:13.812Z"
+  },
+  "tb3o1ob": {
+   "id": "tb3o1ob",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "允許 32 位元應用程式存取超過 4GB 物理記憶體空間的 Intel 技術是 ＿＿＿ 。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "pae"
+   ],
+   "lines": [
+    "pae"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:44:13.812Z",
+   "updatedAt": "2026-12-09T05:44:13.812Z"
+  },
+  "t1o9kjaf": {
+   "id": "t1o9kjaf",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "＿＿＿ 是將程式中的邏輯地址轉換為物理地址的機制。",
+   "hint": "請用小寫英文回答，字母間留一個空白",
+   "options": {},
+   "answer": [
+    "address binding"
+   ],
+   "lines": [
+    "address binding"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:44:13.812Z",
+   "updatedAt": "2026-12-09T05:44:13.812Z"
+  },
+  "tvogxu7": {
+   "id": "tvogxu7",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "The Memory Management Unit (MMU) uses the ＿＿＿ and ＿＿＿ registers to determine if a program's address access is legal. (Please answer in English lowercase)",
+   "hint": "",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "base",
+    "limit"
+   ],
+   "lines": [
+    "base/limit"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:44:13.812Z",
+   "updatedAt": "2026-12-09T05:44:13.812Z"
+  },
+  "2065~bdpmp": {
+   "id": "2065~bdpmp",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "簡單",
+   "type": "single",
+   "text": "Which page table structure has only one page table for the entire system, where each entry corresponds to a physical frame?",
+   "hint": "",
+   "options": {
+    "B": "Hashed Page Table",
+    "A": "Hierarchical Paging",
+    "D": "Two-level Page Table",
+    "C": "Inverted Page Table"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:48:10.737Z",
+   "updatedAt": "2026-12-09T05:48:10.788Z"
+  },
+  "2073~zn2ieu": {
+   "id": "2073~zn2ieu",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "簡單",
+   "type": "single",
+   "text": "為了將 32 位元應用程式的物理地址空間擴展到 4GB 以上，Intel 發展了什麼技術？",
+   "hint": "",
+   "options": {
+    "C": "頁地址擴展 (PAE)",
+    "D": "倒置頁表 (Inverted Page Table)",
+    "A": "動態載入 (Dynamic Loading)",
+    "B": "地址綁定 (Address Binding)"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:48:10.737Z",
+   "updatedAt": "2026-12-09T05:48:10.788Z"
+  },
+  "2093~1sm5t4h": {
+   "id": "2093~1sm5t4h",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "簡單",
+   "type": "multi",
+   "text": "載入時間 (Load Time) 地址綁定具有哪些特性？",
+   "hint": "",
+   "options": {
+    "D": "不需要 MMU 的硬體支持",
+    "B": "程式的最終物理地址在載入時確定",
+    "A": "編譯器產生可重定位程式碼",
+    "C": "程式在執行時可以被移動"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:48:10.737Z",
+   "updatedAt": "2026-12-09T05:48:10.788Z"
+  },
+  "t1n1k4y1": {
+   "id": "t1n1k4y1",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "地址轉換時，CPU 產生的邏輯地址被分為兩部分： ＿＿＿ 和 ＿＿＿ 。",
+   "hint": "請用小寫英文回答，字母間留一個空白",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "page number",
+    "page offset"
+   ],
+   "lines": [
+    "page number/page offset"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:48:10.788Z",
+   "updatedAt": "2026-12-09T05:48:10.788Z"
+  },
+  "2063~hxhbhp": {
+   "id": "2063~hxhbhp",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What is the main purpose of the Translation Lookaside Buffer (TLB)?",
+   "hint": "",
+   "options": {
+    "B": "Cache recently used page table entries",
+    "A": "Store the entire page table",
+    "D": "Determine page size",
+    "C": "Perform swapping operations"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:51:58.210Z",
+   "updatedAt": "2026-12-09T05:51:58.257Z"
+  },
+  "t161uywy": {
+   "id": "t161uywy",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "在連續記憶體分配中，若無法找到足夠大的連續空間，則需要執行 ＿＿＿ 來消除外部碎片。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "compaction"
+   ],
+   "lines": [
+    "compaction"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:51:58.257Z",
+   "updatedAt": "2026-12-09T05:51:58.257Z"
+  },
+  "t1irw259": {
+   "id": "t1irw259",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "recall",
+   "text": "在分頁中，物理記憶體被劃分為固定大小的塊，這些塊被稱為？",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "Frames"
+   ],
+   "lines": [
+    "Frames"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:51:58.257Z",
+   "updatedAt": "2026-12-09T05:51:58.257Z"
+  },
+  "2060~1k4crt2": {
+   "id": "2060~1k4crt2",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "External fragmentation is a primary disadvantage of which memory allocation technique?",
+   "hint": "",
+   "options": {
+    "A": "Paging",
+    "D": "Hashed Page Table",
+    "B": "Contiguous Allocation",
+    "C": "Inverted Page Table"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:55:58.329Z",
+   "updatedAt": "2026-12-09T05:55:58.376Z"
+  },
+  "2087~iz6kir": {
+   "id": "2087~iz6kir",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "In Segmentation memory management, which information is contained in each entry of the Segment Table?",
+   "hint": "",
+   "options": {
+    "C": "Frame Number",
+    "A": "Base Address",
+    "B": "Limit",
+    "D": "Protection Bits"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:55:58.329Z",
+   "updatedAt": "2026-12-09T05:55:58.376Z"
+  },
+  "t1bjooxl": {
+   "id": "t1bjooxl",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "Swapping moves a process from main memory to the ＿＿＿ , which is typically a fast ＿＿＿ device. (Please answer in English lowercase, one space between letters)",
+   "hint": "",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "backing store",
+    "disk"
+   ],
+   "lines": [
+    "backing store/disk"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:55:58.376Z",
+   "updatedAt": "2026-12-09T05:55:58.376Z"
+  },
+  "t13d64wd": {
+   "id": "t13d64wd",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "recall",
+   "text": "The small piece of code used to replace a dynamically linked routine is called a:",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "Stub"
+   ],
+   "lines": [
+    "Stub"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T05:59:36.821Z",
+   "updatedAt": "2026-12-09T05:59:36.821Z"
+  },
+  "2091~1lc5tgd": {
+   "id": "2091~1lc5tgd",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "When a processor suffers a TLB Miss, which steps must the system perform?",
+   "hint": "",
+   "options": {
+    "B": "Delete an old entry from the TLB",
+    "A": "Access the page table in main memory",
+    "C": "Perform I/O operations to load the page from disk",
+    "D": "Write the new page table entry into the TLB"
+   },
+   "answer": [
+    "A",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:59:45.209Z",
+   "updatedAt": "2026-12-09T06:03:18.724Z"
+  },
+  "2071~ntor3f": {
+   "id": "2071~ntor3f",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "在分頁中，頁表中的 有效/無效位元 主要用來實現什麼？",
+   "hint": "",
+   "options": {
+    "A": "共享機制",
+    "D": "I/O 控制",
+    "C": "快取機制",
+    "B": "記憶體保護"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T05:59:45.209Z",
+   "updatedAt": "2026-12-09T06:03:18.724Z"
+  },
+  "t55kpzy": {
+   "id": "t55kpzy",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "recall",
+   "text": "分段 (Segmentation) 記憶體管理中，程式的邏輯地址由哪兩部分組成？",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "Segment & Offset"
+   ],
+   "lines": [
+    "Segment & Offset"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T06:03:18.724Z",
+   "updatedAt": "2026-12-09T06:03:18.724Z"
+  },
+  "2083~wvuwjo": {
+   "id": "2083~wvuwjo",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "How does the Paging mechanism solve the problems associated with contiguous memory allocation?",
+   "hint": "",
+   "options": {
+    "A": "Eliminates external fragmentation",
+    "C": "Allows a program to be non-contiguous in memory",
+    "B": "Eliminates internal fragmentation",
+    "D": "Simplifies memory protection"
+   },
+   "answer": [
+    "A",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T06:06:41.128Z",
+   "updatedAt": "2026-12-09T06:06:41.176Z"
+  },
+  "t1ecrg0i": {
+   "id": "t1ecrg0i",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "The ＿＿＿ is a special, fast lookup hardware cache used to speed up page table entry lookups. Please answer using English abbreviations in uppercase.",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "TLB"
+   ],
+   "lines": [
+    "TLB"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T06:06:41.176Z",
+   "updatedAt": "2026-12-09T06:06:41.176Z"
+  },
+  "t1gmynax": {
+   "id": "t1gmynax",
+   "subject": "作業系統",
+   "chapter": "9",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "The Intel x86-64 architecture practically implements only ＿＿＿ bits of virtual addressing. (Please answer in number )",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "48"
+   ],
+   "lines": [
+    "48"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T06:10:05.252Z",
+   "updatedAt": "2026-12-09T06:10:05.252Z"
   }
  }
 }
