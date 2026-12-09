@@ -17998,6 +17998,28 @@
    "createdAt": "2026-11-27T03:16:23.450Z",
    "updatedAt": "2026-11-27T03:20:21.913Z"
   },
+  "2648": {
+   "id": "2648",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "動態規劃（Dynamic Programming）通常應用於哪類問題？",
+   "hint": "",
+   "options": {
+    "D": "圖形掃描",
+    "B": "排序問題",
+    "A": "最佳化問題",
+    "C": "線性搜尋"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:28:27.428Z",
+   "updatedAt": "2026-12-09T01:31:05.116Z"
+  },
   "2649": {
    "id": "2649",
    "subject": "演算法",
@@ -18130,6 +18152,28 @@
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
   },
+  "2655": {
+   "id": "2655",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "動態規劃的自底向上（bottom-up）策略是指？",
+   "hint": "",
+   "options": {
+    "A": "先解出小問題再合併",
+    "D": "遞迴解題",
+    "C": "隨機解題",
+    "B": "先解大問題"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:25:02.207Z",
+   "updatedAt": "2026-12-09T01:28:15.034Z"
+  },
   "2656": {
    "id": "2656",
    "subject": "演算法",
@@ -18152,6 +18196,28 @@
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
   },
+  "2657": {
+   "id": "2657",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "動態規劃演算法開發的第一步是？",
+   "hint": "",
+   "options": {
+    "D": "輸出結果",
+    "B": "定義遞迴值",
+    "A": "刻畫最佳解結構",
+    "C": "計算數值"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:34:38.244Z",
+   "updatedAt": "2026-12-09T01:36:47.963Z"
+  },
   "2658": {
    "id": "2658",
    "subject": "演算法",
@@ -18173,6 +18239,28 @@
    "note": "",
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
+  },
+  "2659": {
+   "id": "2659",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "下列何者是動態規劃的問題特性？",
+   "hint": "",
+   "options": {
+    "A": "最佳子結構",
+    "D": "不能遞迴",
+    "B": "唯一解",
+    "C": "必須是線性"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:25:02.207Z",
+   "updatedAt": "2026-12-09T01:28:15.034Z"
   },
   "2660": {
    "id": "2660",
@@ -18218,6 +18306,50 @@
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
   },
+  "2662": {
+   "id": "2662",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "在課本裝配線排程（Assembly-line scheduling）中，\n\n進入裝配線 1 需時間 e1 = 3分  離開時間：x1 = 2,\n進入裝配線 2 需時間 e2 = 2分  離開時間：x2 = 4,\n從線路 1 換到線路 2 的時間\nt1 代表從線路 1 的 j-1 站換到線路 2 的 j 站：t1 = [-, 4, 2, 3]\n從線路 2 換到線路 1 的時間\nt2 代表從線路 2 的 j-1 站換到線路 1 的 j 站：t2 = [-, 2, 5, 1]\n\n各站點處理時間  (共 1 2 3 4 站點)\n線路 1：[5, 8, 4, 7]分\n線路 2：[7, 3, 9, 4]分\n\n請問到 站點 2 的最少時間是多少",
+   "hint": "",
+   "options": {
+    "D": "20",
+    "A": "21",
+    "C": "15",
+    "B": "12"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:28:27.428Z",
+   "updatedAt": "2026-12-09T01:31:05.116Z"
+  },
+  "2663": {
+   "id": "2663",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "動態規劃中的 '表格填寫'（filling a table）屬於哪個步驟？",
+   "hint": "",
+   "options": {
+    "B": "定義遞迴",
+    "A": "刻畫結構",
+    "C": "計算最佳解數值",
+    "D": "建構解"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:28:27.428Z",
+   "updatedAt": "2026-12-09T01:31:05.116Z"
+  },
   "2664": {
    "id": "2664",
    "subject": "演算法",
@@ -18240,6 +18372,28 @@
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
   },
+  "2665": {
+   "id": "2665",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "裝配線排程問題中，移動到另一條線的時間稱為？",
+   "hint": "",
+   "options": {
+    "A": "轉換成本",
+    "B": "組裝時間",
+    "D": "固定開銷",
+    "C": "站點時間"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:28:27.428Z",
+   "updatedAt": "2026-12-09T01:31:05.116Z"
+  },
   "2666": {
    "id": "2666",
    "subject": "演算法",
@@ -18261,6 +18415,28 @@
    "note": "",
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
+  },
+  "2667": {
+   "id": "2667",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "在課本裝配線排程（Assembly-line scheduling）中，\n\n進入裝配線 1 需時間 e1 = 3分  離開時間：x1 = 2,\n進入裝配線 2 需時間 e2 = 2分  離開時間：x2 = 4,\n從線路 1 換到線路 2 的時間\nt1 代表從線路 1 的 j-1 站換到線路 2 的 j 站：t1 = [-, 4, 2, 3]\n從線路 2 換到線路 1 的時間\nt2 代表從線路 2 的 j-1 站換到線路 1 的 j 站：t2 = [-, 2, 5, 1]\n\n各站點處理時間  (共 1 2 3 4 站點)\n線路 1：[5, 8, 4, 7]分\n線路 2：[7, 3, 9, 4]分\n\n請問到 站點 4 的最少時間是多少",
+   "hint": "",
+   "options": {
+    "B": "29",
+    "C": "27",
+    "A": "30",
+    "D": "25"
+   },
+   "answer": [
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:25:02.207Z",
+   "updatedAt": "2026-12-09T01:28:15.034Z"
   },
   "2668": {
    "id": "2668",
@@ -18336,6 +18512,30 @@
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
   },
+  "2671": {
+   "id": "2671",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "矩陣相乘 的動態規劃計算 選出正確的項目\n\nA is a 3x3 Matrix,\nB is a 3x2 Matrix,\nC is a 2x2 Matrix,\nD is a 2x3 Matrix,\nE is a 3x4 Matrix,\n\nm 矩陣\n\n|(1)|(2)|(3)|(4)|(5)|\n|(6)|(7)|(8)|(9)|\n|(10)|(11)|(12)|\n|(13)|(14)|\n|(15)|\n\ns 矩陣\n\n|(a)|(b)|(c)|(d)|\n|(e)|(f)|(g)|\n|(h)|(i)|\n|(j)|",
+   "hint": "",
+   "options": {
+    "D": "BCD最少乘法次數36",
+    "C": "CDE最少乘法次數36",
+    "A": "ABC最少乘法次數30",
+    "B": "BCDE最少乘法次數60"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:31:20.076Z",
+   "updatedAt": "2026-12-09T01:43:00.699Z"
+  },
   "2672": {
    "id": "2672",
    "subject": "演算法",
@@ -18382,6 +18582,29 @@
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
   },
+  "2674": {
+   "id": "2674",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "動態規劃中，儲存表格的方式有？",
+   "hint": "",
+   "options": {
+    "A": "陣列",
+    "D": "樹",
+    "C": "鏈結串列",
+    "B": "雜湊表"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:39:25.515Z",
+   "updatedAt": "2026-12-09T01:43:00.699Z"
+  },
   "2675": {
    "id": "2675",
    "subject": "演算法",
@@ -18405,6 +18628,31 @@
    "note": "",
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
+  },
+  "2676": {
+   "id": "2676",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "MATRIX_CHAIN_ORDER(p)\n1  n <- length[p] - 1\n2  for i <- 1 to n\n3       do m[i, i] <- 0\n4  for ____1____\n5       do for ____2____\n6            do j <- i + l - 1\n7               m[i, j] <- ∞\n8               for ____3____\n9                    do q <- m[i, k] + m[k + 1, j] + p_{i-1} * p_k * p_j\n10                       if q < m[i, j]\n11                            then m[i, j] <- q\n12                                 s[i, j] <- k\n13 return m and s\n\n選出正確的",
+   "hint": "",
+   "options": {
+    "C": "2 處 i <- 1 to n - l + 1",
+    "B": "1 處 l <- 2 to n",
+    "A": "時間複雜度 O(n^3)",
+    "D": "3 處 k <- i to j - 1"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:28:27.428Z",
+   "updatedAt": "2026-12-09T01:31:05.116Z"
   },
   "2677": {
    "id": "2677",
@@ -18453,6 +18701,29 @@
    "note": "",
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
+  },
+  "2679": {
+   "id": "2679",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "動態規劃演算法設計時，表格的順序應？",
+   "hint": "",
+   "options": {
+    "B": "滿足遞迴依賴關係",
+    "D": "無強制規定",
+    "C": "可由使用者任意決定",
+    "A": "由小規模問題到大規模問題"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:28:27.428Z",
+   "updatedAt": "2026-12-09T01:31:05.116Z"
   },
   "2680": {
    "id": "2680",
@@ -18524,6 +18795,29 @@
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
   },
+  "2683": {
+   "id": "2683",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "最長共同子序列（Longest Common Subsequence, LCS）虛擬碼\n\nLCS_LENGTH(X, Y)\n1  m <- length[X]\n2  n <- length[Y]\n3  for i <- 1 to m\n4       do c[i, 0] <- 0\n5  for j <- 1 to n\n6       do c[0, j] <- 0\n7  for i <- 1 to m\n8       do for j <- 1 to n\n9            do if x_i = y_j\n10                 then c[i, j] <- __AAA__\n11                      b[i, j] <- \"↖\"\n12                 else if c[i-1, j] >= __BBB__\n13                      then c[i, j] <- c[i-1, j]\n14                           b[i, j] <- \"↑\"\n15                      else c[i, j] <- __CCC__\n16                           b[i, j] <- \"←\"\n17 return __DDD__\n\n選出正確的",
+   "hint": "",
+   "options": {
+    "C": "CCC 是 c[i, j-1]",
+    "D": "DDD 是 c[i-1, j-1] + 1",
+    "A": "AAA 是 c[i, j-1]",
+    "B": "BBB 是 c[i-1, j]"
+   },
+   "answer": [
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:31:20.076Z",
+   "updatedAt": "2026-12-09T01:36:47.963Z"
+  },
   "2684": {
    "id": "2684",
    "subject": "演算法",
@@ -18546,6 +18840,54 @@
    "note": "",
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
+  },
+  "2685": {
+   "id": "2685",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "下列有關最佳子結構，正確的是？",
+   "hint": "",
+   "options": {
+    "C": "可透過局部優化達到全局最優",
+    "A": "問題的最優解包含子問題的最優解",
+    "D": "是動態規劃的基本前提",
+    "B": "所有問題都具備此特性"
+   },
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:25:02.207Z",
+   "updatedAt": "2026-12-09T01:28:15.034Z"
+  },
+  "2686": {
+   "id": "2686",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "最長共同子序列（Longest Common Subsequence, LCS）虛擬碼\n\nLCS_LENGTH(X, Y)\n1  m <- length[X]\n2  n <- length[Y]\n3  for i <- 1 to m\n4       do c[i, 0] <- 0\n5  for j <- 1 to n\n6       do c[0, j] <- 0\n7  for i <- 1 to m\n8       do for j <- 1 to n\n9            do if x_i = y_j\n10                 then c[i, j] <- __AAA__\n11                      b[i, j] <- \"↖\"\n12                 else if c[i-1, j] >= __BBB__\n13                      then c[i, j] <- c[i-1, j]\n14                           b[i, j] <- \"↑\"\n15                      else c[i, j] <- __CCC__\n16                           b[i, j] <- \"←\"\n17 return __DDD__\n\n選出正確的",
+   "hint": "",
+   "options": {
+    "B": "BBB 是 c[i, j-1]",
+    "D": "DDD 是 b",
+    "C": "CCC 是 c[i, j-1]",
+    "A": "AAA 是 c[i-1, j-1] + 1"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:25:02.207Z",
+   "updatedAt": "2026-12-09T01:28:15.034Z"
   },
   "2687": {
    "id": "2687",
@@ -18570,6 +18912,23 @@
    "note": "",
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
+  },
+  "2688": {
+   "id": "2688",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "動態規劃通常應用於＿＿＿問題",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "optimization"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:28:27.428Z",
+   "updatedAt": "2026-12-09T01:31:05.116Z"
   },
   "2689": {
    "id": "2689",
@@ -18679,6 +19038,25 @@
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
   },
+  "2695": {
+   "id": "2695",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "在課本裝配線排程（Assembly-line scheduling）中，\n\n進入裝配線 1 需時間 e1 = 2分  離開時間：x1 = 3,\n進入裝配線 2 需時間 e2 = 3分  離開時間：x2 = 2,\n從線路 1 換到線路 2 的時間（t1 代表從線路 1 的 j-1 站換到線路 2 的 j 站：t1 = [-, 3, 1, 4]\n從線路 2 換到線路 1 的時間（t2 代表從線路 2 的 j-1 站換到線路 1 的 j 站：t2 = [-, 2, 5, 2]\n\n各站點處理時間  (共 1 2 3 4 站點)\n線路 1：[4, 2, 6, 3]分\n線路 2：[2, 7, 1, 5]分\n\n請問到 算到站點2時間最少是多少 ＿＿＿\n請問到 算到站點3時間最少是多少 ＿＿＿",
+   "hint": "請用數字回答",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "8",
+    "10"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:25:02.207Z",
+   "updatedAt": "2026-12-09T01:28:15.034Z"
+  },
   "2696": {
    "id": "2696",
    "subject": "演算法",
@@ -18698,6 +19076,46 @@
    "note": "",
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
+  },
+  "2697": {
+   "id": "2697",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "矩陣相乘 的動態規劃計算 選出正確的項目\n\nA is a 3x2 Matrix,\nB is a 2x2 Matrix,\nC is a 2x3 Matrix,\nD is a 3x4 Matrix,\n\nm 矩陣\n|(1)|(2)|(3)|\n|(6)|(7)|\n|(10)|\n\ns 矩陣\n|(a)|(b)|(c)|\n|(e)|(f)|\n|(h)|\n\n請回答\n(6)  ＿＿＿\n(7)  ＿＿＿   (請用數字回答)\n已知最少次數的相乘 之矩陣 結合 (AB) 一定要先做  ＿＿＿    寫出相乘的結合式子\nEX ((A((BC)D)))",
+   "hint": "請用數字回答",
+   "options": {},
+   "blanks": 3,
+   "answer": [
+    "30",
+    "12",
+    "((AB)(CD))"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:25:02.207Z",
+   "updatedAt": "2026-12-09T01:28:15.034Z"
+  },
+  "2698": {
+   "id": "2698",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "矩陣相乘 的動態規劃計算 選出正確的項目\n\nA is a 2x4 Matrix,\nB is a 4x3 Matrix,\nC is a 3x2 Matrix,\nD is a 2x5 Matrix,\n\nm 矩陣\n|(1)|(2)|(3)|\n|(4)|(5)|\n|(6)|\n\ns 矩陣\n|(a)|(b)|(c)|\n|(d)|(e)|\n|(f)|\n\n請回答\n(1)  ＿＿＿\n(2)  ＿＿＿\n(3)  ＿＿＿",
+   "hint": "請用數字回答",
+   "options": {},
+   "blanks": 3,
+   "answer": [
+    "56",
+    "64",
+    "30"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:28:27.428Z",
+   "updatedAt": "2026-12-09T01:31:05.116Z"
   },
   "2699": {
    "id": "2699",
@@ -18764,6 +19182,63 @@
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
   },
+  "2702": {
+   "id": "2702",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "最長共同子序列（Longest Common Subsequence, LCS）\n\n已知S1 = ABCBDAB S2 = BDCABA,請用可課本教的動態規劃演算法技巧找出S1、S2的最長共同子字串\n\n  j   0   1   2   3   4   5   6\ni         B   D   C   A   B   A\n0   |   |   |   |   |   |   |   |\n1A  |   |   |   |   |   |   |   |\n2B  |   |   |   |   |   |   |   |\n3C  |   |   |   |   |   |   |   |\n4B  |   |   |   |   |   |   |   |\n5D  |   |   |   |   |   |   |   |\n6A  |   |   |   |   |   |   |   |\n7B  |   |   |   |   |   |   |   |\n\n請完成 LCS 計算並回答\n\n根據課本的 回溯矩陣 最後輸出的 字串是 ＿＿＿    格式 : ABCD",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "BCBA"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:28:27.428Z",
+   "updatedAt": "2026-12-09T01:31:05.116Z"
+  },
+  "2703": {
+   "id": "2703",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "最長共同子序列（Longest Common Subsequence, LCS）\n\n已知S1 = ABAZDC S2 = BACZDBA,請用可課本教的動態規劃演算法技巧找出S1、S2的最長共同子字串\n\n  j   0   1   2   3   4   5   6   7\ni         B   A   C   Z   D   B   A\n0   |   |   |   |   |   |   |   |   |\n1A  |   |   |   |   |   |   |   |   |\n2B  |   |   |   |   |   |   |   |   |\n3A  |   |   |   |   |   |   |   |   |\n4Z  |   |   |   |   |   |   |   |   |\n5D  |   |   |   |   |   |   |   |   |\n6C  |   |   |   |   |   |   |   |   |\n\n請完成 LCS 計算並回答\n\n[3,4]    ＿＿＿  箭頭   ＿＿＿       左上 請填 LU  上 請填 U 左請填 L\n[4,6]    ＿＿＿  (請用數字)  箭頭   ＿＿＿\n[6,3]    ＿＿＿  (請用數字)  箭頭   ＿＿＿",
+   "hint": "請用數字",
+   "options": {},
+   "blanks": 6,
+   "answer": [
+    "2",
+    "L",
+    "3",
+    "L",
+    "3",
+    "LU"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:39:25.515Z",
+   "updatedAt": "2026-12-09T01:43:00.699Z"
+  },
+  "2704": {
+   "id": "2704",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "最長共同子序列（Longest Common Subsequence, LCS）\n\n已知S1 = ABAZDC S2 = BACZDBA,請用可課本教的動態規劃演算法技巧找出S1、S2的最長共同子字串\n\n  j   0   1   2   3   4   5   6   7\ni         B   A   C   Z   D   B   A\n0   |   |   |   |   |   |   |   |   |\n1A  |   |   |   |   |   |   |   |   |\n2B  |   |   |   |   |   |   |   |   |\n3A  |   |   |   |   |   |   |   |   |\n4Z  |   |   |   |   |   |   |   |   |\n5D  |   |   |   |   |   |   |   |   |\n6C  |   |   |   |   |   |   |   |   |\n\n請完成 LCS 計算並回答\n\n根據課本的 回溯矩陣 最後輸出的 字串是 ＿＿＿    格式 : ABCD",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "ABZD"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:46:33.986Z",
+   "updatedAt": "2026-12-09T01:49:38.217Z"
+  },
   "2705": {
    "id": "2705",
    "subject": "演算法",
@@ -18782,6 +19257,42 @@
    "note": "",
    "createdAt": "2026-12-04T04:39:33.200Z",
    "updatedAt": "2026-12-04T04:40:48.725Z"
+  },
+  "2706": {
+   "id": "2706",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "以下水果編號、單價與重量\n\nNO\tNAME\tWEIGHT\tVALUE\n0\t李子\t4KG\tNT4500\n1\t蘋果\t5KG\tNT5700\n2\t橘子\t2KG\tNT2250\n3\t草莓\t1KG\tNT1100\n4\t甜瓜\t6KG\tNT6700\n\n有一個小偷的背包負重最多可達8公斤，小偷希望在背包中裝入負重範圍內最高總價之物品。注意，水果不能切割。  ＿＿＿\n最後取的水果是那些 ＿＿＿   填編號 由小到大 格式  : 012",
+   "hint": "請用數字回答",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "9050",
+    "123"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:28:27.428Z",
+   "updatedAt": "2026-12-09T01:31:05.116Z"
+  },
+  "2707": {
+   "id": "2707",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "動態規劃不適用於沒有＿＿＿的問題",
+   "hint": "請用英文小寫回答，單字間留一空白",
+   "options": {},
+   "answer": [
+    "optimal substructure"
+   ],
+   "note": "",
+   "createdAt": "2026-12-09T01:31:20.076Z",
+   "updatedAt": "2026-12-09T01:39:09.515Z"
   },
   "2764": {
    "id": "2764",
@@ -55629,6 +56140,30 @@
    "source": "text",
    "createdAt": "2026-11-27T03:23:32.083Z",
    "updatedAt": "2026-11-27T03:23:32.083Z"
+  },
+  "t1g3u4h0": {
+   "id": "t1g3u4h0",
+   "subject": "演算法",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "recall",
+   "text": "MATRIX_CHAIN_ORDER(p)\n1  n <- length[p] - 1\n2  for i <- 1 to n\n3       do m[i, i] <- 0\n4  for ____1____\n5       do for ____2____\n6            do j <- i + l - 1\n7               m[i, j] <- ∞\n8               for ____3____\n9                    do q <- m[i, k] + m[k + 1, j] + p_{i-1} * p_k * p_j\n10                       if q < m[i, j]\n11                            then m[i, j] <- q\n12                                 s[i, j] <- k\n13 return m and s\n\n選出正確的",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "時間複雜度 O(n^3)\n1 處 l <- 2 to n"
+   ],
+   "lines": [
+    "時間複雜度 O(n^3)",
+    "1 處 l <- 2 to n"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-09T01:46:23.178Z",
+   "updatedAt": "2026-12-09T01:49:47.798Z",
+   "deleted": true,
+   "mergedInto": "2680"
   }
  }
 }
