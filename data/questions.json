@@ -20838,6 +20838,1177 @@
    "createdAt": "2026-12-09T01:31:20.076Z",
    "updatedAt": "2026-12-09T01:39:09.515Z"
   },
+  "2708": {
+   "id": "2708",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "貪婪演算法在每一步選擇中追求什麼？",
+   "hint": "",
+   "options": {
+    "B": "全局最佳解",
+    "C": "隨機解",
+    "D": "最差解",
+    "A": "當前的局部最佳解"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:36:34.762Z",
+   "updatedAt": "2026-12-11T03:36:34.795Z"
+  },
+  "2709": {
+   "id": "2709",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "活動選擇問題（Activity-selection problem）的目標是？",
+   "hint": "",
+   "options": {
+    "C": "選出開始最早的活動",
+    "D": "選出結束最晚的活動",
+    "A": "選出最大數量的互不重疊活動",
+    "B": "選出時間最長的活動"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:26:04.564Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2710": {
+   "id": "2710",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "兩個活動 ai 和 aj 若相容，代表它們的時間區間？",
+   "hint": "",
+   "options": {
+    "D": "相同",
+    "C": "部分重疊",
+    "A": "不重疊",
+    "B": "完全重疊"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:26:04.564Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2711": {
+   "id": "2711",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "貪婪演算法通常不保證能找到什麼？",
+   "hint": "",
+   "options": {
+    "C": "可行解",
+    "A": "全局最佳解",
+    "D": "正確解",
+    "B": "局部最佳解"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2712": {
+   "id": "2712",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哈夫曼編碼（Huffman code）的主要應用是？",
+   "hint": "",
+   "options": {
+    "B": "加密",
+    "C": "排序",
+    "A": "資料壓縮",
+    "D": "搜尋"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:29:53.316Z",
+   "updatedAt": "2026-12-11T03:29:53.354Z"
+  },
+  "2713": {
+   "id": "2713",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哈夫曼編碼生成的樹是什麼類型的樹？",
+   "hint": "",
+   "options": {
+    "B": "B-Tree",
+    "C": "雜湊表",
+    "A": "二元樹",
+    "D": "圖"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:43:19.737Z"
+  },
+  "2714": {
+   "id": "2714",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "在活動選擇問題中，為了達到最佳解，通常應優先選擇？",
+   "hint": "",
+   "options": {
+    "A": "結束時間最早的活動",
+    "C": "持續時間最短的活動",
+    "B": "開始時間最早的活動",
+    "D": "持續時間最長的活動"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:43:19.737Z"
+  },
+  "2715": {
+   "id": "2715",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "下列何者不是貪婪演算法的特性？",
+   "hint": "",
+   "options": {
+    "C": "直接構建解",
+    "B": "回溯搜尋 (Backtracking)",
+    "A": "總是做出局部最佳選擇",
+    "D": "每一步不再改變"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:29:53.354Z"
+  },
+  "2716": {
+   "id": "2716",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "貪婪選擇屬性（Greedy-choice property）是指？",
+   "hint": "",
+   "options": {
+    "D": "每步必須選擇最小",
+    "A": "局部最佳選擇能導致全局最佳",
+    "C": "隨機選擇也是好的",
+    "B": "全局最佳一定包含局部最佳"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2717": {
+   "id": "2717",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哈夫曼樹中，出現頻率最高的字元位於樹的？",
+   "hint": "",
+   "options": {
+    "C": "隨機位置",
+    "A": "靠近根節點",
+    "D": "樹的最底層",
+    "B": "靠近葉節點"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2718": {
+   "id": "2718",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "貪婪演算法通常需要進行多少次選擇來構建解？",
+   "hint": "",
+   "options": {
+    "D": "log n 次",
+    "B": "1 次",
+    "A": "n 次",
+    "C": "無窮次"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2719": {
+   "id": "2719",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "貪婪演算法的時間複雜度通常比動態規劃？",
+   "hint": "",
+   "options": {
+    "B": "較高",
+    "C": "相同",
+    "D": "無法比較",
+    "A": "較低"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2720": {
+   "id": "2720",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "在哈夫曼編碼中，字元集 C 中頻率最低的兩個字元將會？",
+   "hint": "",
+   "options": {
+    "C": "作為根節點",
+    "D": "分別放在兩棵樹的根",
+    "B": "被丟棄",
+    "A": "結合成一個新節點"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2721": {
+   "id": "2721",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "若貪婪演算法適用，則該問題通常具有什麼特性？",
+   "hint": "",
+   "options": {
+    "D": "沒有結構",
+    "C": "必須是 NP 問題",
+    "B": "子問題重疊",
+    "A": "最佳子結構與貪婪選擇性質"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2722": {
+   "id": "2722",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哈夫曼演算法構建的是什麼類型的編碼？",
+   "hint": "",
+   "options": {
+    "C": "後綴編碼",
+    "A": "前綴編碼 (Prefix code)",
+    "D": "不可解碼",
+    "B": "固定長度編碼"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2723": {
+   "id": "2723",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "貪婪演算法是一種什麼樣的策略？",
+   "hint": "",
+   "options": {
+    "B": "自底向上",
+    "D": "全域搜尋",
+    "C": "無序搜尋",
+    "A": "自頂向下"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:36:34.762Z",
+   "updatedAt": "2026-12-11T03:36:34.795Z"
+  },
+  "2725": {
+   "id": "2725",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "貪婪策略中，一旦做出決定就？",
+   "hint": "",
+   "options": {
+    "B": "可以回溯",
+    "D": "隨機調整",
+    "A": "不再改變",
+    "C": "必須等待"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:29:53.316Z",
+   "updatedAt": "2026-12-11T03:29:53.354Z"
+  },
+  "2726": {
+   "id": "2726",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哈夫曼編碼中，編碼長度與什麼成反比？",
+   "hint": "",
+   "options": {
+    "D": "字元集大小",
+    "B": "樹的深度",
+    "C": "編碼字典大小",
+    "A": "字元出現頻率"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2727": {
+   "id": "2727",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "貪婪演算法的解通常比動態規劃？",
+   "hint": "",
+   "options": {
+    "C": "空間需求更大",
+    "A": "更簡單快速",
+    "D": "邏輯更複雜",
+    "B": "更精確"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2728": {
+   "id": "2728",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "貪婪演算法的核心要素包含？",
+   "hint": "",
+   "options": {
+    "C": "動態規劃",
+    "A": "貪婪選擇性質",
+    "D": "回溯",
+    "B": "最佳子結構"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:40:00.657Z",
+   "updatedAt": "2026-12-11T03:40:00.687Z"
+  },
+  "2729": {
+   "id": "2729",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "活動選擇問題中，活動相容的條件是？",
+   "hint": "",
+   "options": {
+    "C": "[si, fi) 與 [sj, fj) 不重疊",
+    "D": "si = sj",
+    "B": "sj >= fi",
+    "A": "si >= fj"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2730": {
+   "id": "2730",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "哈夫曼演算法的步驟包含？",
+   "hint": "",
+   "options": {
+    "B": "構建優先級佇列",
+    "A": "計算字元頻率",
+    "C": "合併最低頻率節點",
+    "D": "隨機分配編碼"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:43:35.985Z",
+   "updatedAt": "2026-12-11T03:46:41.358Z"
+  },
+  "2731": {
+   "id": "2731",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "下列哪些問題通常具有最佳子結構？",
+   "hint": "",
+   "options": {
+    "B": "最小生成樹問題",
+    "C": "背包問題 (部分)",
+    "A": "活動選擇問題",
+    "D": "哈夫曼編碼"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2732": {
+   "id": "2732",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "貪婪策略與動態規劃的比較，正確的有？",
+   "hint": "",
+   "options": {
+    "D": "動態規劃使用重疊子問題",
+    "A": "貪婪策略通常更快",
+    "B": "動態規劃保證全局最佳",
+    "C": "貪婪不總是保證全局最佳"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:29:53.316Z",
+   "updatedAt": "2026-12-11T03:29:53.354Z"
+  },
+  "2733": {
+   "id": "2733",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "哈夫曼編碼生成的碼字特性？",
+   "hint": "",
+   "options": {
+    "A": "沒有一個碼字是另一個的前綴",
+    "B": "頻率越高編碼越短",
+    "D": "頻率越低編碼越短",
+    "C": "總長度為最小"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2734": {
+   "id": "2734",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "貪婪演算法設計的步驟包括？",
+   "hint": "",
+   "options": {
+    "A": "將問題轉化為選擇過程",
+    "D": "進行窮舉搜尋",
+    "C": "證明存在最佳子結構",
+    "B": "證明貪婪選擇導致全局最佳"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:29:53.316Z",
+   "updatedAt": "2026-12-11T03:29:53.354Z"
+  },
+  "2735": {
+   "id": "2735",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "關於哈夫曼樹的敘述，正確的有？",
+   "hint": "",
+   "options": {
+    "B": "葉節點包含原字元",
+    "A": "是一個滿二元樹 (Full binary tree)",
+    "D": "用於資料壓縮",
+    "C": "頻率資訊儲存在葉節點"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:26:04.564Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2736": {
+   "id": "2736",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "貪婪演算法適用的場景？",
+   "hint": "",
+   "options": {
+    "B": "路徑規劃",
+    "C": "編碼壓縮",
+    "A": "資源分配",
+    "D": "棋盤遊戲尋解"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2737": {
+   "id": "2737",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "活動選擇問題的貪婪策略，若選擇結束時間最早的活動，則？",
+   "hint": "",
+   "options": {
+    "D": "需要回溯",
+    "B": "能確保最大化數量",
+    "C": "時間複雜度為 O(n log n)",
+    "A": "留下最多的空間給後續活動"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:29:53.354Z"
+  },
+  "2738": {
+   "id": "2738",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "關於貪婪選擇性質，正確的有？",
+   "hint": "",
+   "options": {
+    "D": "只考慮下一步",
+    "B": "一旦決定，不再後悔",
+    "C": "不需要回溯",
+    "A": "進行局部最佳選擇"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:36:34.762Z",
+   "updatedAt": "2026-12-11T03:36:34.795Z"
+  },
+  "2739": {
+   "id": "2739",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "哈夫曼演算法使用哪些資料結構？",
+   "hint": "",
+   "options": {
+    "A": "優先級佇列 (Priority Queue)",
+    "C": "陣列",
+    "D": "堆疊",
+    "B": "二元樹"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:43:19.706Z",
+   "updatedAt": "2026-12-11T03:43:19.737Z"
+  },
+  "2740": {
+   "id": "2740",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "貪婪演算法可能失敗的原因？",
+   "hint": "",
+   "options": {
+    "C": "不能保證包含所有可能",
+    "A": "無法進行回溯",
+    "D": "輸入資料太大",
+    "B": "過度依賴局部特徵"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2741": {
+   "id": "2741",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "活動選擇問題若使用動態規劃？",
+   "hint": "",
+   "options": {
+    "A": "可以使用",
+    "B": "效率可能低於貪婪",
+    "C": "具有最佳子結構",
+    "D": "結果與貪婪相同"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:26:04.564Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2742": {
+   "id": "2742",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "哈夫曼碼生成的編碼字典，正確的有？",
+   "hint": "",
+   "options": {
+    "C": "頻率與編碼長度相關",
+    "A": "前綴碼",
+    "D": "用於加密",
+    "B": "長度不定"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:40:00.657Z",
+   "updatedAt": "2026-12-11T03:40:00.687Z"
+  },
+  "2743": {
+   "id": "2743",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "下列關於貪婪演算法的敘述，正確的有？",
+   "hint": "",
+   "options": {
+    "C": "通常比窮舉法快",
+    "D": "對於某些問題是最佳解",
+    "A": "設計較為直觀",
+    "B": "不適用於所有最佳化問題"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2744": {
+   "id": "2744",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "哈夫曼演算法的時間複雜度取決於？",
+   "hint": "",
+   "options": {
+    "D": "系統記憶體",
+    "C": "樹的構建",
+    "A": "字元數量 n",
+    "B": "優先佇列的操作"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2745": {
+   "id": "2745",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "活動選擇問題中，若不採取貪婪策略？",
+   "hint": "",
+   "options": {
+    "D": "無法求解",
+    "B": "可以使用動態規劃",
+    "C": "可能會產生次優解",
+    "A": "可以使用窮舉法"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2746": {
+   "id": "2746",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "下列哪些編碼方式利用了字元頻率？",
+   "hint": "",
+   "options": {
+    "C": "Morse Code",
+    "B": "ASCII",
+    "D": "Unicode",
+    "A": "哈夫曼編碼"
+   },
+   "answer": [
+    "A",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2747": {
+   "id": "2747",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "關於貪婪算法的設計，下列敘述正確的是？",
+   "hint": "",
+   "options": {
+    "A": "需證明貪婪選擇的安全性",
+    "D": "必須考慮所有可能性",
+    "C": "貪婪選擇後原問題規模縮小",
+    "B": "通常需要預先排序"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:43:19.706Z",
+   "updatedAt": "2026-12-11T03:43:19.737Z"
+  },
+  "2748": {
+   "id": "2748",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "貪婪演算法每一步做出＿＿＿最佳選擇",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "local"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:29:53.354Z"
+  },
+  "2749": {
+   "id": "2749",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "活動選擇問題目標是選出最大數量的＿＿＿活動",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "compatible"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:26:04.564Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2750": {
+   "id": "2750",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "哈夫曼編碼利用字元的＿＿＿來進行編碼優化",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:22:39.172Z"
+  },
+  "2751": {
+   "id": "2751",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "哈夫曼編碼生成的編碼稱為＿＿＿編碼",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "prefix"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:26:04.564Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2752": {
+   "id": "2752",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "活動選擇問題中，選擇結束時間最早的活動稱為＿＿＿選擇",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "greedy"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2753": {
+   "id": "2753",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "請完成 活動選擇問題（Activity-Selection Problem）虛擬碼\n\nGREEDY-ACTIVITY-SELECTOR(s, f)\n1  n <- length[s]\n2  A <- {a_1}\n3  i <- 1\n4  for m <- 2 to n\n5       do if  ＿＿＿  >= f_i\n6            then A <- A U { ＿＿＿ }\n7                 i <- m\n8  return A\n\n下標請用  _",
+   "hint": "",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "s_m",
+    "a_m"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2754": {
+   "id": "2754",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "哈夫曼樹是一個＿＿＿二元樹",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "full"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:26:04.564Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2755": {
+   "id": "2755",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "活動選擇問題（Activity-Selection Problem）\n\n項目 / 活動 (i) a1 a2 a3 a4 a5 a6  a7  a8  a9 a10 a11\n開始時間    (si) 1  3  0  5  3  5   6   8   8   2  12\n結束時間    (fi) 4  5  6  7  8  9  10  11  12  13  14\n\n寫出最終最優解集合 ＿＿＿",
+   "hint": "請由編號小的寫到大的  EX a1a2a3a10a11",
+   "options": {},
+   "answer": [
+    "a1a4a8a11"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2757": {
+   "id": "2757",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "活動選擇問題（Activity-Selection Problem）\n\n項目 / 活動 (i) a1 a2 a3 a4 a5 a6  a7  a8  a9 a10 a11\n開始時間    (si) 2  1  4  3  6  5   7   9   8  11  13\n結束時間    (fi) 4  5  6  7  8  9  11  12  13  14  16\n\n寫出最終最優解集合中 沒有被選中的項目 ＿＿＿",
+   "hint": "請由編號小的寫到大的  EX a1a2a3a10a11",
+   "options": {},
+   "answer": [
+    "a2a4a6a7a9a10"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:26:04.564Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2758": {
+   "id": "2758",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "有一個背包最多可裝重量 W = 50 公斤的物品。\n現有 3 個物品，其重量與價值如下表所示。\n\n物品 (i)     A       B      C\n價值 (vi)   60     100    120\n重量 (wi)   10 kg   20kg   30kg\n\n請以貪婪演算法（Greedy） 以單位價值最高策略求解  算總價值 ＿＿＿  (填數字)，還有是拿的物品 ＿＿＿  (格式 : ABC)\n請以動態規劃（DP） 求解 算總價值 ＿＿＿  (填數字)，還有是拿的物品 ＿＿＿  (格式 : ABC)",
+   "hint": "",
+   "options": {},
+   "blanks": 4,
+   "answer": [
+    "160",
+    "AB",
+    "220",
+    "BC"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:29:53.316Z",
+   "updatedAt": "2026-12-11T03:29:53.354Z"
+  },
+  "2759": {
+   "id": "2759",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "有一個背包最多可裝重量 W = 40 公斤的物品。\n現有 3 個物品，其重量與價值如下表所示。\n\n物品 (i)     A       B      C     D\n價值 (vi)   70     120    140    60\n重量 (wi)   10 kg   20kg  25kg  15kg\n\n請以貪婪演算法（Greedy） 以單位價值最高策略求解  算總價值 ＿＿＿  (填數字)，還有是拿的物品 ＿＿＿  (格式 : ABC)\n請以動態規劃（DP） 求解 算總價值 ＿＿＿  (填數字)，還有是拿的物品 ＿＿＿  (格式 : ABC)",
+   "hint": "",
+   "options": {},
+   "blanks": 4,
+   "answer": [
+    "190",
+    "AB",
+    "210",
+    "AC"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2760": {
+   "id": "2760",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "貪婪演算法通常能達到＿＿＿時間複雜度",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "optimal"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:29:53.316Z",
+   "updatedAt": "2026-12-11T03:29:53.354Z"
+  },
+  "2761": {
+   "id": "2761",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "已知某檔案中僅包含 6 個字元（a 到 f），其出現頻率如下表所示（單位：百次）。\n\n字元\t                 a\t b\t c\t d\te\tf\n出現頻率 (hundred)\t45\t13\t12\t16\t9\t5\n\n請使用霍夫曼編碼法（Huffman Coding）構建最優前綴碼（Optimal Prefix Code）樹\n\n字元 b 最終霍夫曼編碼 ＿＿＿\n字元 d 最終霍夫曼編碼 ＿＿＿\n字元 f 最終霍夫曼編碼 ＿＿＿\n\n用二進位表示",
+   "hint": "",
+   "options": {},
+   "blanks": 3,
+   "answer": [
+    "101",
+    "111",
+    "1100"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2762": {
+   "id": "2762",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "已知某檔案中僅包含 6 個字元（a 到 f），其出現頻率如下表所示（單位：百次）。\n\n字元\t                 a\t b\t c\t d\te\tf\n出現頻率 (hundred)\t45\t13\t12\t16\t9\t5\n\n請使用霍夫曼編碼法（Huffman Coding）構建最優前綴碼（Optimal Prefix Code）樹\n\n字元 b 最終霍夫曼編碼 ＿＿＿\n字元 c 最終霍夫曼編碼 ＿＿＿\n字元 e 最終霍夫曼編碼 ＿＿＿\n\n用二進位表示",
+   "hint": "",
+   "options": {},
+   "blanks": 3,
+   "answer": [
+    "101",
+    "100",
+    "1101"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:22:39.172Z",
+   "updatedAt": "2026-12-11T03:29:53.354Z"
+  },
+  "2763": {
+   "id": "2763",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "哈夫曼編碼中，頻率最低的字元位於＿＿＿",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "leaves"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
   "2764": {
    "id": "2764",
    "subject": "作業系統",
@@ -59139,6 +60310,86 @@
    "source": "text",
    "createdAt": "2026-12-09T06:10:05.252Z",
    "updatedAt": "2026-12-09T06:10:05.252Z"
+  },
+  "2767@演算法": {
+   "id": "2767@演算法",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "完成 以下的 HUFFMAN 演算法虛擬碼 合併時頻率小的在右、大的在左\n\nHUFFMAN(C)\n1  n <- |C|\n2  Q <- C\n3  for i <- 1 to n - 1\n4       do allocate a new node z\n5             ＿＿＿  <- x <- EXTRACT-MIN(Q)\n6             ＿＿＿  <- y <- EXTRACT-MIN(Q)\n7             ＿＿＿  <- f[x] +  ＿＿＿\n8            INSERT(Q, z)\n9  return EXTRACT-MIN(Q)",
+   "hint": "",
+   "options": {},
+   "blanks": 4,
+   "answer": [
+    "f[z]",
+    "f[y]",
+    "right[z]",
+    "left[z]"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:19:11.815Z",
+   "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2765@演算法": {
+   "id": "2765@演算法",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "已知某檔案中僅包含 6 個字元（a 到 f），其出現頻率如下表所示（單位：百次）。\n\n字元\t                 a\t b\t c\t d\te\tf\n出現頻率 (hundred)\t35\t20\t18\t12     10\t5\n\n請使用霍夫曼編碼法（Huffman Coding）構建最優前綴碼（Optimal Prefix Code）樹\n\n字元 eaf 最終霍夫曼編碼 ＿＿＿\n字元 bed 最終霍夫曼編碼 ＿＿＿\n\n用二進位表示",
+   "hint": "",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "1011111010",
+    "0111100"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:26:04.564Z",
+   "updatedAt": "2026-12-11T03:26:04.606Z"
+  },
+  "2766@演算法": {
+   "id": "2766@演算法",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "完成 以下的 HUFFMAN 演算法虛擬碼 依照課本合併時頻率小的在左、大的在右\n\nHUFFMAN(C)\n1  n <- |C|\n2  Q <- C\n3  for i <- 1 to n - 1\n4       do allocate a new node z\n5             ＿＿＿  <- x <- EXTRACT-MIN(Q)\n6             ＿＿＿  <- y <- EXTRACT-MIN(Q)\n7             ＿＿＿  <- f[x] +  ＿＿＿\n8            INSERT(Q, z)\n9  return EXTRACT-MIN(Q)",
+   "hint": "",
+   "options": {},
+   "blanks": 4,
+   "answer": [
+    "f[z]",
+    "f[y]",
+    "left[z]",
+    "right[z]"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:36:34.762Z",
+   "updatedAt": "2026-12-11T03:36:34.795Z"
+  },
+  "2764@演算法": {
+   "id": "2764@演算法",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "已知某檔案中僅包含 6 個字元（a 到 f），其出現頻率如下表所示（單位：百次）。\n\n字元\t                 a\t b\t c\t d\te\tf\n出現頻率 (hundred)\t35\t20\t18\t12     10\t5\n\n請使用霍夫曼編碼法（Huffman Coding）構建最優前綴碼（Optimal Prefix Code）樹\n\n字元 bad 最終霍夫曼編碼 ＿＿＿\n字元 face 最終霍夫曼編碼 ＿＿＿\n\n用二進位表示",
+   "hint": "",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "011101",
+    "101011001011"
+   ],
+   "note": "",
+   "createdAt": "2026-12-11T03:40:00.657Z",
+   "updatedAt": "2026-12-11T03:40:00.687Z"
   }
  }
 }
