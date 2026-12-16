@@ -21784,10 +21784,12 @@
    "text": "哈夫曼編碼利用字元的＿＿＿來進行編碼優化",
    "hint": "請用小寫英文回答",
    "options": {},
-   "answer": [],
+   "answer": [
+    "frequency"
+   ],
    "note": "",
    "createdAt": "2026-12-11T03:22:39.172Z",
-   "updatedAt": "2026-12-11T03:22:39.172Z"
+   "updatedAt": "2026-12-16T01:44:35.255Z"
   },
   "2751": {
    "id": "2751",
@@ -21875,6 +21877,21 @@
    "note": "",
    "createdAt": "2026-12-11T03:19:11.815Z",
    "updatedAt": "2026-12-11T03:19:11.864Z"
+  },
+  "2756": {
+   "id": "2756",
+   "subject": "演算法",
+   "chapter": "11",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "活動選擇問題（Activity-Selection Problem）\n\n項目 / 活動 (i) a1 a2 a3 a4 a5 a6  a7  a8  a9 a10 a11\n開始時間    (si) 2  1  4  3  6  5   7   9   8  11  13\n結束時間    (fi) 4  5  6  7  8  9  11  12  13  14  16\n\n寫出最終最優解集合 ＿＿＿",
+   "hint": "請由編號小的寫到大的  EX a1a2a3a10a11",
+   "options": {},
+   "answer": [],
+   "note": "",
+   "createdAt": "2026-12-16T01:45:01.572Z",
+   "updatedAt": "2026-12-16T01:45:01.572Z"
   },
   "2757": {
    "id": "2757",
