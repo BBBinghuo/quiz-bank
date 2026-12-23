@@ -18611,6 +18611,28 @@
    "createdAt": "2026-11-27T03:16:23.450Z",
    "updatedAt": "2026-11-27T03:20:21.913Z"
   },
+  "2603": {
+   "id": "2603",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Which page-replacement algorithm tracks the count of page references?",
+   "hint": "",
+   "options": {
+    "B": "LFU",
+    "D": "Second-chance",
+    "C": "FIFO",
+    "A": "LRU"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
   "2604": {
    "id": "2604",
    "subject": "演算法",
@@ -61688,6 +61710,3136 @@
    "note": "",
    "createdAt": "2026-12-23T01:48:41.981Z",
    "updatedAt": "2026-12-23T01:48:42.012Z"
+  },
+  "2620@作業系統": {
+   "id": "2620@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Slab 分配器的優點有哪些？",
+   "hint": "",
+   "options": {
+    "B": "快速分配物件",
+    "D": "僅適用於用戶態",
+    "A": "無碎片化問題",
+    "C": "初始化只需一次"
+   },
+   "answer": [
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2591@作業系統": {
+   "id": "2591@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Which algorithm replaces the page that will not be used for the longest period of time in the future?",
+   "hint": "",
+   "options": {
+    "D": "Second-chance",
+    "C": "Optimal",
+    "A": "FIFO",
+    "B": "LRU"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2629@作業系統": {
+   "id": "2629@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Crucial hardware for VM?",
+   "hint": "",
+   "options": {
+    "B": "TLB",
+    "C": "Secondary storage",
+    "A": "Page Table",
+    "D": "Sound card"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2593@作業系統": {
+   "id": "2593@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪種硬體負責處理分頁中的地址轉換？",
+   "hint": "",
+   "options": {
+    "B": "控制單元",
+    "C": "MMU",
+    "A": "ALU",
+    "D": "DMA 暫存器"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2647@作業系統": {
+   "id": "2647@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "The＿＿＿bit in page replacement reduces unnecessary disk writes.(Please answer in lowercase English)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "modify"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2602@作業系統": {
+   "id": "2602@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "什麼是「需求分頁」？",
+   "hint": "",
+   "options": {
+    "C": "按固定順序加載",
+    "A": "僅在需要時加載頁面",
+    "B": "一次加載所有頁面",
+    "D": "隨機加載"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2638@作業系統": {
+   "id": "2638@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "當系統花費在分頁上的時間多於執行的時間時，這種現象稱為＿＿＿。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "thrashing"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2642@作業系統": {
+   "id": "2642@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "指的是在增加框架數量時，分頁錯誤率反而上升的現象，稱為＿＿＿異常。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "belady's"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2599@作業系統": {
+   "id": "2599@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪種核心分配器會合併相鄰的空閒區塊？",
+   "hint": "",
+   "options": {
+    "A": "Slab",
+    "D": "堆疊",
+    "C": "FIFO",
+    "B": "Buddy System"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2615@作業系統": {
+   "id": "2615@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "關於「寫入時複製」(COW) 的描述哪些正確？",
+   "hint": "",
+   "options": {
+    "A": "共享頁面標記為唯讀",
+    "B": "修改時產生頁面副本",
+    "D": "僅適用於 Windows",
+    "C": "節省記憶體空間"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2653@作業系統": {
+   "id": "2653@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "請求分頁的性能主要取決於＿＿＿錯誤率。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "page"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2641@作業系統": {
+   "id": "2641@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "In demand paging, hardware checks the＿＿＿bit to determine if a page is in memory.(Please answer in lowercase English, leaving a - between each word)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "valid-invalid"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2635@作業系統": {
+   "id": "2635@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "預分頁 (Prepaging) 可能的副作用？",
+   "hint": "",
+   "options": {
+    "B": "浪費 I/O",
+    "A": "浪費記憶體（若頁面未被使用）",
+    "C": "縮短程序啟動時間",
+    "D": "損壞硬碟"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2590@作業系統": {
+   "id": "2590@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What is the main disadvantage of the FIFO page-replacement algorithm?",
+   "hint": "",
+   "options": {
+    "D": "Too slow",
+    "B": "Requires hardware support",
+    "A": "Complex implementation",
+    "C": "Belady's Anomaly"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2597@作業系統": {
+   "id": "2597@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Copy-on-Write is typically used for which system call?",
+   "hint": "",
+   "options": {
+    "C": "wait()",
+    "D": "exit()",
+    "B": "fork()",
+    "A": "exec()"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2617@作業系統": {
+   "id": "2617@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "What factors contribute to thrashing?",
+   "hint": "",
+   "options": {
+    "A": "High degree of multiprogramming",
+    "D": "CPU too fast",
+    "C": "Insufficient physical memory",
+    "B": "Frequent page replacement"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2658@作業系統": {
+   "id": "2658@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "Memory-mapped file I/O is handled by＿＿＿.(Please answer in lowercase English, leaving a space between each word)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "demand paging"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2633@作業系統": {
+   "id": "2633@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Kernel memory allocation techniques?",
+   "hint": "",
+   "options": {
+    "C": "LFU",
+    "D": "FIFO",
+    "A": "Buddy System",
+    "B": "Slab Allocation"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2608@作業系統": {
+   "id": "2608@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "How does virtual address space typically grow?",
+   "hint": "",
+   "options": {
+    "D": "Down only",
+    "C": "Up only",
+    "A": "Mid outwards",
+    "B": "Down (stack) and up (heap)"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2618@作業系統": {
+   "id": "2618@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "下列關於工作集 (Working-Set) 的敘述哪些正確？",
+   "hint": "",
+   "options": {
+    "D": "大小是固定的",
+    "B": "隨時間動態變化",
+    "A": "是程序最近使用的頁面集合",
+    "C": "用於防止抖動"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2611@作業系統": {
+   "id": "2611@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "If a system supports TLB, what is affected?",
+   "hint": "",
+   "options": {
+    "A": "Increase disk capacity",
+    "C": "Increase page faults",
+    "D": "Reduce registers",
+    "B": "Speed up translation"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2650@作業系統": {
+   "id": "2650@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "Slab 分配器利用＿＿＿來存放相同類型的物件，如 process descriptors。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "cache"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2655@作業系統": {
+   "id": "2655@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "＿＿＿置換演算法通常作為比較的基準，因為它能產生最低的分頁錯誤率。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "optimal"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2636@作業系統": {
+   "id": "2636@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "TLB Reach 的定義包含哪些要素？",
+   "hint": "",
+   "options": {
+    "D": "磁碟速度",
+    "B": "頁面大小",
+    "A": "TLB 條目數量",
+    "C": "CPU 核心數"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2659@作業系統": {
+   "id": "2659@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "In＿＿＿allocation, frames are given based on priority.(Please answer in lowercase English)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "priority"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:30:04.196Z",
+   "updatedAt": "2026-12-23T05:30:04.301Z"
+  },
+  "2644@作業系統": {
+   "id": "2644@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "Using＿＿＿, parent and child share pages until modification.(Please answer in lowercase English, leaving a space between each word)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "copy on write"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2660@作業系統": {
+   "id": "2660@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "In Windows, low memory triggers working set＿＿＿.(Please answer in lowercase English)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "trimming"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2631@作業系統": {
+   "id": "2631@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "導致頁面錯誤的常見原因？",
+   "hint": "",
+   "options": {
+    "C": "頁面被換出",
+    "D": "CPU 過熱",
+    "B": "程式邏輯錯誤 (無效訪問)",
+    "A": "頁面不在物理記憶體"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2612@作業系統": {
+   "id": "2612@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪種分頁方法將文件與程序位址空間關聯？",
+   "hint": "",
+   "options": {
+    "D": "二進位分頁",
+    "C": "虛擬分頁",
+    "B": "記憶體映射文件 (Memory-mapped files)",
+    "A": "需求分頁"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2623@作業系統": {
+   "id": "2623@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "減少頁面錯誤率的方法有哪些？",
+   "hint": "",
+   "options": {
+    "A": "增加框架數量",
+    "D": "關閉虛擬記憶體",
+    "C": "增加程序的局部性",
+    "B": "選擇更好的置換演算法"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2625@作業系統": {
+   "id": "2625@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Components of Second-chance algorithm?",
+   "hint": "",
+   "options": {
+    "A": "Reference bit",
+    "C": "Modify bit",
+    "D": "LIFO stack",
+    "B": "FIFO queue"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2627@作業系統": {
+   "id": "2627@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "分頁錯誤處理中，哪些時間屬於有效存取時間 (EAT) 的一部分？",
+   "hint": "",
+   "options": {
+    "A": "服務頁面錯誤的時間",
+    "C": "重新啟動指令的時間",
+    "D": "CPU 暫存器訪問時間",
+    "B": "讀入頁面的時間"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2622@作業系統": {
+   "id": "2622@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Common frame allocation algorithms?",
+   "hint": "",
+   "options": {
+    "D": "Dynamic random",
+    "B": "Proportional",
+    "A": "Fixed",
+    "C": "Priority"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2604@作業系統": {
+   "id": "2604@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "修改位元 (Modify bit / Dirty bit) 的主要用途是？",
+   "hint": "",
+   "options": {
+    "D": "加快 CPU 運算",
+    "A": "檢查頁面權限",
+    "B": "減少頁面換出的寫入次數",
+    "C": "排序頁面"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2619@作業系統": {
+   "id": "2619@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Buddy System 的優缺點包括？",
+   "hint": "",
+   "options": {
+    "A": "快速合併相鄰區塊",
+    "B": "內部碎片化",
+    "D": "外部碎片化嚴重",
+    "C": "實作簡單"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2637@作業系統": {
+   "id": "2637@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Why Slab is more efficient than Buddy?",
+   "hint": "",
+   "options": {
+    "A": "Objects pre-initialized",
+    "D": "Less code",
+    "C": "Avoid paging",
+    "B": "Less fragmentation"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2649@作業系統": {
+   "id": "2649@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "With partial loading,＿＿＿utilization and throughput increase.\n(Please answer using English abbreviations in uppercase.)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "CPU"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2596@作業系統": {
+   "id": "2596@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What happens when physical memory is insufficient to support the set of active processes?",
+   "hint": "",
+   "options": {
+    "B": "Thrashing",
+    "C": "Automatic shutdown",
+    "A": "Speed up execution",
+    "D": "Process merging"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2626@作業系統": {
+   "id": "2626@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Virtual memory can be implemented via?",
+   "hint": "",
+   "options": {
+    "A": "Demand paging",
+    "B": "Demand segmentation",
+    "C": "Software only",
+    "D": "Hardware only"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2606@作業系統": {
+   "id": "2606@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "In the stack implementation of LRU, where is the most recently used page?",
+   "hint": "",
+   "options": {
+    "D": "Random",
+    "A": "Bottom",
+    "B": "Middle",
+    "C": "Top"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2640@作業系統": {
+   "id": "2640@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "為了處理核心記憶體分配，核心常使用＿＿＿分配器或＿＿＿分配器。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "buddy",
+    "slab"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2639@作業系統": {
+   "id": "2639@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "＿＿＿page replacement algorithm replaces the page that has not been used for the longest period of time. (Please answer using English abbreviations in uppercase.)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "LRU"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2607@作業系統": {
+   "id": "2607@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "全域置換 (Global Replacement) 的特點是？",
+   "hint": "",
+   "options": {
+    "B": "可從所有框架中挑選",
+    "A": "只從程序自身的框架中挑選",
+    "C": "不准置換",
+    "D": "僅置換核心頁面"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2654@作業系統": {
+   "id": "2654@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "In Buddy system, if a 256KB block splits, it creates two＿＿＿KB blocks.(Please answer in number)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "128"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2592@作業系統": {
+   "id": "2592@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "虛擬記憶體的主要目的是什麼？",
+   "hint": "",
+   "options": {
+    "C": "減少 CPU 負載",
+    "A": "增加硬碟速度",
+    "D": "取代 L1 快取",
+    "B": "分離邏輯記憶體與物理記憶體"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:33:14.869Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "t1l4id6f": {
+   "id": "t1l4id6f",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "在 ＿＿＿ 分配策略中，框架是根據程序的優先級而不是大小來分配的。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "priority"
+   ],
+   "lines": [
+    "priority"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:33:14.950Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "t14o673z": {
+   "id": "t14o673z",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "記憶體映射文件的 I/O 是透過 ＿＿＿ 來處理的，而不是 read() 系統調用。",
+   "hint": "請用小寫英文回答字母間留一個空白",
+   "options": {},
+   "answer": [
+    "demand paging"
+   ],
+   "lines": [
+    "demand paging"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:33:14.950Z",
+   "updatedAt": "2026-12-23T05:33:14.950Z"
+  },
+  "2611@作業系統~1aknnrc": {
+   "id": "2611@作業系統~1aknnrc",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "如果一個系統支持 TLB，這會影響什麼？",
+   "hint": "",
+   "options": {
+    "B": "加快位址轉換速度",
+    "C": "增加頁面錯誤率",
+    "D": "減少暫存器數量",
+    "A": "增加磁碟容量"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2652@作業系統": {
+   "id": "2652@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "Virtual to physical address translation is handled by＿＿＿.\n(Please answer using English abbreviations in uppercase.)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "MMU"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2623@作業系統~1lectau": {
+   "id": "2623@作業系統~1lectau",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Ways to reduce page fault rate?",
+   "hint": "",
+   "options": {
+    "D": "Disable virtual memory",
+    "C": "Improve locality",
+    "A": "Increase frames",
+    "B": "Better algorithm"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2588@作業系統": {
+   "id": "2588@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪種技術允許執行不完全在記憶體中的程序？",
+   "hint": "",
+   "options": {
+    "B": "虛擬記憶體",
+    "C": "快取",
+    "D": "暫存器",
+    "A": "分段"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2656@作業系統": {
+   "id": "2656@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "For faster translation, hardware uses＿＿＿.\n(Please answer using English abbreviations in uppercase.)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "tlb"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2605@作業系統": {
+   "id": "2605@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Which allocation strategy divides frames equally among all processes?",
+   "hint": "",
+   "options": {
+    "A": "Proportional",
+    "D": "Dynamic",
+    "B": "Equal allocation",
+    "C": "Priority"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2619@作業系統~1dgj6vw": {
+   "id": "2619@作業系統~1dgj6vw",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "What are pros/cons of the Buddy System?",
+   "hint": "",
+   "options": {
+    "B": "Internal fragmentation",
+    "C": "Easy implementation",
+    "D": "Heavy external fragmentation",
+    "A": "Fast merging"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2621@作業系統": {
+   "id": "2621@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Characteristics of Memory-mapped files?",
+   "hint": "",
+   "options": {
+    "A": "Disk blocks to memory pages",
+    "C": "Inter-process communication",
+    "D": "No virtual address used",
+    "B": "Faster file access"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2606@作業系統~1j1p9n9": {
+   "id": "2606@作業系統~1j1p9n9",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "LRU 的堆疊實作法中，最近使用的頁面在哪裡？",
+   "hint": "",
+   "options": {
+    "B": "堆疊中間",
+    "A": "堆疊底部",
+    "C": "堆疊頂部",
+    "D": "隨機位置"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2657@作業系統": {
+   "id": "2657@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "當一個程序在執行時，它傾向於訪問一組集中的頁面，這稱為＿＿＿性。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "locality"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2612@作業系統~czdo27": {
+   "id": "2612@作業系統~czdo27",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Which method associates a file with a process's address space?",
+   "hint": "",
+   "options": {
+    "C": "Virtual paging",
+    "D": "Binary paging",
+    "B": "Memory-mapped files",
+    "A": "Demand paging"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2636@作業系統~q9e9gm": {
+   "id": "2636@作業系統~q9e9gm",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Components of TLB Reach?",
+   "hint": "",
+   "options": {
+    "B": "Page size",
+    "D": "Disk speed",
+    "C": "CPU cores",
+    "A": "TLB entries"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2615@作業系統~uplg5s": {
+   "id": "2615@作業系統~uplg5s",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Which are true about Copy-on-Write?",
+   "hint": "",
+   "options": {
+    "A": "Shared pages marked read-only",
+    "B": "Copy on modification",
+    "D": "Windows only",
+    "C": "Saves memory"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:36:26.364Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "twxz28y": {
+   "id": "twxz28y",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "在 Buddy 系統中，若一個 256KB 的區塊分裂，會產生兩個 ＿＿＿ KB 的區塊。",
+   "hint": "請用數字",
+   "options": {},
+   "answer": [
+    "128"
+   ],
+   "lines": [
+    "128"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:36:26.438Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "t1ik9ufx": {
+   "id": "t1ik9ufx",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "recall",
+   "text": "下列哪些屬於核心記憶體分配技術？",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "Buddy System\nSlab Allocation"
+   ],
+   "lines": [
+    "Buddy System",
+    "Slab Allocation"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:36:26.438Z",
+   "updatedAt": "2026-12-23T05:36:26.438Z"
+  },
+  "2643@作業系統": {
+   "id": "2643@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "＿＿＿algorithm is a modified FIFO that checks the reference bit.(Please answer in lowercase English, leaving a space between each word)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "second chance"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2646@作業系統": {
+   "id": "2646@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "當一個程序需要新框架但沒有空閒框架時，必須執行＿＿＿。",
+   "hint": "請用小寫英文回答字母間留一個空白",
+   "options": {},
+   "answer": [
+    "page replacement"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2617@作業系統~109j9s5": {
+   "id": "2617@作業系統~109j9s5",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "導致抖動 (Thrashing) 的因素可能有哪些？",
+   "hint": "",
+   "options": {
+    "A": "多工程序程度過高",
+    "D": "CPU 運算太快",
+    "B": "頻繁的頁面置換",
+    "C": "物理記憶體嚴重不足"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2645@作業系統": {
+   "id": "2645@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "The＿＿＿model is based on locality, defining needed pages.(Please answer in lowercase English, leaving a - between each word)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "working-set"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2594@作業系統": {
+   "id": "2594@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "在請求分頁中，當有效位為 0 時代表什麼？",
+   "hint": "",
+   "options": {
+    "A": "頁面無效或在磁碟上",
+    "B": "頁面已損毀",
+    "C": "頁面在快取中",
+    "D": "頁面受保護"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2600@作業系統": {
+   "id": "2600@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "A Slab in the Slab allocator consists of what?",
+   "hint": "",
+   "options": {
+    "D": "Disk blocks",
+    "A": "Registers",
+    "B": "Virtual address space",
+    "C": "One or more physically contiguous pages"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2610@作業系統": {
+   "id": "2610@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "頁面錯誤延遲 (Page-fault latency) 主要受什麼影響？",
+   "hint": "",
+   "options": {
+    "B": "磁碟訪問時間",
+    "A": "CPU 時脈",
+    "C": "RAM 頻寬",
+    "D": "匯流排寬度"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2634@作業系統": {
+   "id": "2634@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "如何監測抖動 (Thrashing)？",
+   "hint": "",
+   "options": {
+    "C": "系統反應變慢",
+    "D": "硬碟燈狂閃",
+    "B": "檢查分頁錯誤率上升",
+    "A": "檢查 CPU 利用率下降"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2632@作業系統": {
+   "id": "2632@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Limits of Optimal algorithm?",
+   "hint": "",
+   "options": {
+    "A": "Needs future knowledge",
+    "D": "Worst performance",
+    "B": "Not implementable",
+    "C": "Used as benchmark"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2629@作業系統~1eeu72n": {
+   "id": "2629@作業系統~1eeu72n",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "哪些硬體支持對虛擬記憶體至關重要？",
+   "hint": "",
+   "options": {
+    "D": "聲卡",
+    "B": "TLB",
+    "C": "次級儲存 (Disk)",
+    "A": "頁面表 (Page Table)"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2628@作業系統": {
+   "id": "2628@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "下列關於「有效-無效位」的描述正確的是？",
+   "hint": "",
+   "options": {
+    "D": "僅由 CPU 決定",
+    "A": "1 代表在記憶體中",
+    "B": "0 代表在磁碟上",
+    "C": "在頁面表中維護"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2601@作業系統": {
+   "id": "2601@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "預分頁 (Prepaging) 的目的是什麼？",
+   "hint": "",
+   "options": {
+    "C": "簡化編譯器",
+    "A": "減少初始頁面錯誤次數",
+    "D": "防止病毒",
+    "B": "增加硬碟剩餘空間"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2614@作業系統": {
+   "id": "2614@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "處理「頁面錯誤」的步驟包括哪些？",
+   "hint": "",
+   "options": {
+    "B": "尋找空閒框架",
+    "A": "檢查內部表格",
+    "D": "更新頁面表",
+    "C": "將頁面讀入框架"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2637@作業系統~5v60pk": {
+   "id": "2637@作業系統~5v60pk",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "為什麼 Slab 分配器比 Buddy 效率高？",
+   "hint": "",
+   "options": {
+    "D": "程式碼量少",
+    "A": "物件已預先初始化",
+    "C": "避免頻繁的分頁操作",
+    "B": "減少碎片化"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2661@作業系統": {
+   "id": "2661@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "如果一個頁面在 TLB 中找不到，則會發生＿＿＿。",
+   "hint": "請用小寫英文回答字母間留一個空白",
+   "options": {},
+   "answer": [
+    "tlb miss"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:39:36.572Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "t1e12049": {
+   "id": "t1e12049",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "The phenomenon where page fault rate increases with more frames is called ＿＿＿ anomaly.(Please answer in lowercase English)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "belady's"
+   ],
+   "lines": [
+    "belady's"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:39:36.646Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "t6kth1z": {
+   "id": "t6kth1z",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "Performance of demand paging depends on ＿＿＿ fault rate.(Please answer in lowercase English)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "page"
+   ],
+   "lines": [
+    "page"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:39:36.646Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "t3vqtdw": {
+   "id": "t3vqtdw",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "在 Windows 中，當空閒記憶體低於閾值時，會觸發工作集 ＿＿＿ 。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "trimming"
+   ],
+   "lines": [
+    "trimming"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:39:36.646Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "tn0z8nu": {
+   "id": "tn0z8nu",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "頁面置換中的 ＿＿＿ 位元可以減少不必要的磁碟寫入次數。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "modify"
+   ],
+   "lines": [
+    "modify"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:39:36.646Z",
+   "updatedAt": "2026-12-23T05:39:36.646Z"
+  },
+  "2651@作業系統": {
+   "id": "2651@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "＿＿＿分頁是指在進程啟動前先預載入可能需要的頁面。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "prepaging"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:42:55.940Z",
+   "updatedAt": "2026-12-23T05:42:56.003Z"
+  },
+  "2609@作業系統": {
+   "id": "2609@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "什麼情況下會出現「稀疏」(Sparse) 位址空間？",
+   "hint": "",
+   "options": {
+    "C": "只有一個頁面",
+    "D": "物理記憶體極大",
+    "B": "包含大量未使用的孔洞",
+    "A": "記憶體全滿"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:42:55.940Z",
+   "updatedAt": "2026-12-23T05:42:56.003Z"
+  },
+  "2589@作業系統": {
+   "id": "2589@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "當一個程序引用尚未加載到物理記憶體的頁面時，會發生什麼？",
+   "hint": "",
+   "options": {
+    "A": "系統當機",
+    "B": "頁面錯誤 (Page Fault)",
+    "D": "核心恐慌",
+    "C": "分段錯誤"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:42:55.940Z",
+   "updatedAt": "2026-12-23T05:42:56.003Z"
+  },
+  "2620@作業系統~68qbbr": {
+   "id": "2620@作業系統~68qbbr",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "What are benefits of the Slab allocator?",
+   "hint": "",
+   "options": {
+    "A": "No fragmentation",
+    "C": "One-time initialization",
+    "D": "User mode only",
+    "B": "Fast object allocation"
+   },
+   "answer": [
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:42:55.940Z",
+   "updatedAt": "2026-12-23T05:42:56.003Z"
+  },
+  "2648@作業系統": {
+   "id": "2648@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "虛擬記憶體的大小受到＿＿＿系統的位址限制，而非物理記憶體的限制。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "computer"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:42:55.940Z",
+   "updatedAt": "2026-12-23T05:42:56.003Z"
+  },
+  "2603~q3y3xt": {
+   "id": "2603~q3y3xt",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪種頁面置換演算法追蹤頁面被使用的計數？",
+   "hint": "",
+   "options": {
+    "A": "LRU",
+    "B": "LFU (Least Frequently Used)",
+    "C": "FIFO",
+    "D": "二次機會"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:42:55.940Z",
+   "updatedAt": "2026-12-23T05:42:56.003Z"
+  },
+  "2588@作業系統~bnyip5": {
+   "id": "2588@作業系統~bnyip5",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Which technique allows the execution of processes that are not completely in memory?",
+   "hint": "",
+   "options": {
+    "A": "Segmentation",
+    "D": "Registers",
+    "C": "Caching",
+    "B": "Virtual Memory"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:42:55.940Z",
+   "updatedAt": "2026-12-23T05:42:56.003Z"
+  },
+  "2630@作業系統": {
+   "id": "2630@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Characteristics of Local Replacement?",
+   "hint": "",
+   "options": {
+    "A": "Pick from own frames",
+    "D": "Steal from others",
+    "B": "Fairer",
+    "C": "Potential idle frames"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:42:55.940Z",
+   "updatedAt": "2026-12-23T05:42:56.003Z"
+  },
+  "twks2bf": {
+   "id": "twks2bf",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "＿＿＿ 模型基於局部性假設，定義了一個程序在特定時間內需要的頁面集合。",
+   "hint": "請用英文小寫回答，單字間留 -",
+   "options": {},
+   "answer": [
+    "working-set"
+   ],
+   "lines": [
+    "working-set"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:42:56.003Z",
+   "updatedAt": "2026-12-23T05:42:56.003Z"
+  },
+  "t1yp1tpi": {
+   "id": "t1yp1tpi",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "＿＿＿ algorithm is a benchmark for lowest page faults.(Please answer in lowercase English)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "optimal"
+   ],
+   "lines": [
+    "optimal"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:42:56.003Z",
+   "updatedAt": "2026-12-23T05:42:56.003Z"
+  },
+  "2634@作業系統~97gugr": {
+   "id": "2634@作業系統~97gugr",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "How to monitor thrashing?",
+   "hint": "",
+   "options": {
+    "B": "High page fault rate",
+    "A": "Low CPU utilization",
+    "C": "Slow response",
+    "D": "High disk activity"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:47:45.739Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "2600@作業系統~1b4syin": {
+   "id": "2600@作業系統~1b4syin",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Slab 分配器中的「Slab」由什麼組成？",
+   "hint": "",
+   "options": {
+    "A": "暫存器",
+    "D": "硬碟區塊",
+    "C": "物理上連續的一或多個頁面",
+    "B": "虛擬位址空間"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:47:45.739Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "2626@作業系統~f6caxv": {
+   "id": "2626@作業系統~f6caxv",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "虛擬記憶體可以透過哪些方式實現？",
+   "hint": "",
+   "options": {
+    "A": "需求分頁",
+    "C": "只有軟體",
+    "B": "需求分段",
+    "D": "只有硬體"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:47:45.739Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "2609@作業系統~lhx7z7": {
+   "id": "2609@作業系統~lhx7z7",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "When does a sparse address space occur?",
+   "hint": "",
+   "options": {
+    "D": "Large physical memory",
+    "C": "Only one page",
+    "B": "Contains large unused holes",
+    "A": "Memory full"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:47:45.739Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "2598@作業系統": {
+   "id": "2598@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "工作集模型 (Working-set model) 主要是為了防止什麼？",
+   "hint": "",
+   "options": {
+    "D": "優先權反轉",
+    "B": "抖動 (Thrashing)",
+    "C": "分段錯誤",
+    "A": "死結"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:47:45.739Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "2635@作業系統~xtqxg1": {
+   "id": "2635@作業系統~xtqxg1",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Side effects of prepaging?",
+   "hint": "",
+   "options": {
+    "B": "Waste I/O",
+    "D": "Damage disk",
+    "A": "Waste RAM",
+    "C": "Shorten startup"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:47:45.739Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "2595@作業系統": {
+   "id": "2595@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪種頁面置換演算法近似 LRU 並使用參照位？",
+   "hint": "",
+   "options": {
+    "A": "最優 (Optimal)",
+    "D": "隨機",
+    "B": "二次機會 (Second-chance)",
+    "C": "FIFO"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:47:45.739Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "titccz5": {
+   "id": "titccz5",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "A process tends to access a specific set of pages, called ＿＿＿ .(Please answer in lowercase English)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "locality"
+   ],
+   "lines": [
+    "locality"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:47:45.802Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "tmqdl8y": {
+   "id": "tmqdl8y",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "For kernel memory allocation, the kernel often uses the ＿＿＿ allocator or ＿＿＿ allocator.(Please answer in lowercase English)",
+   "hint": "",
+   "options": {},
+   "blanks": 2,
+   "answer": [
+    "buddy",
+    "slab"
+   ],
+   "lines": [
+    "buddy/slab"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:47:45.802Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "t8ahb0b": {
+   "id": "t8ahb0b",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "If a page is not in TLB, a ＿＿＿ occurs.(Please answer in lowercase English, leaving a space between each word)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "tlb miss"
+   ],
+   "lines": [
+    "tlb miss"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:47:45.802Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "tbd66h7": {
+   "id": "tbd66h7",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "使用 ＿＿＿ 技術，父子進程在 fork() 後可以共享相同的物理頁面，直到其中一方修改內容。",
+   "hint": "請用小寫英文回答字母間留一個空白",
+   "options": {},
+   "answer": [
+    "copy on write"
+   ],
+   "lines": [
+    "copy on write"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:47:45.802Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "tdhczlb": {
+   "id": "tdhczlb",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "recall",
+   "text": "「寫入時複製」(Copy-on-Write) 通常用於哪種系統調用？",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "fork()"
+   ],
+   "lines": [
+    "fork()"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:47:45.802Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "t9cgmdu": {
+   "id": "t9cgmdu",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "＿＿＿ 頁面置換演算法會取代最近最少使用的頁面。",
+   "hint": "請用英文簡寫並用大寫回答",
+   "options": {},
+   "answer": [
+    "LRU"
+   ],
+   "lines": [
+    "LRU"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:47:45.802Z",
+   "updatedAt": "2026-12-23T05:47:45.802Z"
+  },
+  "2591@作業系統~gv5djl": {
+   "id": "2591@作業系統~gv5djl",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪種演算法置換未來最長時間內不會被使用的頁面？",
+   "hint": "",
+   "options": {
+    "C": "最優 (Optimal)",
+    "A": "FIFO",
+    "B": "LRU",
+    "D": "二次機會"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:50:50.757Z",
+   "updatedAt": "2026-12-23T05:50:50.822Z"
+  },
+  "2599@作業系統~1ykw3a3": {
+   "id": "2599@作業系統~1ykw3a3",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Which kernel allocator merges adjacent free blocks?",
+   "hint": "",
+   "options": {
+    "D": "Stack",
+    "C": "FIFO",
+    "B": "Buddy System",
+    "A": "Slab"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:50:50.757Z",
+   "updatedAt": "2026-12-23T05:50:50.822Z"
+  },
+  "2613@作業系統": {
+   "id": "2613@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Which are benefits of virtual memory?",
+   "hint": "",
+   "options": {
+    "C": "Less I/O needed",
+    "A": "Programs not constrained by RAM",
+    "B": "More programs can run",
+    "D": "Increased CPU utilization"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:50:50.757Z",
+   "updatedAt": "2026-12-23T05:50:50.822Z"
+  },
+  "2608@作業系統~1mcxjtq": {
+   "id": "2608@作業系統~1mcxjtq",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "虛擬位址空間通常如何增長？",
+   "hint": "",
+   "options": {
+    "C": "僅向上",
+    "A": "從中間向兩端",
+    "B": "向下（堆疊）與向上（堆）",
+    "D": "僅向下"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:50:50.757Z",
+   "updatedAt": "2026-12-23T05:50:50.822Z"
+  },
+  "2605@作業系統~iv4si5": {
+   "id": "2605@作業系統~iv4si5",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "哪種分配策略在所有程序間平均分配框架？",
+   "hint": "",
+   "options": {
+    "D": "動態分配",
+    "C": "優先權分配",
+    "A": "比例分配",
+    "B": "固定分配"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:50:50.757Z",
+   "updatedAt": "2026-12-23T05:50:50.822Z"
+  },
+  "2601@作業系統~18ain8o": {
+   "id": "2601@作業系統~18ain8o",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What is the purpose of prepaging?",
+   "hint": "",
+   "options": {
+    "D": "Prevent viruses",
+    "B": "Increase disk space",
+    "C": "Simplify compiler",
+    "A": "Reduce initial page faults"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:50:50.757Z",
+   "updatedAt": "2026-12-23T05:50:50.822Z"
+  },
+  "t13grd0q": {
+   "id": "t13grd0q",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "為了加快位址轉換，硬體使用一種特殊的快速查詢硬體快取稱為 ＿＿＿ 。",
+   "hint": "請用英文簡寫並用大寫回答",
+   "options": {},
+   "answer": [
+    "tlb"
+   ],
+   "lines": [
+    "tlb"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:50:50.822Z",
+   "updatedAt": "2026-12-23T05:50:50.822Z"
+  },
+  "t11cfajb": {
+   "id": "t11cfajb",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "虛擬位址到物理位址的轉換是由硬體中的 ＿＿＿ 負責。",
+   "hint": "請用英文簡寫並用大寫回答",
+   "options": {},
+   "answer": [
+    "MMU"
+   ],
+   "lines": [
+    "MMU"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:50:50.822Z",
+   "updatedAt": "2026-12-23T05:50:50.822Z"
+  },
+  "2622@作業系統~1bm0z7e": {
+   "id": "2622@作業系統~1bm0z7e",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "常見的分頁分配演算法包括？",
+   "hint": "",
+   "options": {
+    "B": "比例分配",
+    "C": "優先權分配",
+    "A": "固定分配",
+    "D": "動態隨機分配"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:54:02.131Z",
+   "updatedAt": "2026-12-23T05:54:02.194Z"
+  },
+  "2595@作業系統~be4g4k": {
+   "id": "2595@作業系統~be4g4k",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "Which page-replacement algorithm approximates LRU using a reference bit?",
+   "hint": "",
+   "options": {
+    "C": "FIFO",
+    "A": "Optimal",
+    "B": "Second-chance",
+    "D": "Random"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:54:02.131Z",
+   "updatedAt": "2026-12-23T05:54:02.194Z"
+  },
+  "2627@作業系統~qkyx7s": {
+   "id": "2627@作業系統~qkyx7s",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Parts of Effective Access Time (EAT)?",
+   "hint": "",
+   "options": {
+    "A": "Service fault time",
+    "D": "Register access time",
+    "C": "Restart time",
+    "B": "Read page time"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:54:02.131Z",
+   "updatedAt": "2026-12-23T05:54:02.194Z"
+  },
+  "2621@作業系統~nf5odi": {
+   "id": "2621@作業系統~nf5odi",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "記憶體映射文件 (Memory-mapped files) 的特點？",
+   "hint": "",
+   "options": {
+    "A": "將磁碟塊映射到內存頁",
+    "B": "加快文件讀寫",
+    "C": "可用於進程間通訊",
+    "D": "不佔用虛擬位址"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:54:02.131Z",
+   "updatedAt": "2026-12-23T05:54:02.194Z"
+  },
+  "2607@作業系統~w76t1k": {
+   "id": "2607@作業系統~w76t1k",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What is a characteristic of Global Replacement?",
+   "hint": "",
+   "options": {
+    "B": "Pick from all frames",
+    "A": "Pick from process's own frames",
+    "D": "Only replace kernel pages",
+    "C": "No replacement allowed"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:54:02.131Z",
+   "updatedAt": "2026-12-23T05:54:02.194Z"
+  },
+  "2610@作業系統~rcmry5": {
+   "id": "2610@作業系統~rcmry5",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What mainly affects page-fault latency?",
+   "hint": "",
+   "options": {
+    "A": "CPU clock",
+    "D": "Bus width",
+    "B": "Disk access time",
+    "C": "RAM bandwidth"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:54:02.131Z",
+   "updatedAt": "2026-12-23T05:54:02.194Z"
+  },
+  "2632@作業系統~1tcggyk": {
+   "id": "2632@作業系統~1tcggyk",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "最優置換演算法 (Optimal) 的限制？",
+   "hint": "",
+   "options": {
+    "C": "常用作基準測試",
+    "B": "無法在現實中完美實作",
+    "A": "需要預知未來",
+    "D": "效能最差"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:54:02.131Z",
+   "updatedAt": "2026-12-23T05:54:02.194Z"
+  },
+  "t1rxnxub": {
+   "id": "t1rxnxub",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "When a system spends more time paging than executing, it is called ＿＿＿ .",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "thrashing"
+   ],
+   "lines": [
+    "thrashing"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:54:02.194Z",
+   "updatedAt": "2026-12-23T05:54:02.194Z"
+  },
+  "2662@作業系統": {
+   "id": "2662@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "fill",
+   "text": "TLB＿＿＿是指 TLB 條目數乘以頁面大小。",
+   "hint": "請用小寫英文回答",
+   "options": {},
+   "answer": [
+    "reach"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:57:08.028Z",
+   "updatedAt": "2026-12-23T05:57:22.710Z"
+  },
+  "2618@作業系統~1fwqu37": {
+   "id": "2618@作業系統~1fwqu37",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Which are true about the Working-Set?",
+   "hint": "",
+   "options": {
+    "B": "Changes over time",
+    "C": "Prevents thrashing",
+    "A": "Pages recently used",
+    "D": "Size is fixed"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:57:08.028Z",
+   "updatedAt": "2026-12-23T05:57:22.710Z"
+  },
+  "2589@作業系統~hglqw9": {
+   "id": "2589@作業系統~hglqw9",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What occurs when a process references a page that is not currently in physical memory?",
+   "hint": "",
+   "options": {
+    "B": "Page Fault",
+    "A": "System crash",
+    "D": "Kernel panic",
+    "C": "Segmentation fault"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T05:57:08.028Z",
+   "updatedAt": "2026-12-23T05:57:22.710Z"
+  },
+  "t1dwa0f": {
+   "id": "t1dwa0f",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "只有部分加載的程式執行時， ＿＿＿ 利用率和吞吐量可以同時提高。",
+   "hint": "請用英文簡寫並用大寫回答",
+   "options": {},
+   "answer": [
+    "CPU"
+   ],
+   "lines": [
+    "CPU"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:57:22.710Z",
+   "updatedAt": "2026-12-23T05:57:22.710Z"
+  },
+  "tkm7ksp": {
+   "id": "tkm7ksp",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "Virtual memory size is limited by the ＿＿＿ system's addressing.(Please answer in lowercase English)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "computer"
+   ],
+   "lines": [
+    "computer"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T05:57:22.710Z",
+   "updatedAt": "2026-12-23T05:57:22.710Z"
+  },
+  "2616@作業系統": {
+   "id": "2616@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "下列哪些屬於頁面置換演算法？",
+   "hint": "",
+   "options": {
+    "C": "Optimal",
+    "D": "SJF",
+    "A": "FIFO",
+    "B": "LRU"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:01:04.269Z",
+   "updatedAt": "2026-12-23T06:01:04.327Z"
+  },
+  "2602@作業系統~1tdzzbh": {
+   "id": "2602@作業系統~1tdzzbh",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What is demand paging?",
+   "hint": "",
+   "options": {
+    "C": "Load in fixed order",
+    "D": "Load randomly",
+    "B": "Load all pages at once",
+    "A": "Load pages only when needed"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:01:04.269Z",
+   "updatedAt": "2026-12-23T06:01:04.327Z"
+  },
+  "2590@作業系統~hujou": {
+   "id": "2590@作業系統~hujou",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "FIFO 頁面置換演算法的主要缺點是什麼？",
+   "hint": "",
+   "options": {
+    "A": "實作複雜",
+    "D": "速度太慢",
+    "B": "需要硬體支持",
+    "C": "貝拉迪異常 (Belady's Anomaly)"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:01:04.269Z",
+   "updatedAt": "2026-12-23T06:01:04.327Z"
+  },
+  "2624@作業系統": {
+   "id": "2624@作業系統",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "Possible implementations of LRU?",
+   "hint": "",
+   "options": {
+    "C": "Linked list",
+    "B": "Stack",
+    "D": "Hash table",
+    "A": "Counters"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:01:04.269Z",
+   "updatedAt": "2026-12-23T06:01:04.327Z"
+  },
+  "t1r0om2z": {
+   "id": "t1r0om2z",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "在需求分頁中，硬體會檢查 ＿＿＿ 位元來判斷頁面是否在記憶體中。",
+   "hint": "請用小寫英文回答，單字間留 -",
+   "options": {},
+   "answer": [
+    "valid-invalid"
+   ],
+   "lines": [
+    "valid-invalid"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T06:01:04.327Z",
+   "updatedAt": "2026-12-23T06:01:04.327Z"
+  },
+  "2613@作業系統~1gf425q": {
+   "id": "2613@作業系統~1gf425q",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "下列哪些是使用虛擬記憶體的好處？",
+   "hint": "",
+   "options": {
+    "C": "減少載入程式所需的 I/O",
+    "A": "程式不再受限於物理記憶體",
+    "D": "增加 CPU 利用率",
+    "B": "更多的程式可以同時執行"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:04:10.141Z",
+   "updatedAt": "2026-12-23T06:04:10.193Z"
+  },
+  "2594@作業系統~1w4w51d": {
+   "id": "2594@作業系統~1w4w51d",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "In demand paging, what does it mean when the valid bit is 0?",
+   "hint": "",
+   "options": {
+    "D": "Page is protected",
+    "A": "Page is invalid or on disk",
+    "B": "Page is corrupted",
+    "C": "Page is in cache"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:04:10.141Z",
+   "updatedAt": "2026-12-23T06:04:10.193Z"
+  },
+  "t1yixah8": {
+   "id": "t1yixah8",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "＿＿＿ refers to preloading pages before process start.(Please answer in lowercase English)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "prepaging"
+   ],
+   "lines": [
+    "prepaging"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T06:04:10.193Z",
+   "updatedAt": "2026-12-23T06:04:10.193Z"
+  },
+  "2598@作業系統~5r7iro": {
+   "id": "2598@作業系統~5r7iro",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "The Working-set model is primarily designed to prevent what?",
+   "hint": "",
+   "options": {
+    "A": "Deadlock",
+    "C": "Segmentation fault",
+    "B": "Thrashing",
+    "D": "Priority inversion"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:07:48.211Z",
+   "updatedAt": "2026-12-23T06:07:48.266Z"
+  },
+  "2630@作業系統~rf3kag": {
+   "id": "2630@作業系統~rf3kag",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "局部置換 (Local Replacement) 的特點？",
+   "hint": "",
+   "options": {
+    "A": "每個程序只從自己分配到的框架中挑選",
+    "D": "會搶奪別人的框架",
+    "B": "比較公平",
+    "C": "可能導致框架閒置"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:07:48.211Z",
+   "updatedAt": "2026-12-23T06:07:48.266Z"
+  },
+  "t1o8dydk": {
+   "id": "t1o8dydk",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "Slab allocator uses ＿＿＿ to store same-type objects.(Please answer in lowercase English)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "cache"
+   ],
+   "lines": [
+    "cache"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T06:07:48.266Z",
+   "updatedAt": "2026-12-23T06:07:48.266Z"
+  },
+  "tqjbjp1": {
+   "id": "tqjbjp1",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "When no free frames are available, ＿＿＿ must be performed.(Please answer in lowercase English, leaving a space between each word)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "page replacement"
+   ],
+   "lines": [
+    "page replacement"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T06:07:48.266Z",
+   "updatedAt": "2026-12-23T06:07:48.266Z"
+  },
+  "2596@作業系統~8rwshf": {
+   "id": "2596@作業系統~8rwshf",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "當物理記憶體不足以支撐當前活動程序的集合時，會發生什麼？",
+   "hint": "",
+   "options": {
+    "C": "自動關機",
+    "B": "抖動 (Thrashing)",
+    "D": "程序合併",
+    "A": "加速執行"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:11:04.963Z",
+   "updatedAt": "2026-12-23T06:11:05.019Z"
+  },
+  "2625@作業系統~1ald4s7": {
+   "id": "2625@作業系統~1ald4s7",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "二次機會演算法 (Second-chance) 的組成要素？",
+   "hint": "",
+   "options": {
+    "B": "FIFO 隊列",
+    "A": "參照位 (Reference bit)",
+    "D": "LIFO 堆疊",
+    "C": "修改位 (Modify bit)"
+   },
+   "answer": [
+    "A",
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:11:04.963Z",
+   "updatedAt": "2026-12-23T06:11:05.019Z"
+  },
+  "2604@作業系統~6psh97": {
+   "id": "2604@作業系統~6psh97",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "結丹後期",
+   "type": "single",
+   "text": "What is the main use of the modify bit (dirty bit)?",
+   "hint": "",
+   "options": {
+    "B": "Reduce writes on page-out",
+    "C": "Sort pages",
+    "D": "Speed up CPU",
+    "A": "Check permissions"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:14:06.116Z",
+   "updatedAt": "2026-12-23T06:25:06.014Z"
+  },
+  "2592@作業系統~yz95fu": {
+   "id": "2592@作業系統~yz95fu",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "single",
+   "text": "What is the primary purpose of virtual memory?",
+   "hint": "",
+   "options": {
+    "A": "Increase disk speed",
+    "D": "Replace L1 cache",
+    "C": "Reduce CPU load",
+    "B": "Separate logical memory from physical memory"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:18:41.811Z",
+   "updatedAt": "2026-12-23T06:21:52.709Z"
+  },
+  "2628@作業系統~of9qpj": {
+   "id": "2628@作業系統~of9qpj",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "True about Valid-Invalid bit?",
+   "hint": "",
+   "options": {
+    "B": "0 is on disk",
+    "D": "CPU only",
+    "A": "1 is in memory",
+    "C": "Maintained in page table"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:18:41.811Z",
+   "updatedAt": "2026-12-23T06:21:52.709Z"
+  },
+  "2614@作業系統~vnvrpn": {
+   "id": "2614@作業系統~vnvrpn",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "困難",
+   "type": "multi",
+   "text": "What steps handle a page fault?",
+   "hint": "",
+   "options": {
+    "B": "Find free frame",
+    "A": "Check internal table",
+    "D": "Update page table",
+    "C": "Read page into frame"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:25:09.674Z",
+   "updatedAt": "2026-12-23T06:28:16.750Z"
+  },
+  "t12jwfzq": {
+   "id": "t12jwfzq",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "＿＿＿ 演算法是 FIFO 的改良版，檢查參照位元來決定是否給予頁面第二次機會。",
+   "hint": "請用小寫英文回答 字母間留空白",
+   "options": {},
+   "answer": [
+    "second chance"
+   ],
+   "lines": [
+    "second chance"
+   ],
+   "note": "",
+   "source": "text",
+   "createdAt": "2026-12-23T06:31:45.471Z",
+   "updatedAt": "2026-12-23T06:31:45.471Z"
+  },
+  "2593@作業系統~x5z2eh": {
+   "id": "2593@作業系統~x5z2eh",
+   "subject": "作業系統",
+   "chapter": "10",
+   "level": "",
+   "difficulty": "結丹後期",
+   "type": "single",
+   "text": "Which hardware unit handles address translation in paging?",
+   "hint": "",
+   "options": {
+    "A": "ALU",
+    "D": "DMA Register",
+    "C": "MMU",
+    "B": "Control Unit"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-23T06:31:47.252Z",
+   "updatedAt": "2026-12-23T06:35:18.421Z"
   }
  }
 }
