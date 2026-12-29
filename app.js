@@ -1498,9 +1498,15 @@ function mdToHtml(md) {
       html += '<div class="table-wrap"><table>' + body.map((r, n) => '<tr>' + cells(r).map(c => n === 0 ? `<th>${mdInline(c)}</th>` : `<td>${mdInline(c)}</td>`).join('') + '</tr>').join('') + '</table></div>';
     } else if (/^>\s*相關題目[:：]/.test(line)) {
       html += `<div class="rel" data-kw="${esc(line.replace(/^>\s*相關題目[:：]\s*/, ''))}"></div>`; i++;
+    } else if (/^>\s*速記[:：]/.test(line)) {
+      // 速記清單，內容由 recall.js 依題庫填入
+      html += `<div class="recall" data-rc="${esc(line.replace(/^>\s*速記[:：]\s*/, '').trim())}"></div>`; i++;
+    } else if (/^>\s*動畫[:：]/.test(line)) {
+      // 演算法動畫，內容由 lessons.js 填入
+      html += `<div class="demo" data-demo="${esc(line.replace(/^>\s*動畫[:：]\s*/, '').trim())}"></div>`; i++;
     } else if (/^> /.test(line)) {
       const buf = [];
-      for (; i < lines.length && /^> /.test(lines[i]) && !/^>\s*相關題目[:：]/.test(lines[i]); i++) buf.push(lines[i].slice(2));
+      for (; i < lines.length && /^> /.test(lines[i]) && !/^>\s*(相關題目|動畫|速記)[:：]/.test(lines[i]); i++) buf.push(lines[i].slice(2));
       const text = buf.join(' ');
       const kind = text.startsWith('⚠️') ? 'warn' : 'tip';
       html += `<div class="callout ${kind}">${mdInline(text)}</div>`;
@@ -1602,6 +1608,9 @@ async function renderNotes() {
       <ol class="wrong-list">${wrong.slice(0, 10).map(q => `<li>${esc(q.text.replace(/\s+/g, ' ').slice(0, 80))} <span class="muted">— 錯 ${stats[q.id].w} 次／對 ${stats[q.id].r} 次</span><br><span class="answer-line">答案：<b>${esc(answerText(q) || (q.type === 'recall' ? answerLines(q).join('、') : '（尚無解答）'))}</b></span></li>`).join('')}</ol></div>` : ''}
     <div class="note-body">${html}</div>`;
   groupNoteSections($('.note-body', box));
+  window.mountDemos?.(box);
+  box.onclick = null; // 前一章的速記事件
+  window.mountRecall?.(box, c.subject, c.chapter);
   $$('.toc-side', list).forEach(el => el.remove()); // 連續切換章節時，前一次的目錄先拿掉
   $('.chp.active', list)?.insertAdjacentHTML('afterend', `<div class="toc-side">${toc.map((t, n) => `<button data-act="note-jump" data-n="${n}">${esc(t.replace(/^\d+\.\s*/, ''))}</button>`).join('')}</div>`);
   spyNoteSections();

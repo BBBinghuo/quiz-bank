@@ -620,3 +620,141 @@ body.tr-open { overflow: hidden; }
   .cd-grade button { flex: 1; min-width: 0; }
   .cd-table td:nth-child(4), .cd-table th:nth-child(4) { display: none; }
 }
+
+/* ========== 重點筆記裡的演算法動畫（lessons.js） ========== */
+.demo { border: 2px solid var(--accent); border-radius: 12px; background: var(--card); padding: 14px 16px; margin: 16px 0 20px; box-shadow: var(--shadow); font-family: var(--body); }
+.ls-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.note-body .ls-head b { font-family: var(--hand); font-size: 1.15em; color: var(--accent); background: none; border: 0; padding: 0; }
+.demo button { font-size: .88em; padding: 5px 12px; }
+.ls-pre, .ls-marks { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+.ls-pre button.on, .ls-marks button.on { background: var(--accent); color: var(--card); border-color: var(--accent); }
+.ls-marks { margin-bottom: 0; }
+.ls-marks button { font-size: .8em; padding: 3px 9px; }
+.ls-body { display: grid; grid-template-columns: minmax(230px, 38%) minmax(0, 1fr); gap: 14px; align-items: start; }
+.demo .tr-code { position: relative; margin: 0; padding-left: 2.6em; font-size: .78em; max-height: none; }
+.ls-viz { min-width: 0; min-height: 210px; }
+.ls-text { background: var(--sticky); border-left: 5px solid var(--warn); border-radius: 6px; padding: 10px 14px; margin: 12px 0; min-height: 3.9em; line-height: 1.7; }
+.ls-ctrl { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.ls-ctrl input { flex: 1; min-width: 110px; accent-color: var(--accent); }
+.ls-count { white-space: nowrap; font-size: .88em; }
+.ls-row { display: flex; gap: 4px; }
+.ls-cell { flex: 1 1 0; min-width: 28px; max-width: 46px; text-align: center; }
+.note-body .ls-cell b { display: flex; align-items: center; justify-content: center; height: 42px; padding: 0; border: 1.5px dashed var(--border); border-radius: 8px; background: none; color: var(--text); font-family: var(--mono); }
+.ls-cell small { color: var(--muted); font-size: .72em; }
+.note-body .ls-cell.full b { border-style: solid; border-color: var(--text); }
+.note-body .ls-cell.hit b { background: var(--ok-soft); border: 2px solid var(--ok); animation: trBorn .4s both; }
+.note-body .ls-cell.bad b { background: var(--bad-soft); border: 2px solid var(--bad); }
+.note-body .ls-cell.tried b { background: var(--bad-soft); border: 1.5px solid var(--border); }
+.ls-formula { font-family: var(--mono); font-size: .86em; background: var(--bg); border-radius: 6px; padding: 7px 10px; margin: 8px 0; line-height: 1.75; overflow-wrap: anywhere; }
+.note-body .ls-formula b { color: var(--ok); background: var(--ok-soft); border: 0; }
+.ls-now { margin: 8px 0; }
+.ls-chip { display: inline-block; min-width: 30px; text-align: center; padding: 1px 9px; border: 1.5px solid var(--text); border-radius: 6px; background: var(--card); font-family: var(--mono); font-weight: 700; }
+.ls-chip.hot { background: var(--hl); border-color: var(--warn); }
+.ls-chain > div { display: flex; align-items: center; gap: 6px; padding: 3px 6px; border-radius: 6px; }
+.ls-chain > div.on { background: var(--accent-soft); }
+.ls-chain .ls-idx { width: 1.8em; font-family: var(--mono); color: var(--muted); }
+.ls-chain em, .ls-chain i { color: var(--muted); font-style: normal; font-size: .85em; }
+.ls-tw { position: relative; overflow-x: auto; margin: 8px 0; }
+.ls-cap { font-size: .84em; color: var(--muted); }
+.note-body .ls-table { min-width: 0; font-family: var(--mono); font-size: .84em; }
+.note-body .ls-table th, .note-body .ls-table td { padding: 5px 7px; text-align: center; min-width: 34px; font-weight: 400; background: var(--card); }
+.note-body .ls-table th { background: var(--accent-soft); font-family: var(--mono); font-weight: 700; }
+.ls-table td i { font-style: normal; color: var(--red); margin-right: 3px; }
+.note-body .ls-table td.cur { background: var(--hl); font-weight: 700; box-shadow: inset 0 0 0 2px var(--warn); }
+.note-body .ls-table td.src { background: var(--accent-soft); box-shadow: inset 0 0 0 2px var(--accent); }
+.note-body .ls-table td.ok { background: var(--ok-soft); font-weight: 700; box-shadow: inset 0 0 0 2px var(--ok); }
+.note-body .ls-table td.path { background: var(--ok-soft); }
+.note-body .ls-table td.void { background: var(--bg); }
+.ls-two { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.ls-dims { display: flex; flex-wrap: wrap; gap: 4px 12px; font-family: var(--mono); font-size: .86em; }
+.ls-graph { display: block; width: 100%; max-width: 620px; height: auto; margin: 0 auto; }
+.ls-huff { max-height: 360px; }
+.ls-graph text { font: 700 14px var(--mono); fill: var(--text); }
+.ls-graph .gn text, .ls-graph .gw text, .ls-graph text.t { text-anchor: middle; }
+.ls-graph .gn text.s { font-size: 11px; fill: var(--red); }
+.ls-graph .gn circle, .ls-graph .gn rect { fill: var(--card); stroke: var(--text); stroke-width: 1.8; }
+.ls-graph .gn.ok circle { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 3; }
+.ls-graph .gn.seen circle, .ls-graph .gn.leaf rect { fill: var(--accent-soft); stroke: var(--accent); }
+.ls-graph .gn.cur circle, .ls-graph .gn.cur rect { fill: var(--sticky); stroke: var(--warn); stroke-width: 3.5; }
+.ls-graph .ge { fill: none; stroke: var(--muted); stroke-width: 1.8; }
+.ls-graph .ge.ok { stroke: var(--ok); stroke-width: 4.5; }
+.ls-graph .ge.cur { stroke: var(--warn); stroke-width: 4.5; }
+.ls-graph .ge.no { stroke: var(--bad); stroke-width: 3.5; stroke-dasharray: 6 5; }
+.ls-graph .ge.dim { opacity: .45; stroke-dasharray: 4 4; }
+.ls-graph marker path { fill: var(--muted); }
+.ls-graph marker path.ok { fill: var(--ok); } .ls-graph marker path.cur { fill: var(--warn); } .ls-graph marker path.no { fill: var(--bad); }
+.ls-graph marker { overflow: visible; }
+.ls-graph .gw rect { fill: var(--card); }
+.ls-graph .gw text { font-size: 13px; }
+.ls-graph .gw.cur text { fill: var(--warn); } .ls-graph .gw.ok text { fill: var(--ok); } .ls-graph .gw.no text { fill: var(--bad); }
+.ls-sets { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .88em; }
+.note-body .ls-sets b { font-family: var(--mono); }
+.ls-gantt > div { display: grid; grid-template-columns: 34px 1fr; align-items: center; margin: 3px 0; font-size: .82em; }
+.ls-gantt > div > div { position: relative; height: 21px; background: var(--bg); border-radius: 4px; }
+.ls-gantt i { position: absolute; top: 0; bottom: 0; display: flex; align-items: center; justify-content: center; font-style: normal; border-radius: 4px; background: var(--accent-soft); border: 1.5px solid var(--accent); white-space: nowrap; }
+.ls-gantt u { position: absolute; margin-left: -2px; top: -2px; bottom: -2px; border-left: 2px dashed var(--red); }
+.ls-gantt .ok i { background: var(--ok-soft); border-color: var(--ok); font-weight: 700; }
+.ls-gantt .no i { opacity: .4; border-style: dashed; }
+.ls-gantt .cur > span { background: var(--hl); border-radius: 4px; }
+.ls-bag { display: flex; height: 34px; border: 2px solid var(--text); border-radius: 6px; overflow: hidden; margin: 10px 0; }
+.ls-bag span { display: flex; align-items: center; justify-content: center; background: var(--ok-soft); border-right: 2px solid var(--ok); font-family: var(--mono); font-size: .85em; }
+.ls-all { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 12px; margin-top: 12px; }
+.ls-one[hidden], .ls-all[hidden] { display: none; }
+.ls-all figure { margin: 0; border: 1.5px solid var(--border); border-radius: 8px; padding: 10px; min-width: 0; }
+.ls-all figcaption { font-size: .88em; line-height: 1.6; margin-bottom: 8px; }
+.note-body .ls-all figcaption b { margin-right: 6px; }
+@media (max-width: 860px) { .ls-body { grid-template-columns: minmax(0, 1fr); } .demo { padding: 12px 10px; } .demo .tr-code { max-height: 150px; overflow: auto; } .ls-row { flex-wrap: wrap; } .ls-cell { flex: 0 0 40px; } }
+@media (prefers-reduced-motion: reduce) { .note-body .ls-cell.hit b { animation: none; } }
+
+/* ---------- 作業系統：計算題與速記 ---------- */
+.ls-body.wide { grid-template-columns: minmax(0, 1fr); }
+.ls-body.wide .ls-viz { min-height: 0; }
+.ls-own { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: flex-end; margin: 0 0 12px; padding: 10px 12px; background: var(--bg); border-radius: 8px; }
+.ls-own[hidden] { display: none; }
+.ls-own label { display: flex; flex-direction: column; gap: 3px; flex: 1 1 190px; font-size: .86em; }
+.ls-own input { width: 100%; font-family: var(--mono); }
+.ls-err { color: var(--bad); flex-basis: 100%; font-size: .9em; }
+.ls-err:empty { display: none; }
+.note-body .ls-table td.no { background: var(--bad-soft); box-shadow: inset 0 0 0 2px var(--bad); }
+.note-body .ls-table td.miss { color: var(--bad); font-weight: 700; }
+.note-body .ls-table td.dimc { color: var(--muted); opacity: .45; }
+.ls-row.ls-wrap { flex-wrap: wrap; } .ls-wrap .ls-cell { flex: 0 0 34px; }
+.note-body .ls-wrap .ls-cell.hit b { animation: none; }
+.ls-mem > div { display: grid; grid-template-columns: 42px 1fr; align-items: center; gap: 6px; margin: 5px 0; font-family: var(--mono); font-size: .85em; }
+.ls-mem > div > div { display: flex; height: 32px; border: 1.5px solid var(--text); border-radius: 6px; overflow: hidden; }
+.ls-mem .cur > div { border-color: var(--warn); box-shadow: 0 0 0 2px var(--warn); }
+.ls-mem b, .ls-mem i { display: flex; align-items: center; justify-content: center; font-style: normal; min-width: 0; white-space: nowrap; overflow: hidden; }
+.note-body .ls-mem b { background: var(--accent-soft); color: var(--text); border: 0; border-right: 1.5px solid var(--accent); border-radius: 0; padding: 0; }
+.ls-mem i { color: var(--muted); }
+.ls-bag .free { background: var(--bg); border-color: var(--border); } .ls-bag .on { background: var(--hl); } .ls-bag .use { background: var(--ok-soft); font-weight: 700; }
+.ls-graph .tb { fill: var(--sticky); stroke: var(--border); } .ls-graph .ch { fill: var(--muted); } .ls-graph .ch.on { fill: var(--red); }
+.rc-bar { position: sticky; top: 62px; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 8px 14px; margin: 0 0 14px; background: var(--card); border: 1.5px solid var(--border); border-radius: 10px; box-shadow: var(--shadow); font-size: .92em; }
+.rc-bar button, .recall button { font-size: .88em; padding: 4px 11px; }
+.rc-bar button.on { background: var(--accent); color: var(--card); border-color: var(--accent); }
+.rc-pg { flex: 1 1 120px; height: 9px; background: var(--bg); border-radius: 5px; overflow: hidden; }
+.rc-pg i { display: block; height: 100%; background: var(--ok); transition: width .3s; }
+.recall { margin: 18px 0; border-top: 2px dashed var(--border); padding-top: 12px; }
+.recall:has(> ol:empty) { display: none; }
+.rc-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.rc-head button { margin-left: auto; }
+.note-body .recall ol { list-style: none; padding: 0; margin: 10px 0 0; }
+.note-body .rc-row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) auto; gap: 6px 14px; align-items: center; padding: 8px 10px; margin: 0; border-bottom: 1px solid var(--border); border-left: 4px solid transparent; }
+.rc-row.good { border-left-color: var(--ok); } .rc-row.weak { border-left-color: var(--bad); }
+.note-body .rc-q p { margin: 3px 0; line-height: 1.6; }
+.rc-q p + p { border-top: 1px dotted var(--border); padding-top: 3px; }
+.rc-q details { font-size: .86em; color: var(--muted); }
+.recall .rc-a { text-align: left; min-height: 40px; background: var(--bg); border: 1.5px dashed var(--border); box-shadow: none; white-space: normal; }
+.rc-a span { visibility: hidden; }
+.rc-a::before { content: '點一下看答案'; position: absolute; color: var(--muted); font-weight: 400; }
+.rc-row.open .rc-a span, .rc-open .rc-a span { visibility: visible; }
+.rc-row.open .rc-a::before, .rc-open .rc-a::before { content: none; }
+.rc-row.open .rc-a, .rc-open .rc-a { background: var(--ok-soft); border: 1.5px solid var(--ok); }
+.rc-a i { display: block; font-style: normal; font-weight: 700; color: var(--text); line-height: 1.55; overflow-wrap: anywhere; }
+.rc-a i + i { border-top: 1px dotted var(--border); }
+.rc-m { display: flex; gap: 4px; }
+.recall .rc-m button { min-width: 36px; min-height: 36px; padding: 2px; }
+.rc-row.good [data-rc=good] { background: var(--ok); color: var(--card); } .rc-row.weak [data-rc=weak] { background: var(--bad); color: var(--card); }
+.rc-todo .rc-row.good { display: none; }
+.rc-none { display: none; } .recall.empty .rc-none { display: block; }
+@media (max-width: 700px) { .note-body .rc-row { grid-template-columns: minmax(0, 1fr) auto; } .rc-q { grid-column: 1 / -1; } .rc-bar { position: static; } }
+.note-body .ls-body.wide .ls-table th, .note-body .ls-body.wide .ls-table td { min-width: 25px; padding: 5px 3px; } .note-body .ls-body.wide .ls-table th:first-child { white-space: nowrap; padding: 5px 6px; }

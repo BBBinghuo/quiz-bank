@@ -64840,6 +64840,1237 @@
    "note": "",
    "createdAt": "2026-12-23T06:31:47.252Z",
    "updatedAt": "2026-12-23T06:35:18.421Z"
+  },
+  "w13-7dc963a4": {
+   "id": "w13-7dc963a4",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "單源最短路徑問題中，d[v] 代表什麼？",
+   "hint": "",
+   "options": {
+    "A": "v 的直接前驅",
+    "B": "目前從源點到 v 的最短路徑估計值",
+    "C": "v 的權重",
+    "D": "v 到源點的距離"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-eec22921": {
+   "id": "w13-eec22921",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "最短路徑定義適用於＿＿＿邊權重的圖 (請用小寫英文回答)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "directed"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-6624644f": {
+   "id": "w13-6624644f",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "鬆弛（Relaxation）操作的目的是？",
+   "hint": "",
+   "options": {
+    "A": "增加邊權重",
+    "B": "刪除邊",
+    "C": "更新頂點的最短路徑估計值",
+    "D": "找到最大路徑"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-9807c983": {
+   "id": "w13-9807c983",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "導致 Dijkstra 演算法無法處理負權重的原因？",
+   "hint": "",
+   "options": {
+    "A": "貪婪選擇假設不成立",
+    "B": "距離可能被過早定案",
+    "C": "鬆弛操作依賴非負性",
+    "D": "執行速度太快"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-8a45219f": {
+   "id": "w13-8a45219f",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "請問上面的圖 由BELLMAN-FORD 演算法 進行下一步修正後 s u v x y 點的值分別是多少＿＿＿(請用數字 格式 : 5,7,8,9,2)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "0,2,4,7,-2"
+   ],
+   "note": "原網站沒有收錄這題的圖。答案和投影片 Bellman-Ford 範例圖的最後結果相同，推測就是那張圖，可看「重點」第 13 章的動畫。",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-fec592ee": {
+   "id": "w13-fec592ee",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "當邊 (u, v) 被鬆弛後，v 的前驅（predecessor）會更新為？",
+   "hint": "",
+   "options": {
+    "A": "u",
+    "B": "v 本身",
+    "C": "無",
+    "D": "源點"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-17bec2d6": {
+   "id": "w13-17bec2d6",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "最短路徑的最佳子結構意指？",
+   "hint": "",
+   "options": {
+    "A": "可以透過子問題求解",
+    "B": "無法被分解",
+    "C": "最短路徑的子路徑也是最短路徑",
+    "D": "可以定義遞迴關係"
+   },
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-e6a0bcac": {
+   "id": "w13-e6a0bcac",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "Bellman-Ford 的執行步驟？",
+   "hint": "",
+   "options": {
+    "A": "檢查是否存在負權環",
+    "B": "重複 V-1 次所有邊的鬆弛",
+    "C": "初始化源點距離為 0",
+    "D": "使用優先佇列"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-77b4ccdb": {
+   "id": "w13-77b4ccdb",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "Bellman-Ford 演算法可以用於？",
+   "hint": "",
+   "options": {
+    "A": "偵測負權環",
+    "B": "僅限非負權重圖",
+    "C": "包含負權重邊的圖",
+    "D": "計算最短路徑"
+   },
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-a1eae721": {
+   "id": "w13-a1eae721",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "如果圖中存在負權環（negative-weight cycle），Bellman-Ford 演算法會？",
+   "hint": "",
+   "options": {
+    "A": "進入無限迴圈",
+    "B": "找到最短路徑",
+    "C": "回報路徑不存在",
+    "D": "回報存在負權環"
+   },
+   "answer": [
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-9f88720e": {
+   "id": "w13-9f88720e",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "單源最短路徑的演算法核心操作為＿＿＿(請用小寫英文回答)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "relaxation"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-1e7e513f": {
+   "id": "w13-1e7e513f",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "DIJKSTRA(G, w, s)\n1  INITIALIZE-SINGLE-SOURCE(G, s)\n2  S <- ∅\n3  Q <- V[G]\n4  while Q ≠ ∅\n5      do u <- EXTRACT-MIN(Q)\n6         S <- S ∪ {u}\n7         for each vertex v ∈＿＿＿\n8             do＿＿＿\n\n請完成Dijkstra  演算法虛擬碼",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "Adj[u]",
+    "RELAX(u,v,w)"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z",
+   "blanks": 2
+  },
+  "w13-d322fe18": {
+   "id": "w13-d322fe18",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "關於鬆弛操作的正確敘述？",
+   "hint": "",
+   "options": {
+    "A": "會降低 d[v] 的值",
+    "B": "不一定改變 d[v]",
+    "C": "僅在 d[u] + w(u, v) < d[v] 時執行",
+    "D": "必須進行 V 次"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-531ceb2a": {
+   "id": "w13-531ceb2a",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "對於負權重圖，可行的方法有？",
+   "hint": "",
+   "options": {
+    "A": "SPFA",
+    "B": "窮舉法",
+    "C": "Bellman-Ford",
+    "D": "Dijkstra"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-e008d516": {
+   "id": "w13-e008d516",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "Bellman-Ford 演算法可以用來解決？",
+   "hint": "",
+   "options": {
+    "A": "空圖",
+    "B": "無向圖",
+    "C": "僅包含正權重邊的圖",
+    "D": "包含負權重邊的圖"
+   },
+   "answer": [
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-209992ae": {
+   "id": "w13-209992ae",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "Dijkstra 演算法適用於權重為？",
+   "hint": "",
+   "options": {
+    "A": "任意權重",
+    "B": "非負權重 (Non-negative)",
+    "C": "權重皆為 0",
+    "D": "負權重"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-65943baa": {
+   "id": "w13-65943baa",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "Dijkstra 演算法的優化可使用？",
+   "hint": "",
+   "options": {
+    "A": "鏈結串列",
+    "B": "雜湊表",
+    "C": "斐波那契堆積",
+    "D": "二元堆積"
+   },
+   "answer": [
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-13758737": {
+   "id": "w13-13758737",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "路徑的權重定義為？",
+   "hint": "",
+   "options": {
+    "A": "路徑長度",
+    "B": "路徑上最大的權重",
+    "C": "路徑上所有邊權重的總和",
+    "D": "路徑上邊權重的乘積"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-273cf812": {
+   "id": "w13-273cf812",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "Bellman-Ford 能夠偵測＿＿＿權環 (請用小寫英文回答)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "negative"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-b46988ff": {
+   "id": "w13-b46988ff",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "BELLMAN-FORD(G, w, s)\n1  INITIALIZE-SINGLE-SOURCE(G, s)\n2  for i <- 1 to |V(G)| - 1\n3      do for each edge (u, v) in E[G]\n4          do＿＿＿\n5  for each edge (u, v) in E[G]\n6      do if＿＿＿\n7          then return FALSE\n8  return TRUE\n\n請完成 BELLMAN-FORD虛擬碼",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "RELAX(u,v,w)",
+    "d[v]>d[u]+w(u,v)"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z",
+   "blanks": 2
+  },
+  "w13-13e9a752": {
+   "id": "w13-13e9a752",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "最短路徑樹（Shortest-path tree）是？",
+   "hint": "",
+   "options": {
+    "A": "包含所有頂點",
+    "B": "可能不唯一",
+    "C": "一種生成樹",
+    "D": "所有節點到源點的路徑皆最短"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-c1b3b05c": {
+   "id": "w13-c1b3b05c",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "初始化單源最短路徑時，源點的距離設為？",
+   "hint": "",
+   "options": {
+    "A": "為無窮大",
+    "B": "為0",
+    "C": "為1",
+    "D": "為-1"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-f984e30b": {
+   "id": "w13-f984e30b",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "請問上面的圖 由Dijkstra 演算法 演算法做到最後 s u v x y 點的值分別是多少＿＿＿(請用數字 格式 : 5,7,8,9,2)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "0,8,9,5,7"
+   ],
+   "note": "原網站沒有收錄這題的圖。答案和投影片 Dijkstra 範例圖的最後結果相同，推測就是那張圖，可看「重點」第 13 章的動畫。",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-64cf5100": {
+   "id": "w13-64cf5100",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "Bellman-Ford 演算法的時間複雜度通常為＿＿＿(請用英文回答，表示形式為 請用log，不可用lg替代log，上標請用^，符號請用 {big-theta, theta, big-omega, omega, O, o,})",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "O(VE)"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-1e13f028": {
+   "id": "w13-1e13f028",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "Bellman-Ford 演算法的基礎是什麼？",
+   "hint": "",
+   "options": {
+    "A": "堆積排序",
+    "B": "線性規劃",
+    "C": "深度優先搜尋",
+    "D": "鬆弛操作 (Relaxation)"
+   },
+   "answer": [
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-a1727303": {
+   "id": "w13-a1727303",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "請問上面的圖 由Dijkstra 演算法 進行下一步修正後 s u v x y 點的值分別是多少＿＿＿(請用數字 格式 : 5,7,8,9,2)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "0,8,9,5,7"
+   ],
+   "note": "原網站沒有收錄這題的圖。答案和投影片 Dijkstra 範例圖的最後結果相同，推測就是那張圖，可看「重點」第 13 章的動畫。",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-6566d2a5": {
+   "id": "w13-6566d2a5",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "Dijkstra 演算法不適用於包含＿＿＿權重邊的圖 (請用小寫英文回答)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "negative"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-5fcafa8c": {
+   "id": "w13-5fcafa8c",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "關於 Dijkstra 演算法，正確的有？",
+   "hint": "",
+   "options": {
+    "A": "貪婪策略",
+    "B": "效率高於 Bellman-Ford",
+    "C": "無法偵測負權環",
+    "D": "只能處理非負權重"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-85033d09": {
+   "id": "w13-85033d09",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "下列哪些情況會導致最短路徑不存在？",
+   "hint": "",
+   "options": {
+    "A": "負權重路徑",
+    "B": "圖不連通",
+    "C": "存在負權環且可達",
+    "D": "孤立頂點"
+   },
+   "answer": [
+    "A",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-71e4e9c4": {
+   "id": "w13-71e4e9c4",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "單源最短路徑問題的目標是？",
+   "hint": "",
+   "options": {
+    "A": "從單一源點到所有其他頂點的最短距離",
+    "B": "從所有點到所有點的最短距離",
+    "C": "從單一源點到特定終點",
+    "D": "尋找圖中的所有環"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-553b874d": {
+   "id": "w13-553b874d",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "關於前驅子圖 (Predecessor subgraph)？",
+   "hint": "",
+   "options": {
+    "A": "可能會形成迴路",
+    "B": "由前驅指標組成",
+    "C": "包含源點到各點路徑",
+    "D": "是最短路徑樹"
+   },
+   "answer": [
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-654e5f8b": {
+   "id": "w13-654e5f8b",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "圖中，若 d[v] = ∞，代表什麼？",
+   "hint": "",
+   "options": {
+    "A": "距離為 0",
+    "B": "頂點 v 不存在",
+    "C": "尚未到達頂點 v",
+    "D": "頂點 v 為源點"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-9cde2448": {
+   "id": "w13-9cde2448",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "在 Bellman-Ford 演算法中，總共需要鬆弛幾次所有邊？",
+   "hint": "",
+   "options": {
+    "A": "V 次",
+    "B": "V-1 次",
+    "C": "log V 次",
+    "D": "E 次"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-9554d884": {
+   "id": "w13-9554d884",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "Dijkstra 演算法在選定頂點後？",
+   "hint": "",
+   "options": {
+    "A": "必須回溯",
+    "B": "可以重新評估",
+    "C": "不再重新評估該頂點的距離",
+    "D": "會檢查所有邊"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-f374e7ff": {
+   "id": "w13-f374e7ff",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "對一個圖 G(v, e),   Bellman-Ford 演算法檢查負權環需進行＿＿＿次鬆弛 (請用小寫英文回答)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "v"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-b7dd5521": {
+   "id": "w13-b7dd5521",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "最短路徑的權重定義適用於？",
+   "hint": "",
+   "options": {
+    "A": "加權圖",
+    "B": "循環圖",
+    "C": "有向圖",
+    "D": "存在負權重邊的圖"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-1eadf813": {
+   "id": "w13-1eadf813",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "鬆弛操作中 w(u, v) 代表邊的＿＿＿(請用小寫英文回答)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "weight"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-10668f2d": {
+   "id": "w13-10668f2d",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "關於 Dijkstra 的貪婪選擇，指的？",
+   "hint": "",
+   "options": {
+    "A": "局部最佳導致全局最佳",
+    "B": "確定該頂點的最短路徑",
+    "C": "考慮所有路徑",
+    "D": "每次選擇當前距離最小的頂點"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-c04f97b3": {
+   "id": "w13-c04f97b3",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "關於單源最短路徑，下列正確的是？",
+   "hint": "",
+   "options": {
+    "A": "最短路徑一定是唯一的",
+    "B": "最短路徑一定包含所有頂點",
+    "C": "鬆弛次數越多越慢",
+    "D": "子路徑也是最短路徑"
+   },
+   "answer": [
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-ad3f469b": {
+   "id": "w13-ad3f469b",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "Dijkstra 演算法通常使用哪種資料結構來選取最小距離頂點？",
+   "hint": "",
+   "options": {
+    "A": "鏈結串列",
+    "B": "優先佇列 (Priority Queue)",
+    "C": "堆疊",
+    "D": "陣列"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-c5f525f0": {
+   "id": "w13-c5f525f0",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "Bellman-Ford 鬆弛操作次數為何是 V-1？",
+   "hint": "",
+   "options": {
+    "A": "路徑不可能包含迴路",
+    "B": "因為最短路徑最多有 V-1 條邊",
+    "C": "這是實驗結果",
+    "D": "超過 V-1 次不會再更新"
+   },
+   "answer": [
+    "A",
+    "B",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-43de36de": {
+   "id": "w13-43de36de",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "下列何者是 Dijkstra 演算法的關鍵步驟？",
+   "hint": "",
+   "options": {
+    "A": "鬆弛該頂點的所有出邊",
+    "B": "提取具有最小 $d[v]$ 的頂點",
+    "C": "更新優先佇列",
+    "D": "隨機選擇頂點"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-0f5bf2e1": {
+   "id": "w13-0f5bf2e1",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "Bellman-Ford 需要進行＿＿＿次全圖邊鬆弛 (請用小寫英文回答)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "v-1"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-807b026c": {
+   "id": "w13-807b026c",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "鬆弛操作滿足的性質包括？",
+   "hint": "",
+   "options": {
+    "A": "收斂性質",
+    "B": "上界性質",
+    "C": "路徑鬆弛性質",
+    "D": "隨機性"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-8c99762b": {
+   "id": "w13-8c99762b",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "Dijkstra 演算法通常使用＿＿＿佇列進行實作 (請用小寫英文回答)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "priority"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-2aef5d40": {
+   "id": "w13-2aef5d40",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "如果圖中沒有負權環，Bellman-Ford 的執行結果？",
+   "hint": "",
+   "options": {
+    "A": "無法預測",
+    "B": "只適用於小型圖",
+    "C": "可能失敗",
+    "D": "保證能找到最短路徑"
+   },
+   "answer": [
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-1f0b2e44": {
+   "id": "w13-1f0b2e44",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "在鬆弛操作中，d[v] > d[u] + w(u, v) 時會發生什麼？",
+   "hint": "",
+   "options": {
+    "A": "刪除邊",
+    "B": "保持原樣",
+    "C": "更新 d[v]",
+    "D": "回報錯誤"
+   },
+   "answer": [
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-e4e8a698": {
+   "id": "w13-e4e8a698",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "Bellman-Ford 與 Dijkstra 的差異？",
+   "hint": "",
+   "options": {
+    "A": "策略不同",
+    "B": "目標不同",
+    "C": "處理負權重能力不同",
+    "D": "時間複雜度不同"
+   },
+   "answer": [
+    "A",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-146340ae": {
+   "id": "w13-146340ae",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "最短路徑具有什麼樣的結構特性？",
+   "hint": "",
+   "options": {
+    "A": "隨機結構",
+    "B": "最佳子結構 (Optimal substructure)",
+    "C": "重疊子問題",
+    "D": "線性結構"
+   },
+   "answer": [
+    "B"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-6ae9de60": {
+   "id": "w13-6ae9de60",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "最短路徑問題的變體包含？",
+   "hint": "",
+   "options": {
+    "A": "單對最短路徑",
+    "B": "單源最短路徑",
+    "C": "全對最短路徑",
+    "D": "單目標最短路徑"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-10d33a67": {
+   "id": "w13-10d33a67",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "如果 d[v] > d[u] + w(u, v)，則執行＿＿＿操作 (請用小寫英文回答)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "relaxation"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-8316cad4": {
+   "id": "w13-8316cad4",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "下列何者是 Dijkstra 演算法的時間複雜度（使用二元堆積）？",
+   "hint": "",
+   "options": {
+    "A": "O(VE)",
+    "B": "O(V^2)",
+    "C": "O(V log V)",
+    "D": "O(E log V)"
+   },
+   "answer": [
+    "D"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-0d3707bf": {
+   "id": "w13-0d3707bf",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "single",
+   "text": "Dijkstra 演算法是一種什麼策略？",
+   "hint": "",
+   "options": {
+    "A": "貪婪演算法",
+    "B": "分治法",
+    "C": "動態規劃",
+    "D": "窮舉法"
+   },
+   "answer": [
+    "A"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-8531272d": {
+   "id": "w13-8531272d",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "最短路徑樹由＿＿＿指標組成 (請用小寫英文回答)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "predecessor"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-899f4eee": {
+   "id": "w13-899f4eee",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "鬆弛操作的正確順序會影響？",
+   "hint": "",
+   "options": {
+    "A": "執行效能",
+    "B": "最短路徑的正確性",
+    "C": "收斂速度",
+    "D": "最終結果"
+   },
+   "answer": [
+    "A",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-23b07432": {
+   "id": "w13-23b07432",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "單源最短路徑最終生成的結構為＿＿＿樹 (請用小寫英文回答，單字間留一空白)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "shortest path"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-30b6906b": {
+   "id": "w13-30b6906b",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "fill",
+   "text": "最短路徑問題具備＿＿＿子結構特性 (請用小寫英文回答)",
+   "hint": "",
+   "options": {},
+   "answer": [
+    "optimal"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
+  },
+  "w13-5e14dbc0": {
+   "id": "w13-5e14dbc0",
+   "subject": "演算法",
+   "chapter": "13",
+   "level": "",
+   "difficulty": "",
+   "type": "multi",
+   "text": "Bellman-Ford 偵測負權環的方法？",
+   "hint": "",
+   "options": {
+    "A": "執行第 V 次鬆弛",
+    "B": "確認路徑總權重是否減少",
+    "C": "檢查是否有 d[v] > d[u] + w(u, v)",
+    "D": "無特別方法"
+   },
+   "answer": [
+    "A",
+    "B",
+    "C"
+   ],
+   "note": "",
+   "createdAt": "2026-12-29T11:38:03.720Z",
+   "updatedAt": "2026-12-29T11:38:03.720Z"
   }
  }
 }
