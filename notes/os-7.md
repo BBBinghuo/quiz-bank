@@ -1,109 +1,175 @@
-# 同步工具（Chapter 6: Synchronization Tools）
+# 同步
 
-## 1. 為什麼需要同步：競爭條件
+## 1. 競爭條件與臨界區
 
-- 行程可能**並行執行**、隨時被中斷；**並行存取共用資料可能造成資料不一致**。
-- 例：生產者 `counter++`、消費者 `counter--`，各自在機器層是三步：讀到暫存器 → 加／減 → 寫回。
+- **競爭條件（race condition）**：很多程序同時存取共享資料，結果看誰先誰後，資料可能不一致。只要大家都只讀，就不會發生。
+- **臨界區（critical section）**：程式中**改變共享變數**的那一段（section）程式碼。
+- 程序執行就是 CPU 執行和**輸入輸出（io）等待**輪流出現。
 
-| 步驟 | 動作 | 結果 |
+> 動畫：os-race
+
+### 解決方案的三個要求
+
+| 要求 | 白話 | 考題關鍵句 |
 |---|---|---|
-| S0 | 生產者 register1 = counter | register1 = 5 |
-| S1 | 生產者 register1 = register1 + 1 | register1 = 6 |
-| S2 | 消費者 register2 = counter | register2 = 5 |
-| S3 | 消費者 register2 = register2 − 1 | register2 = 4 |
-| S4 | 生產者 counter = register1 | counter = 6 |
-| S5 | 消費者 counter = register2 | counter = **4**（應該是 5） |
+| **互斥** | 一次只有一個人在裡面 | 沒有其他程序可以在臨界區執行 |
+| **進度（progress）** | 裡面沒人，就要讓想進去的人進去 | 選擇下一個不能**無限期推遲** |
+| **有限等待（bounded waiting）** | 排隊的人被插隊的**次數有上限** | 次數必須有界限 |
 
-- 結果取決於執行順序 → **競爭條件（race condition）**。
+> 💡 口訣：**「互、進、限」**。看到「無限期推遲」選進度，看到「次數、界限」選有限等待。
 
-> 相關題目：競爭條件, race condition, counter, 資料不一致, 並行
+- **搶佔式核心**：在核心模式也可能被打斷，所以有臨界區問題。
+- **非搶佔式核心**：會執行到**離開核心模式（exits kernel mode）**或**阻塞（blocks）**為止，所以幾乎沒有臨界區問題。
+- 單處理器可以**禁用中斷**來保護臨界區。
 
-## 2. 臨界區間問題（Critical-Section Problem）
+> 速記：競爭條件與臨界區 | !critical section, !正在其, race condition, 競爭條件, 競爭情況, critical-section, 臨界區, 進度, progress, bounded waiting, 界限, 搶佔式核心, preemptive kernel, 週期, cycle of cpu, 互斥, mutual exclusion
 
-- 每個行程有一段**臨界區間（critical section）**會改共用變數；**一個行程在臨界區間時，其他行程不能進它們的臨界區間**。
-- 行程結構：**entry section**（請求進入）→ critical section → **exit section** → remainder section。
+## 2. Peterson 解法
 
-**解法必須滿足三個條件**
+- **軟體（software）**解法，只適用**兩個程序**。
+- 兩個共享變數：`int turn;` 和 `boolean flag[2];`
 
-1. **互斥（Mutual Exclusion）**：Pᵢ 在臨界區間時，其他行程都不能在各自的臨界區間
-2. **進行（Progress）**：沒人在臨界區間、又有人想進時，決定誰進的過程**不能無限延後**
-3. **有限等待（Bounded Waiting）**：從某行程提出請求到被允許之間，其他行程進入的次數**有上限**
+| 變數 | 意思 |
+|---|---|
+| **turn** | 輪到誰進去 |
+| **flag[i]** | 程序 i **準備好**了，想進去 |
 
-（假設每個行程速度不為零，不假設相對速度。）
+> 動畫：os-peterson
 
-- 核心的處理方式：**搶先式核心**（核心模式下可被搶先，要小心競爭）／**非搶先式核心**（跑到離開核心模式、阻塞或自願讓出 CPU；核心模式下基本上沒有競爭條件）。
+> 💡 口訣：「**flag 舉手，turn 讓位**」。互斥、進度、有限等待三個都滿足。
 
-> 相關題目：臨界區間, critical section, critical-section, 互斥, mutual exclusion, progress, 有限等待, bounded waiting, entry section
+> 速記：Peterson | !peterson, !software solutions, turn, flag
 
-## 3. Peterson's Solution
+## 3. 硬體指令與互斥鎖
 
-- **兩個行程**的軟體解法；假設 load／store 是原子的。
-- 共用變數：`int turn;`（輪到誰）、`boolean flag[2];`（flag[i] = true 表示 Pᵢ 想進）。
+| 指令 | 做什麼 | 回傳 |
+|---|---|---|
+| **test_and_set()** | 測試並把值**設成 true（1）** | 原本的值 |
+| **compare_and_swap()** | 等於**預期值（expected value）**才換成新值 | 原本的值 |
 
-```
-do {
-    flag[i] = true;
-    turn = j;
-    while (flag[j] && turn == j);   // 對方想進且輪到對方就等
-        /* critical section */
-    flag[i] = false;
-        /* remainder section */
-} while (true);
-```
+- 兩個指令都是**原子（atomic）**的，中間不會被打斷。
+- **互斥鎖**：先**取得（acquire）**，用完**釋放（release）**，兩個動作都要是原子的。
+- 拿不到鎖就一直檢查，叫**忙碌等待（busy waiting）**，所以互斥鎖又叫**自旋鎖**。
 
-- 可證明三個條件都滿足：Pᵢ 只有在 flag[j] == false **或** turn == i 時才進入。
+> 💡 口訣：TAS「一定設成 1」，CAS「一樣才換」，兩個都「回傳舊值」。
 
-> 相關題目：Peterson, turn, flag
+> 速記：硬體指令與互斥鎖 | !wait(mutex) 且, !calls wait(mutex), !test_and_set, !compare_and_swap, !acquire, mutex lock, 互斥鎖, acquire, release, 自旋鎖, spinlock, 忙碌等待, busy waiting, hardware, 硬體, 原子, *swap, 鎖定技術, locking
 
-## 4. 硬體支援與 Mutex Lock
+## 4. 信號量
 
-- 基本概念都是**上鎖（locking）**：acquire lock → 臨界區間 → release lock。
-- 單處理器可以**關中斷**，但在多處理器上太沒效率、不可擴充。
-- 現代機器提供**原子（不可中斷）的硬體指令**：
-  - **test_and_set(target)**：回傳原值，並把它設成 TRUE。用法：`while (test_and_set(&lock));`，離開時 `lock = false;`
-  - **compare_and_swap(value, expected, new_value)**：回傳原值；只有在 value == expected 時才換成 new_value。用法：`while (compare_and_swap(&lock, 0, 1) != 0);`，離開時 `lock = 0;`
-  - 只用上面兩種**不保證有限等待**；加上 `waiting[]` 陣列、離開時依序找下一個在等的行程，才能滿足有限等待。
-- **Mutex lock**：最簡單的軟體工具；`acquire()`（等到 available 再設 false）、`release()`（設 true），兩者必須是原子的。等待時一直空轉 → **忙碌等待（busy waiting）**，所以也叫 **spinlock**。
+- 一個整數變數，只能用兩個原子操作：
+  - **wait(S)**：`while (S <= 0) ; S--;`，拿一個，沒有就等。
+  - **signal(S)**：`S++;`，還一個。
+- 比互斥鎖更**精緻（sophisticated）**，能解決各種同步問題。
 
-> 相關題目：硬體, test_and_set, compare_and_swap, 原子, atomic, 關中斷, mutex, 互斥鎖, spinlock, busy waiting, 忙碌等待, acquire, release
+| 種類 | 值的範圍 |
+|---|---|
+| **二元** | 只有 0 和 1，和互斥鎖一樣 |
+| **計數（counting）** | 沒有限制的整數 |
 
-## 5. 號誌（Semaphore）
+### 不用忙碌等待的做法
 
-- 整數變數 S，只能透過兩個**原子操作**存取：**wait()（P）**與 **signal()（V）**。
+- 每個信號量有一個**等待（waiting）佇列**。
+- **block()**：把自己放進等待佇列。**wakeup()**：移到**就緒佇列**。
+- 這種做法的值**可以小於 0**，負多少就代表有幾個在等。
 
-```
-wait(S)   { while (S <= 0) ;  S--; }   // 忙碌等待版本
-signal(S) { S++; }
-```
+> 速記：信號量 | semaphore, 信號量, 信號, wait(s), signal(s), block(), wakeup, counting, sophisticated, 等待佇列, 二元
 
-- **計數號誌（counting）**：值域不受限；**二元號誌（binary）**：只有 0、1，**等同 mutex lock**。
-- 用來排順序：要 P1 的 S1 先於 P2 的 S2 → `synch` 初值 0；P1：`S1; signal(synch);`、P2：`wait(synch); S2;`
-- **不忙碌等待的實作**：每個號誌有一個等待佇列
+## 5. 有界緩衝區
 
-```
-wait(S)   { S->value--; if (S->value < 0) { 加入 S->list; block(); } }
-signal(S) { S->value++; if (S->value <= 0) { 從 S->list 移出 P; wakeup(P); } }
-```
+| 信號量 | 初始值 | 意思 |
+|---|---|---|
+| **mutex** | **1** | 一次一個人動緩衝區 |
+| **empty** | **n** | 剩幾個空位 |
+| **full** | **0** | 有幾個東西可拿 |
 
-  - value 為負時，|value| = 正在等的行程數
-- **死結（deadlock）**：兩個以上行程無限期等待一個只有彼此才能觸發的事件（例：S、Q 初值 1，P0 先 wait(S) 再 wait(Q)，P1 先 wait(Q) 再 wait(S)）。
-- **飢餓（starvation）**：行程一直留在號誌佇列中，永遠不被移出。
-- **優先權反轉（priority inversion）**：低優先權行程握住高優先權行程需要的鎖 → 用**優先權繼承協定（priority-inheritance protocol）**解決。
-- 常見誤用：signal 和 wait 順序顛倒、連續兩次 wait、漏掉 wait 或 signal → 可能違反互斥或造成死結。
+| | 生產者（producer） | 消費者（consumer） |
+|---|---|---|
+| 先等 | wait(**empty**) | wait(**full**) |
+| 再鎖 | wait(mutex) | wait(mutex) |
+| 做事 | 放入項目 | 拿走項目 |
+| 解鎖 | signal(mutex) | signal(mutex) |
+| 最後通知 | signal(**full**) | signal(**empty**) |
 
-> 相關題目：號誌, semaphore, wait(, signal(, 計數號誌, counting, 二元號誌, binary semaphore, block, wakeup, 死結, deadlock, 飢餓, starvation, 優先權反轉, priority inversion, 優先權繼承
+> 💡 口訣：「**生產者等空位、報有貨；消費者等有貨、報空位**」。一定先等數量，再鎖 mutex，順序反過來會死結。
 
-## 6. 監視器（Monitor）
+> 動畫：os-buffer
 
-- **高階抽象資料型別**：內部變數只能被監視器內的程序存取；**同一時間只有一個行程能在監視器內活動**。
-- **條件變數（condition variable）** `condition x;`
-  - `x.wait()`：呼叫的行程暫停，直到別人呼叫 `x.signal()`
-  - `x.signal()`：恢復一個在 x 上等待的行程；**沒有人在等就沒有效果**（和號誌的 signal 不同，不會累積）
-- P 呼叫 x.signal() 喚醒 Q 時，兩者不能同時執行：
-  - **Signal and wait**：P 等到 Q 離開監視器或等待別的條件
-  - **Signal and continue**：Q 等到 P 離開或等待別的條件
-  - Concurrent Pascal 的折衷：P 執行 signal 後**立刻離開**監視器，Q 恢復；Mesa、C#、Java 也有實作
-- 可用號誌實作監視器：`mutex`（初值 1）、`next`（初值 0）、`next_count`；每個條件變數 x 有 `x_sem`（初值 0）與 `x_count`。
-- **條件等待 x.wait(c)**：c 是優先權數字，**數字最小（優先權最高）的先恢復**；例：ResourceAllocator 用預計使用時間當優先權分配單一資源。
+> 速記：有界緩衝區 | !bounded-buffer, !有界緩衝區, !signal(mutex), 界限緩衝區, wait(empty), signal(full), wait(full), signal(empty), signal(mutex), producer, 生產者, 消費者, consumer, 緩衝區
 
-> 相關題目：監視器, monitor, 條件變數, condition, x.wait, x.signal, signal and wait, signal and continue
+## 6. 讀者與寫者
+
+- **多個（multiple）讀者**可以一起讀，**一個（single）寫者**寫的時候別人都不能進來。
+- 三個共享資料：`rw_mutex` = 1、`mutex` = 1、`read_count` = 0。
+- **read_count** 記錄現在有幾個讀者（readers）。第一個讀者鎖 rw_mutex，最後一個讀者解開。
+
+> 速記：讀者與寫者 | !readers-writers, !reader-writer, !讀者-寫者, reader, writer, 讀者, 寫者, read_count, rw_mutex
+
+## 7. 哲學家進餐
+
+- 5 個人輪流**思考（thinking）**和**吃飯（eating）**，要拿到**兩根**筷子（chopsticks）才能吃。
+- 共享資料是一碗**飯（bowl of rice）**。
+- 拿筷子：`wait(chopstick[i]);` 和 `wait(chopstick[(i + 1) % 5]);`
+
+| 解法 | 結果 |
+|---|---|
+| 單純用信號量 | 可能**死結（deadlock）** |
+| 監視器，呼叫 pickup(i) 和 putdown(i) | 不會死結，但可能**飢餓（starvation）** |
+
+避免死結的方法：最多 4 個人同時吃、奇數先左偶數先右、兩根都能拿才拿。
+
+> 動畫：os-philo
+
+> 速記：哲學家進餐 | !dining, !哲學家, dining, 哲學家, chopstick, 筷子, pickup
+
+## 8. 監視器
+
+- **高階的抽象（abstract）資料型別**，內部變數只能由裡面的程式碼存取。
+- 一次只有**一個**程序在裡面活動，互斥是自動的。
+- **條件變數**：等特定的**條件（condition）**成立。
+  - **x.wait()**：停下來等。
+  - **x.signal()**：叫醒一個在等的人。沒有人在等就沒有作用。
+
+> 速記：監視器 | !monitor, !監視器, 條件變數, condition variable, x.wait, x.signal
+
+## 9. 死結、飢餓、優先權反轉
+
+| 問題 | 白話 |
+|---|---|
+| 死結 | 互相等對方，誰也動不了 |
+| 飢餓 | 一個程序被**無限期阻塞（blocking）**，別人一直在跑 |
+| **優先權反轉（priority inversion）** | 低優先權拿著鎖，高優先權只能等 |
+
+- 優先權反轉的解法是**優先權繼承**：暫時提高拿鎖者的優先權。
+
+> 速記：死結、飢餓、優先權反轉 | priority inversion, 優先權反轉, 餓死, starvation, 飢餓, 死鎖, deadlock, 挑戰
+
+## 10. 各系統與語言
+
+| 系統 | 記這個 |
+|---|---|
+| **Solaris** | **自適應（adaptive）互斥鎖**：持有者在別顆 CPU 上跑就自旋，沒在跑就阻塞。還有讀寫鎖、條件變數 |
+| **Windows** | dispatcher 物件：mutexes、semaphores、**events** |
+| **Linux** | 搶佔式核心，**futex** 是使用者空間和核心的混合機制 |
+| **POSIX** | mutexes、semaphores、condition variables |
+| **Java** | synchronized、ReentrantLock、Semaphore；volatile 避免讀寫被**重新排序（reordered）** |
+
+替代做法：
+
+- **事務記憶體**：一串讀寫**原子地（atomically）**執行。
+- **OpenMP**：用編譯器指令標出臨界區。
+- **函數式語言**（Erlang、Scala）：變數**不可變（immutable）**，沒有狀態，就沒有資料競爭。
+
+> 速記：各系統與語言 | !solaris, !windows, !linux, !futex, !posix, !pthreads, !java, !volatile, !openmp, !functional, !功能性, !transaction, !事務, adaptive, 自適應, transaction, 事務, openmp, functional, 功能性, immutable, 替代, 核心的同步機制, operating system kernel
+
+> 速記：其他 | *
+
+## 11. 照題庫填的題目
+
+這幾題題庫的答案和課本說法不同，考試照題庫填。
+
+| 題目 | 題庫答案 | 課本的說法 |
+|---|---|---|
+| 有界緩衝區的 wait() 用在哪些信號量 | mutex、empty | 消費者也會 wait(full)，三個都有 |
+| Pthreads 提供互斥鎖和什麼 | `semaphores` | condition variables |
+| 避免哲學家死結的方法（複選） | 最多 4 人、奇偶數順序 | 「兩根都能拿才拿」也對 |

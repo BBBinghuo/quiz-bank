@@ -60,7 +60,7 @@ function buildSlides(html, chapter) {
   const sections = [];
   for (const node of [...tpl.content.children]) {
     if (node.matches('h3.note-h')) { sections.push({ title: node.innerHTML, blocks: [] }); continue; }
-    if (node.matches('.rel')) continue; // 「相關題目」不放進投影片
+    if (node.matches('.rel, .demo, .recall')) continue; // 「相關題目」、演算法動畫和速記不放進投影片
     if (!sections.length) sections.push({ title: '', blocks: [] });
     sections.at(-1).blocks.push(...splitBlock(node));
   }
