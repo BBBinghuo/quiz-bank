@@ -115,30 +115,48 @@
   const AL = [[0, 1, 0], [2, 0, 0], [3, 0, 2], [2, 1, 1], [0, 0, 2]], MX = [[7, 5, 3], [3, 2, 2], [9, 0, 2], [2, 2, 2], [4, 3, 3]];
   const AL2 = AL.map(r => r.slice()); AL2[1] = [3, 0, 2]; // P1 要到 (1,0,2) 之後
   const le = (a, b) => a.every((v, k) => v <= b[k]), add = (a, b) => a.map((v, k) => v + b[k]), sub = (a, b) => a.map((v, k) => v - b[k]);
-  function safety(st, A, N, W, line, word) { // 依序一輪一輪找可以完成的程序
-    const n = A.length, fin = Array(n).fill(false), seq = [];
+  // ord：照指定順序做；沒給就從 P0 開始一輪一輪找。每個程序分兩步：先比較，再收回資源
+  function safety(st, A, N, W, line, word, ord) {
+    const n = A.length, fin = Array(n).fill(false), seq = [], P = i => 'P' + i;
+    const finish = (i, why) => {
+      const old = W;
+      S(st, line, `${P(i)}：${word} ${vec(N[i])} ≤ Available ${vec(W)}，每一欄都夠，可以執行。${why}`, { A, N, W, fin, seq, cur: i, ok: true });
+      W = add(W, A[i]); fin[i] = true; seq.push(P(i));
+      S(st, line + 1, `${P(i)} 執行完，歸還 Allocation：${vec(old)} + ${vec(A[i])} = ${vec(W)}。所以 ${P(i)} 執行完後 Available = ${vec(W)}。`, { A, N, W, fin, seq, cur: i, ok: true, mark: `${P(i)} 完成 → ${W.join(',')}` });
+    };
+    const skip = i => S(st, line, `${P(i)}：${word} ${vec(N[i])} 沒有 ≤ Available ${vec(W)}，先跳過。`, { A, N, W, fin, seq, cur: i, ok: false });
+    if (ord) {
+      for (const i of ord) {
+        if (!le(N[i], W)) { skip(i); break; }
+        const can = A.map((_, k) => k).filter(k => !fin[k] && le(N[k], W));
+        finish(i, can.length > 1 ? `現在 ${can.map(P).join('、')} 都可以做，這個順序選 ${P(i)}。` : '');
+      }
+      return { fin, seq, W };
+    }
     let hit = true;
     while (hit && seq.length < n) {
       hit = false;
-      for (let i = 0; i < n; i++) {
-        if (fin[i]) continue;
-        const ok = le(N[i], W);
-        if (ok) { const old = W; W = add(W, A[i]); fin[i] = true; seq.push('P' + i); hit = true; S(st, line + 1, `P${i}：${word} ${vec(N[i])} ≤ Work ${vec(old)}，可以完成，歸還資源後 Work = ${vec(W)}。`, { A, N, W, fin, seq, cur: i, ok, mark: `P${i} 完成` }); } else S(st, line, `P${i}：${word} ${vec(N[i])} 沒有 ≤ Work ${vec(W)}，先跳過。`, { A, N, W, fin, seq, cur: i, ok });
-      }
+      for (let i = 0; i < n; i++) { if (fin[i]) continue; if (le(N[i], W)) { finish(i, ''); hit = true; } else skip(i); }
     }
     return { fin, seq, W };
   }
-  const BVIEW = (s, c) => `<div class="ls-now">Work（目前可用） <span class="ls-chip">${s.W.join('　')}</span></div>${grid(['程序', 'Allocation', ...(c.M ? ['Max'] : []), c.M ? 'Need' : 'Request', '完成'], s.A.map((a, i) => ['P' + i, a.join(' '), ...(c.M ? [c.M[i].join(' ')] : []), s.N[i].join(' '), s.fin[i] ? '✓' : '']), i => (s.cur === i ? (s.ok ? 'ok' : 'no') : s.fin[i] ? 'path' : ''))}<div class="ls-now">順序：${s.seq.length ? '&lt;' + s.seq.join(', ') + '&gt;' : '還沒有'}</div>`;
+  const BLOG = s => { // 從現在的 Available 往回減，列出每個程序執行完的數字
+    const ids = s.seq.map(p => +p.slice(1)), av = [s.W];
+    for (let k = ids.length - 1; k >= 0; k--) av.unshift(sub(av[0], s.A[ids[k]]));
+    return grid(['執行順序', '開始', ...s.seq], [['歸還', '', ...ids.map(i => s.A[i].join(' '))], ['Available', ...av.map(a => a.join(' '))]], (r, j) => (r === 1 && j === ids.length ? 'cur' : ''));
+  };
+  const BVIEW = (s, c) => `${grid(['程序', 'Allocation', ...(c.M ? ['Max'] : []), c.M ? 'Need' : 'Request', '完成'], s.A.map((a, i) => ['P' + i, a.join(' '), ...(c.M ? [c.M[i].join(' ')] : []), s.N[i].join(' '), s.fin[i] ? '✓' : '']), i => (s.cur === i ? (s.ok ? 'ok' : 'no') : s.fin[i] ? 'path' : ''))}${BLOG(s)}`;
   const matrix = (s, n) => { const r = String(s).trim().split(/[;；\n]+/).map(x => nums(x)); if (r.some(x => x.length !== r[0].length)) throw new Error(`${n}每一列的數量要一樣`); return r; };
   DEMOS['os-banker'] = {
     title: '銀行家演算法：找安全序列',
-    presets: [{ label: '課本例題', A: AL, M: MX, V: [3, 3, 2] }, { label: 'P1 要求 (1,0,2)', A: AL, M: MX, V: [3, 3, 2], req: [1, [1, 0, 2]] }, { label: '接著 P4 要求 (3,3,0)', A: AL2, M: MX, V: [2, 3, 0], req: [4, [3, 3, 0]] }, { label: '接著 P0 要求 (0,2,0)', A: AL2, M: MX, V: [2, 3, 0], req: [0, [0, 2, 0]] }],
+    ms: 3000,
+    presets: [{ label: '投影片順序 P1,P3,P4,P2,P0', A: AL, M: MX, V: [3, 3, 2], ord: [1, 3, 4, 2, 0] }, { label: '從 P0 依序找', A: AL, M: MX, V: [3, 3, 2] }, { label: 'P1 要求 (1,0,2)', A: AL, M: MX, V: [3, 3, 2], req: [1, [1, 0, 2]] }, { label: '接著 P4 要求 (3,3,0)', A: AL2, M: MX, V: [2, 3, 0], req: [4, [3, 3, 0]] }, { label: '接著 P0 要求 (0,2,0)', A: AL2, M: MX, V: [2, 3, 0], req: [0, [0, 2, 0]] }],
     custom: {
-      fields: [['A', 'Allocation（一列一個程序，用 ; 隔開）', '0 1 0; 2 0 0; 3 0 2; 2 1 1; 0 0 2'], ['M', 'Max', '7 5 3; 3 2 2; 9 0 2; 2 2 2; 4 3 3'], ['V', 'Available', '3 3 2']],
-      parse(v) { const A = matrix(v.A, 'Allocation'), M = matrix(v.M, 'Max'), V = nums(v.V); if (A.length !== M.length || A[0].length !== M[0].length || V.length !== A[0].length) throw new Error('三個表的程序數和資源數要一致'); if (A.some((a, i) => !le(a, M[i]))) throw new Error('Allocation 不能大於 Max'); return { A, M, V }; },
+      fields: [['A', 'Allocation（一列一個程序，用 ; 隔開）', '0 1 0; 2 0 0; 3 0 2; 2 1 1; 0 0 2'], ['M', 'Max', '7 5 3; 3 2 2; 9 0 2; 2 2 2; 4 3 3'], ['V', 'Available', '3 3 2'], ['O', '指定執行順序（可留空，用來檢查選項）', '']],
+      parse(v) { const A = matrix(v.A, 'Allocation'), M = matrix(v.M, 'Max'), V = nums(v.V); if (A.length !== M.length || A[0].length !== M[0].length || V.length !== A[0].length) throw new Error('三個表的程序數和資源數要一致'); if (A.some((a, i) => !le(a, M[i]))) throw new Error('Allocation 不能大於 Max'); const O = v.O.replace(/[Pp<>]/g, ' ').trim(); if (!O) return { A, M, V }; const ord = nums(O); if (ord.length !== A.length || new Set(ord).size !== A.length || ord.some(i => !A[i])) throw new Error('執行順序要把每個程序各寫一次，例如 1 3 4 2 0'); return { A, M, V, ord }; },
     },
-    code: ['Need ← Max − Allocation', '要求：Request ≤ Need？ Request ≤ Available？', '      通過就先假裝給它', 'Work ← Available ； 全部標成未完成', '找 Need ≤ Work 的程序，沒有就跳過', '      找到：Work ← Work + Allocation，標記完成', '全部完成 → 安全 ； 有人沒完成 → 不安全'],
-    run({ A, M, V, req }) {
+    code: ['Need ← Max − Allocation', '要求：Request ≤ Need？ Request ≤ Available？', '      通過就先假裝給它', 'Work ← Available ； 全部標成未完成', '找 Need ≤ Available 的程序，不夠就跳過', '      執行完：Available ← Available + Allocation', '全部完成 → 安全 ； 有人沒完成 → 不安全'],
+    run({ A, M, V, req, ord }) {
       const st = []; A = cp(A); V = V.slice();
       let N = M.map((m, i) => sub(m, A[i]));
       const base = o => ({ A, N, W: V, fin: A.map(() => false), seq: [], ...o });
@@ -151,9 +169,9 @@
         V = sub(V, r); A[i] = add(A[i], r); N = M.map((m, k) => sub(m, A[k]));
         S(st, 3, `假裝給它：Available = ${vec(V)}，P${i} 的 Allocation = ${vec(A[i])}，Need = ${vec(N[i])}。再檢查是否安全。`, base({ cur: i, ok: true }));
       }
-      S(st, 4, `Work = Available = ${vec(V)}，從 P0 開始依序找。`, base({}));
-      const r = safety(st, A, N, V, 5, 'Need'), ok = r.fin.every(Boolean);
-      S(st, 7, ok ? `全部完成，安全！安全序列 <${r.seq.join(', ')}>。${req ? `所以可以答應 P${req[0]}。` : '安全序列可能不只一組。'}` : `找不到下一個可以完成的程序，不安全。${req ? `所以拒絕 P${req[0]}，讓它等待，並還原資料。` : '不安全不等於已經死結，只是可能會發生。'}`, { A, N, W: r.W, fin: r.fin, seq: r.seq, res: ok ? 'safe' : 'unsafe', mark: '結果' });
+      S(st, 4, `一開始 Available = ${vec(V)}，${ord ? `照 ${ord.map(i => 'P' + i).join('、')} 的順序檢查` : '從 P0 開始依序找'}。（課本把計算中的 Available 叫做 Work）`, base({}));
+      const r = safety(st, A, N, V, 5, 'Need', ord), ok = r.fin.every(Boolean);
+      S(st, 7, ok ? `全部完成，安全！安全序列 <${r.seq.join(', ')}>。${req ? `所以可以答應 P${req[0]}。` : '安全序列可能不只一組。'}` : ord ? '這個順序走不下去，所以它不是安全序列。別的順序可能還是安全的。' : `找不到下一個可以完成的程序，不安全。${req ? `所以拒絕 P${req[0]}，讓它等待，並還原資料。` : '不安全不等於已經死結，只是可能會發生。'}`, { A, N, W: r.W, fin: r.fin, seq: r.seq, res: ok ? 'safe' : 'unsafe', mark: '結果' });
       return st;
     },
     view: BVIEW,
@@ -161,11 +179,12 @@
   const DA = [[0, 1, 0], [2, 0, 0], [3, 0, 3], [2, 1, 1], [0, 0, 2]], DR = [[0, 0, 0], [2, 0, 2], [0, 0, 0], [1, 0, 0], [0, 0, 2]];
   DEMOS['os-detect'] = {
     title: '死結偵測：用 Request 取代 Need',
-    presets: [{ label: '沒有死結', A: DA, R: DR, V: [0, 0, 0] }, { label: 'P2 多要一個 C', A: DA, R: DR.map((r, i) => (i === 2 ? [0, 0, 1] : r)), V: [0, 0, 0] }],
-    code: ['Work ← Available', '找 Request ≤ Work 的程序，沒有就跳過', '      找到：Work ← Work + Allocation，標記完成', '沒完成的程序就是死結'],
-    run({ A, R, V }) {
-      const st = []; S(st, 1, `Work = Available = ${vec(V)}。和銀行家不同，這裡比的是「現在正在要的」Request。`, { A, N: R, W: V, fin: A.map(() => false), seq: [] });
-      const r = safety(st, A, R, V, 2, 'Request'), d = r.fin.map((f, i) => (f ? '' : 'P' + i)).filter(Boolean);
+    ms: 3000,
+    presets: [{ label: '投影片順序 P0,P2,P3,P1,P4', A: DA, R: DR, V: [0, 0, 0], ord: [0, 2, 3, 1, 4] }, { label: '從 P0 依序找', A: DA, R: DR, V: [0, 0, 0] }, { label: 'P2 多要一個 C', A: DA, R: DR.map((r, i) => (i === 2 ? [0, 0, 1] : r)), V: [0, 0, 0] }],
+    code: ['Work ← Available', '找 Request ≤ Available 的程序，不夠就跳過', '      執行完：Available ← Available + Allocation', '沒完成的程序就是死結'],
+    run({ A, R, V, ord }) {
+      const st = []; S(st, 1, `一開始 Available = ${vec(V)}。和銀行家不同，這裡比的是「現在正在要的」Request。`, { A, N: R, W: V, fin: A.map(() => false), seq: [] });
+      const r = safety(st, A, R, V, 2, 'Request', ord), d = r.fin.map((f, i) => (f ? '' : 'P' + i)).filter(Boolean);
       S(st, 4, d.length ? `${d.join('、')} 永遠等不到，這些程序陷入死結。` : `全部可以完成，順序 <${r.seq.join(', ')}>，沒有死結。`, { A, N: R, W: r.W, fin: r.fin, seq: r.seq, dead: d, mark: '結果' });
       return st;
     },
@@ -232,6 +251,80 @@
       return st;
     },
     view: (s, c) => formula(s.f) + grid(['頁號 p', ...c.T.map((_, i) => i)], [['框號 f', ...c.T]], (_, j) => (j === s.cur ? 'cur' : '')),
+  };
+  /* 頁數、p、d、記憶體大小互相換算 */
+  const UNIT = { '': 1, B: 1, K: 1024, KB: 1024, M: 1024 ** 2, MB: 1024 ** 2, G: 1024 ** 3, GB: 1024 ** 3 };
+  const size = n => { for (const [u, k] of [['GB', 3], ['MB', 2], ['KB', 1]]) if (n >= 1024 ** k && n % 1024 ** k === 0) return `${n / 1024 ** k} ${u}`; return `${n} bytes`; };
+  const bytes = (s, n) => { const m = /^([\d.]+)\s*([KMG]?B?)(?:YTES?)?$/i.exec(String(s).trim()); if (!m) throw new Error(`${n}請寫成像 4 KB 或 1024`); return pos(m[1], n) * UNIT[m[2].toUpperCase()]; };
+  const lg = n => Math.ceil(Math.log2(n)), pow2 = n => Number.isInteger(Math.log2(n));
+  DEMOS['os-bits'] = {
+    title: '頁數、p、d、實體記憶體大小',
+    ms: 3500,
+    presets: [
+      { label: '已知頁面大小、頁數、框數', z: 4096, pages: 256, frames: 64 },
+      { label: '投影片：頁面 4 bytes', z: 4, pages: 4, frames: 8, addr: '1101', fr: 2 },
+      { label: '反過來：已知記憶體大小', z: 1024, lbits: 16, phys: 32768 },
+      { label: '位址 101111111（假設頁面 32 bytes）', z: 32, pages: 16, frames: 8, addr: '101111111', fr: 6 },
+    ],
+    custom: {
+      fields: [['z', '頁面大小（2 的次方）', '4 KB'], ['pages', '頁數', '256'], ['frames', '框數（不知道就留空）', '64'], ['addr', '二進位邏輯位址（可留空）', ''], ['fr', '查頁表得到的框號（可留空）', '']],
+      parse(v) {
+        const z = bytes(v.z, '頁面大小'), int = (s, n) => { const x = pos(s, n); if (!Number.isInteger(x)) throw new Error(`${n}要是整數`); return x; };
+        if (!pow2(z)) throw new Error('頁面大小要是 2 的次方，例如 512、1 KB、4 KB');
+        const c = { z, pages: int(v.pages, '頁數') };
+        if (v.frames.trim()) c.frames = int(v.frames, '框數');
+        if (Math.max(c.pages, c.frames || 1) * z > 2 ** 50) throw new Error('數字太大了');
+        const a = v.addr.replace(/\s/g, '');
+        if (a) {
+          if (!/^[01]+$/.test(a)) throw new Error('位址只能有 0 和 1');
+          if (parseInt(a, 2) >= c.pages * z) throw new Error(`位址超出邏輯記憶體（最多 ${lg(c.pages) + lg(z)} 位元）`);
+          c.addr = a;
+          if (v.fr.trim()) { c.fr = Number(v.fr); if (!Number.isInteger(c.fr) || c.fr < 0 || (c.frames && c.fr >= c.frames)) throw new Error('框號要從 0 到框數 − 1'); }
+        }
+        return c;
+      },
+    },
+    code: ['d ← log₂(頁面大小)', 'p ← log₂(頁數)', '      反過來：p ← 位址位元 − d ； 頁數 ← 2^p', '邏輯位址 ← p + d 位元', '邏輯記憶體 ← 頁數 × 頁面大小', '實體記憶體 ← 框數 × 頁面大小', '      反過來：框數 ← 實體記憶體 ÷ 頁面大小', 'f ← log₂(框數) ； 實體位址 ← f + d 位元', '切位址：右邊 d 位元是偏移，左邊是頁號', '實體位址 ← 框號接上偏移'],
+    run({ z, pages, lbits, frames, phys, addr, fr }) {
+      const st = [], d = lg(z), v = { z: size(z), d, pages, frames, lb: lbits, ps: phys && size(phys) };
+      delete v.d;
+      const go = (line, text, ch, cur, o = {}) => { Object.assign(v, ch); S(st, line, text, { v, cur, ...o }); };
+      const up = (n, b) => (pow2(n) ? `2 的 ${b} 次方 = ${n}` : `2 的 ${b - 1} 次方不夠，要 2 的 ${b} 次方 = ${2 ** b} 才放得下 ${n}`);
+      go(1, `先看題目給什麼：頁面大小 ${size(z)}，${pages ? `頁數 ${pages}` : `邏輯位址 ${lbits} 位元`}${frames ? `，框數 ${frames}` : phys ? `，實體記憶體 ${size(phys)}` : '，沒有給框數'}。其他的 ? 一格一格算出來。`, {}, '');
+      go(1, `算 d：一頁有 ${z} bytes，${up(z, d)}，所以偏移 d = ${d} 位元。d 只看頁面大小。`, { d }, ['d', 'd2'], { f: `d = log₂ ${z} = <b>${d}</b>`, mark: '算 d' });
+      let p;
+      if (pages) { p = lg(pages); go(2, `算 p：有 ${pages} 頁，${up(pages, p)}，所以頁號 p = ${p} 位元。`, { p }, ['p'], { f: `p = log₂ ${pages} = <b>${p}</b>`, mark: '算 p' }); go(4, `邏輯位址 = p + d = ${p} + ${d} = ${p + d} 位元。`, { lb: p + d }, ['lb'], { f: `${p} + ${d} = <b>${p + d}</b> 位元` }); } else {
+        p = lbits - d; pages = 2 ** p;
+        go(3, `算 p：邏輯位址 ${lbits} 位元，扣掉 d 的 ${d} 位元，剩下 p = ${p} 位元。`, { p }, ['p'], { f: `p = ${lbits} − ${d} = <b>${p}</b>`, mark: '算 p' });
+        go(3, `算頁數：p 有 ${p} 位元，可以編 2 的 ${p} 次方 = ${pages} 頁。`, { pages }, ['pages'], { f: `頁數 = 2^${p} = <b>${pages}</b>`, mark: '算頁數' });
+      }
+      go(5, `邏輯記憶體大小 = 頁數 × 頁面大小 = ${pages} × ${size(z)} = ${size(pages * z)}。`, { ls: size(pages * z) }, ['ls'], { f: `${pages} × ${size(z)} = <b>${size(pages * z)}</b>`, mark: '邏輯大小' });
+      if (!frames && !phys) go(6, '題目沒有給框數，就算不出實體記憶體大小。頁數是程式的，框數才是實體記憶體的，兩個不一定一樣。', {}, ['frames', 'ps'], { mark: '結果' });
+      else {
+        if (frames) go(6, `實體記憶體大小 = 框數 × 頁面大小 = ${frames} × ${size(z)} = ${size(frames * z)}。要用框數，不是頁數。框和頁一樣大。`, { ps: size(frames * z) }, ['ps'], { f: `${frames} × ${size(z)} = <b>${size(frames * z)}</b>`, mark: '實體大小' });
+        else { frames = phys / z; go(7, `框數 = 實體記憶體 ÷ 頁面大小 = ${size(phys)} ÷ ${size(z)} = ${frames} 個框。`, { frames }, ['frames'], { f: `${size(phys)} ÷ ${size(z)} = <b>${frames}</b>`, mark: '算框數' }); }
+        const f = lg(frames);
+        go(8, `框號 f：${up(frames, f)}，要 ${f} 位元。實體位址 = f + d = ${f} + ${d} = ${f + d} 位元。`, { f, pb: f + d }, ['f', 'pb'], { f: `f = log₂ ${frames} = <b>${f}</b>，${f} + ${d} = <b>${f + d}</b> 位元`, mark: addr ? '實體位址' : '結果' });
+      }
+      if (addr) {
+        const w = p + d, a = addr.padStart(w, '0'), pb = a.slice(0, p), db = a.slice(p), pn = parseInt(pb || '0', 2), dn = parseInt(db || '0', 2);
+        const row = { a: [pb, db] };
+        go(9, `邏輯位址 ${addr}${a !== addr ? `，前面補 0 變成 ${w} 位元` : ''}：從右邊數 ${d} 位元是偏移，左邊 ${p} 位元是頁號。`, {}, '', { ...row, mark: '切位址' });
+        go(9, `換成十進位：頁號 ${pb || 0} = ${pn}，偏移 ${db || 0} = ${dn}。所以在第 ${pn} 頁，編號從 0 開始。`, {}, '', { ...row, f: `p = <b>${pn}</b>，d = <b>${dn}</b>` });
+        if (fr != null) {
+          const fb = fr.toString(2).padStart(frames ? lg(frames) : 1, '0');
+          go(10, `查頁表：第 ${pn} 頁在第 ${fr} 框。把頁號換成框號 ${fb}，偏移照抄，實體位址 = ${fb + db} = ${fr * z + dn}。`, {}, '', { ...row, b: [fb, db], out: fr * z + dn, f: `${fr} × ${z} + ${dn} = <b>${fr * z + dn}</b>`, mark: '結果' });
+        }
+      }
+      return st;
+    },
+    view(s) {
+      const v = s.v, q = x => x ?? '?', on = k => (s.cur.includes(k) ? 'cur' : '');
+      const L = [['頁數', 'pages', '框數', 'frames'], ['頁號 p 位元', 'p', '框號 f 位元', 'f'], ['偏移 d 位元', 'd', '偏移 d 位元', 'd2'], ['位址總位元', 'lb', '位址總位元', 'pb'], ['記憶體大小', 'ls', '記憶體大小', 'ps']];
+      const val = k => (k === 'd2' ? v.d : v[k]);
+      const bar = (cap, [x, y], nm) => `<div class="ls-cap">${cap}</div><div class="ls-addr"><span class="hi"><b>${x || '–'}</b><small>${nm}</small></span><span><b>${y || '–'}</b><small>偏移 d</small></span></div>`;
+      return `<div class="ls-now">頁面大小 = 框大小 <span class="ls-chip">${v.z}</span></div>${grid(['邏輯（程式）', '', '實體（記憶體）', ''], L.map(([a, k, b, m]) => [a, q(val(k)), b, q(val(m))]), (i, j) => (j === 0 ? on(L[i][1]) : j === 2 ? on(L[i][3]) : 'lab'))}${s.a ? bar('邏輯位址', s.a, '頁號 p') : ''}${s.b ? bar('實體位址', s.b, '框號 f') : ''}${formula(s.f)}`;
+    },
   };
   DEMOS['os-segment'] = {
     title: '分段：先檢查長度，再加基底',

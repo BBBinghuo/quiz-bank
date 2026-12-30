@@ -698,6 +698,12 @@ body.tr-open { overflow: hidden; }
 .ls-gantt .cur > span { background: var(--hl); border-radius: 4px; }
 .ls-bag { display: flex; height: 34px; border: 2px solid var(--text); border-radius: 6px; overflow: hidden; margin: 10px 0; }
 .ls-bag span { display: flex; align-items: center; justify-content: center; background: var(--ok-soft); border-right: 2px solid var(--ok); font-family: var(--mono); font-size: .85em; }
+.note-body .ls-table td.lab { background: var(--accent-soft); font-weight: 700; }
+.ls-addr { display: flex; margin: 4px 0 10px; font-family: var(--mono); }
+.ls-addr span { padding: 5px 12px; text-align: center; border: 2px solid var(--ok); background: var(--ok-soft); overflow-wrap: anywhere; }
+.ls-addr span.hi { border-color: var(--accent); background: var(--accent-soft); margin-right: -2px; }
+.note-body .ls-addr b { display: block; background: none; border: 0; padding: 0; color: var(--text); letter-spacing: 2px; }
+.ls-addr small { color: var(--muted); }
 .ls-all { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 12px; margin-top: 12px; }
 .ls-one[hidden], .ls-all[hidden] { display: none; }
 .ls-all figure { margin: 0; border: 1.5px solid var(--border); border-radius: 8px; padding: 10px; min-width: 0; }
