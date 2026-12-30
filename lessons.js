@@ -594,7 +594,7 @@ function mountDemo(el) {
       if (timer) return stop();
       if (at >= steps.length - 1) show(0);
       b.textContent = '⏸ 暫停';
-      timer = setInterval(() => { if (!el.isConnected) return clearInterval(timer); if (at >= steps.length - 1) return stop(); show(at + 1); }, 1700);
+      timer = setInterval(() => { if (!el.isConnected) return clearInterval(timer); if (at >= steps.length - 1) return stop(); show(at + 1); }, D.ms || 1700);
       return;
     }
     stop();

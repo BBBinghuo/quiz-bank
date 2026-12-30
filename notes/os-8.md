@@ -78,7 +78,7 @@
 ### 計算步驟
 
 1. Need = Max − Allocation。
-2. Work = Available。
+2. Work = Available（Work 就是計算中的 Available）。
 3. 從 P0 開始，找 **Need ≤ Work** 的程序（每一種資源都要 ≤）。
 4. 找到就 **Work = Work + Allocation**（把它借的全部收回），標記完成。
 5. 重複到全部完成就是安全。找不到下一個就是不安全。
