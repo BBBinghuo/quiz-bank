@@ -606,7 +606,7 @@ function mountDemo(el) {
     const err = $1('.ls-err'); err.textContent = '';
     try { load(-1, D.custom.parse(Object.fromEntries(new FormData(e.target)))); } catch (x) { err.textContent = x.message; }
   });
-  load(0);
+  if (el.cfg) load(-1, el.cfg); else load(0); // 模擬考的解答會直接給這一題的數字
 }
 if (typeof document !== 'undefined') window.mountDemos = root => root.querySelectorAll('.demo').forEach(mountDemo);
 if (typeof module !== 'undefined') { Object.assign(globalThis, { DEMOS, cp, grid, cells, formula, graphSVG, LS$ }); module.exports = { DEMOS }; }

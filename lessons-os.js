@@ -445,4 +445,95 @@
     run({ refs, d }) { const st = []; for (let i = Math.min(d, refs.length) - 1; i < refs.length; i++) { const w = [...new Set(refs.slice(Math.max(0, i - d + 1), i + 1))].sort((a, b) => a - b); S(st, 2, `最近 ${Math.min(d, i + 1)} 次用過 {${w.join(', ')}}，工作集大小 WSS = ${w.length}。`, { i, w }); } return st; },
     view: (s, c) => cells(c.refs, k => (k > s.i - c.d && k <= s.i ? 'hit' : '')).replace('ls-row', 'ls-row ls-wrap') + `<div class="ls-now">工作集 ${s.w.map(p => `<span class="ls-chip">${p}</span>`).join(' ')}</div>`,
   };
+  /* 第 10 章其他計算題 */
+  const num = (x, d = 2) => x.toLocaleString('en-US', { maximumFractionDigits: d });
+  const ints = (s, n) => { const a = nums(s); if (a.some(v => !Number.isInteger(v) || v <= 0)) throw new Error(`${n}要是大於 0 的整數`); return a; };
+  DEMOS['os-maxp'] = {
+    title: '反過來算：最多可以缺頁幾次',
+    ms: 3500,
+    presets: [{ label: '投影片：變慢不超過 10%', m: 200, s: 8, pct: 10 }, { label: '變慢不超過 50%', m: 100, s: 5, pct: 50 }],
+    custom: { fields: [['m', '記憶體存取時間（ns）', '200'], ['s', '缺頁處理時間（ms）', '8'], ['pct', '最多變慢（%）', '10']], parse: v => { const c = { m: pos(v.m, '記憶體時間'), s: pos(v.s, '缺頁時間'), pct: pos(v.pct, '百分比') }; if (c.s * 1e6 <= c.m * (1 + c.pct / 100)) throw new Error('缺頁時間要比記憶體時間長很多'); return c; } },
+    code: ['EAT 上限 ← 記憶體時間 × (1 + 變慢%)', '記憶體時間 + p × (缺頁時間 − 記憶體時間) < 上限', 'p < 多出來的時間 ÷ (缺頁時間 − 記憶體時間)', '1 ÷ p ＝ 至少要幾次存取才能缺頁一次'],
+    run({ m, s, pct }) {
+      const st = [], T = s * 1e6, lim = m * (1 + pct / 100), x = r4(lim - m), p = x / (T - m), n = Math.ceil((T - m) / x);
+      S(st, 1, `原本 ${m} ns，最多慢 ${pct}%，所以 EAT 不能超過 ${num(lim)} ns。`, { f: `${m} × ${r4(1 + pct / 100)} = <b>${num(lim)}</b> ns`, mark: '上限' });
+      S(st, 2, `把 EAT 公式整理成「記憶體時間 + p ×（缺頁時間 − 記憶體時間）」。缺頁 ${s} ms = ${num(T)} ns，單位要一樣。`, { f: `${m} + p × ${num(T - m)} &lt; ${num(lim)}`, mark: '列式' });
+      S(st, 3, `兩邊減掉 ${m}，再除以 ${num(T - m)}，得到 p < ${p.toFixed(9).replace(/0+$/, '')}。`, { f: `p &lt; ${num(x)} ÷ ${num(T - m)} = <b>${p.toFixed(9).replace(/0+$/, '')}</b>`, mark: '算 p' });
+      S(st, 4, `取倒數，大約每 ${num(n, 0)} 次存取最多只能缺頁一次。`, { f: `${num(T - m)} ÷ ${num(x)} ≈ <b>${num(n, 0)}</b> 次`, out: n, mark: '結果' });
+      return st;
+    },
+    view: s => formula(s.f),
+  };
+  DEMOS['os-alloc'] = {
+    title: '框架分配：平均分或依大小分',
+    ms: 3000,
+    presets: [{ label: '投影片：100 框平均分給 5 個', m: 100, z: [1, 1, 1, 1, 1], eq: true }, { label: '比例分配：62 框，10 頁和 127 頁', m: 62, z: [10, 127] }],
+    custom: { fields: [['m', '可用框數', '62'], ['z', '每個程序的頁數', '10, 127'], ['eq', '方法（1 平均、2 比例）', '2']], parse: v => { if (!/^[12]$/.test(v.eq.trim())) throw new Error('方法請填 1 或 2'); const z = ints(v.z, '頁數'); if (z.length > 10) throw new Error('程序最多 10 個'); return { m: ints(v.m, '框數')[0], z, eq: v.eq.trim() === '1' }; } },
+    code: ['平均分配：每個 = 框數 ÷ 程序數', '比例分配：S ← 所有程序的頁數相加', '      每個 aᵢ = sᵢ ÷ S × 框數', '      小數捨去，剩下的框留著備用'],
+    run({ m, z, eq }) {
+      const st = [], a = z.map(() => ''), T = z.reduce((x, y) => x + y, 0);
+      if (eq) {
+        const q = Math.floor(m / z.length);
+        S(st, 1, `${m} 個框分給 ${z.length} 個程序，不管程序大小，每個都一樣。`, { a });
+        S(st, 1, `每個程序 ${q} 個框${m % z.length ? `，剩 ${m % z.length} 個備用` : ''}。`, { a: a.map(() => q), f: `${m} ÷ ${z.length} = <b>${q}</b>${m % z.length ? ` 餘 ${m % z.length}` : ''}`, mark: '結果' });
+        return st;
+      }
+      S(st, 2, `先把所有程序的頁數加起來，S = ${T}。`, { a, f: `S = ${z.join(' + ')} = <b>${T}</b>`, mark: '算 S' });
+      z.forEach((s, i) => { a[i] = Math.floor(s * m / T); S(st, 3, `P${i} 有 ${s} 頁，占 ${s}/${T}，乘上 ${m} 個框是 ${r4(s * m / T)}，捨去小數得到 ${a[i]} 個框。`, { a, cur: i, f: `${s} ÷ ${T} × ${m} = ${r4(s * m / T)} → <b>${a[i]}</b>`, mark: `P${i}` }); });
+      const u = a.reduce((x, y) => x + y, 0);
+      S(st, 4, `一共分出 ${u} 個框，剩 ${m - u} 個備用。大的程序分得多，小的分得少。`, { a, f: `${m} − ${u} = <b>${m - u}</b>`, mark: '結果' });
+      return st;
+    },
+    view: (s, c) => grid(['程序', ...(c.eq ? [] : ['頁數']), '分到的框'], c.z.map((z, i) => ['P' + i, ...(c.eq ? [] : [z]), s.a[i]]), i => (s.cur === i ? 'cur' : s.a[i] !== '' ? 'path' : '')) + formula(s.f),
+  };
+  DEMOS['os-thrash'] = {
+    title: '會不會抖動：工作集相加和框數比',
+    ms: 3000,
+    presets: [{ label: '框夠用', W: [5, 8, 4], m: 20 }, { label: '框不夠', W: [5, 8, 4, 6], m: 20 }],
+    custom: { fields: [['W', '每個程序的 WSS', '5, 8, 4, 6'], ['m', '總框數 m', '20']], parse: v => { const W = ints(v.W, 'WSS'); if (W.length > 10) throw new Error('程序最多 10 個'); return { W, m: ints(v.m, '框數')[0] }; } },
+    code: ['D ← 所有程序的 WSS 相加', 'D ≤ m → 框夠用', 'D > m → 抖動', '      暫停一個程序，直到 D ≤ m'],
+    run({ W, m }) {
+      const st = [], off = []; let d = 0;
+      W.forEach((w, i) => { d += w; S(st, 1, `加上 P${i} 的工作集 ${w}，目前 D = ${d}。`, { d, cur: i, off, f: `D = ${W.slice(0, i + 1).join(' + ')} = <b>${d}</b>` }); });
+      if (d <= m) { S(st, 2, `D = ${d}，不超過 m = ${m}，不會抖動，還剩 ${m - d} 個框。`, { d, off, f: `${d} ≤ ${m}`, bad: false, mark: '結果' }); return st; }
+      S(st, 3, `D = ${d} 大於 m = ${m}，少 ${d - m} 個框，會發生抖動。`, { d, off, f: `${d} &gt; ${m}`, bad: true, mark: '抖動' });
+      for (let i = W.length - 1; i >= 0 && d > m; i--) { d -= W[i]; off.push(i); S(st, 4, `暫停 P${i}，把它的框讓出來，D = ${d}${d <= m ? `，已經不超過 ${m}，不再抖動` : '，還是太多，繼續暫停'}。這裡示範從最後一個開始停，實際上由作業系統挑選。`, { d, off, f: `D = <b>${d}</b>，m = ${m}`, bad: true, mark: `停 P${i}` }); }
+      return st;
+    },
+    view: (s, c) => grid(['程序', ...c.W.map((_, i) => 'P' + i)], [['WSS', ...c.W]], (_, j) => (s.off.includes(j) ? 'void' : j === s.cur ? 'cur' : '')) + `<div class="ls-now">D <span class="ls-chip${s.d > c.m ? ' hot' : ''}">${s.d}</span>　m <span class="ls-chip">${c.m}</span>${s.off.length ? `　暫停：${s.off.map(i => 'P' + i).join('、')}` : ''}</div>` + formula(s.f),
+  };
+  DEMOS['os-reach'] = {
+    title: 'TLB 涵蓋範圍',
+    ms: 3000,
+    presets: [{ label: '64 項、頁面 4 KB', n: 64, z: 4096 }, { label: '頁面改成 2 MB', n: 64, z: 2097152 }],
+    custom: { fields: [['n', 'TLB 項目數', '64'], ['z', '頁面大小', '4 KB']], parse: v => ({ n: ints(v.n, '項目數')[0], z: bytes(v.z, '頁面大小') }) },
+    code: ['TLB 每一項對應一頁', '涵蓋範圍 ← 項目數 × 頁面大小', '頁面變大 → 範圍變大，但內部碎片也變多'],
+    run({ n, z }) {
+      const st = [];
+      S(st, 1, `TLB 有 ${n} 項，每一項記一頁，一頁 ${size(z)}。`, { f: `${n} 項，每項 ${size(z)}` });
+      S(st, 2, `涵蓋範圍 = ${n} × ${size(z)} = ${size(n * z)}。程式只用這個範圍內的記憶體，就幾乎不會 TLB 沒命中。`, { f: `${n} × ${size(z)} = <b>${size(n * z)}</b>`, out: n * z, mark: '結果' });
+      S(st, 3, '想讓範圍變大，可以增加項目，或把頁面變大。頁面變大的缺點是內部碎片變多。', { f: `<b>${size(n * z)}</b>`, out: n * z });
+      return st;
+    },
+    view: s => formula(s.f),
+  };
+  DEMOS['os-array'] = {
+    title: '陣列走訪順序和缺頁次數',
+    presets: [{ label: '一列一列走', n: 4, row: true }, { label: '一欄一欄走', n: 4, row: false }],
+    custom: { fields: [['n', '縮小示範的邊長（2～6）', '5'], ['r', '走法（1 一列一列、2 一欄一欄）', '2']], parse: v => { const n = Number(v.n); if (![2, 3, 4, 5, 6].includes(n)) throw new Error('邊長請填 2 到 6'); if (!/^[12]$/.test(v.r.trim())) throw new Error('走法請填 1 或 2'); return { n, row: v.r.trim() === '1' }; } },
+    code: ['一列剛好放一頁，只有一個框', '要的那一列在框裡 → 命中', '不在 → 缺頁，換進那一列', '一列一列走：缺頁 ＝ 列數', '一欄一欄走：缺頁 ＝ 列數 × 欄數'],
+    run({ n, row }) {
+      const st = [], done = []; let fr = null, faults = 0;
+      S(st, 1, `陣列 ${n} × ${n}，每一列是一頁，記憶體只有一個框。這次${row ? '一列走完再走下一列' : '一欄走完再走下一欄'}。`, { fr, faults, done });
+      for (let a = 0; a < n; a++) for (let b = 0; b < n; b++) {
+        const [i, j] = row ? [a, b] : [b, a], hit = fr === i;
+        if (!hit) { fr = i; faults++; }
+        done.push([i, j, hit]);
+        S(st, hit ? 2 : 3, `讀 data[${i}][${j}]：${hit ? `第 ${i} 頁已經在框裡，命中` : `第 ${i} 頁不在框裡，缺頁，換進來（第 ${faults} 次）`}。`, { fr, faults, done, cur: [i, j] });
+      }
+      S(st, row ? 4 : 5, `一共缺頁 ${faults} 次。換成投影片的 128 × 128，${row ? '缺頁 128 次' : '缺頁 128 × 128 = 16,384 次'}。`, { fr, faults, done, mark: '結果', f: row ? `${n} 列 → <b>${n}</b> 次 ； 128 列 → <b>128</b> 次` : `${n} × ${n} = <b>${n * n}</b> 次 ； 128 × 128 = <b>16,384</b> 次` });
+      return st;
+    },
+    view: (s, c) => { const at = (i, j) => s.done.find(d => d[0] === i && d[1] === j); return grid(['', ...Array.from({ length: c.n }, (_, j) => `欄 ${j}`)], Array.from({ length: c.n }, (_, i) => [`頁 ${i}`, ...Array.from({ length: c.n }, (_, j) => { const d = at(i, j); return d ? (d[2] ? '✓' : '✗') : ''; })]), (i, j) => (s.cur && s.cur[0] === i && s.cur[1] === j ? 'cur' : s.fr === i ? 'path' : '')) + `<div class="ls-now">框裡是 <span class="ls-chip">${s.fr == null ? '空' : '頁 ' + s.fr}</span>　缺頁 <span class="ls-chip">${s.faults}</span>　（✗ 缺頁、✓ 命中）</div>` + formula(s.f); },
+  };
 }

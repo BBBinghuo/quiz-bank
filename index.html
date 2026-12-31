@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=LXGW+WenKai+TC:wght@400;700&family=Patrick+Hand&display=swap">
-<link rel="stylesheet" href="style.css?v=20261230">
+<link rel="stylesheet" href="style.css?v=20261231">
 </head>
 <body>
 <header class="topbar">
@@ -17,6 +17,7 @@
     <button data-tab="notes">重點</button>
     <button data-tab="import">匯入 / 查詢</button>
     <button data-tab="practice">刷題</button>
+    <button data-tab="exam">模擬考</button>
     <button data-tab="cards">答案卡</button>
     <button data-tab="settings">設定</button>
   </nav>
@@ -96,6 +97,11 @@
     <div id="practice-root"></div>
   </section>
 
+  <!-- 模擬考 -->
+  <section id="tab-exam" class="tab">
+    <div id="exam-root"></div>
+  </section>
+
   <!-- 答案卡 -->
   <section id="tab-cards" class="tab">
     <div id="cards-root"></div>
@@ -132,12 +138,13 @@
 </main>
 
 <div id="toast"></div>
-<script src="app.js?v=20261230"></script>
-<script src="trace.js?v=20261230"></script>
-<script src="lessons.js?v=20261230"></script>
-<script src="lessons-os.js?v=20261230"></script>
-<script src="recall.js?v=20261230"></script>
-<script src="slides.js?v=20261230"></script>
-<script src="cards.js?v=20261230"></script>
+<script src="app.js?v=20261231"></script>
+<script src="trace.js?v=20261231"></script>
+<script src="lessons.js?v=20261231"></script>
+<script src="lessons-os.js?v=20261231"></script>
+<script src="recall.js?v=20261231"></script>
+<script src="slides.js?v=20261231"></script>
+<script src="cards.js?v=20261231"></script>
+<script src="exam.js?v=20261231"></script>
 </body>
 </html>
