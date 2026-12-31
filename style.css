@@ -764,3 +764,21 @@ body.tr-open { overflow: hidden; }
 .rc-none { display: none; } .recall.empty .rc-none { display: block; }
 @media (max-width: 700px) { .note-body .rc-row { grid-template-columns: minmax(0, 1fr) auto; } .rc-q { grid-column: 1 / -1; } .rc-bar { position: static; } }
 .note-body .ls-body.wide .ls-table th, .note-body .ls-body.wide .ls-table td { min-width: 25px; padding: 5px 3px; } .note-body .ls-body.wide .ls-table th:first-child { white-space: nowrap; padding: 5px 6px; }
+
+/* ========== 模擬考（exam.js） ========== */
+.ex-bar { position: sticky; top: 62px; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; background: var(--card); border: 1.5px solid var(--border); border-radius: 10px; padding: 8px 14px; margin-bottom: 14px; box-shadow: var(--shadow); }
+.ex-bar .ls-chip.hot { color: var(--bad); }
+.ex-navd { flex: 1 1 100%; } .ex-navd summary { cursor: pointer; color: var(--accent); }
+.ex-nav { display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 5px; margin-top: 8px; }
+.ex-nav button { padding: 4px 0; font-size: .88em; }
+.ex-nav .on { background: var(--accent-soft); border-color: var(--accent); }
+.ex-nav .ok { background: var(--ok-soft); border-color: var(--ok); } .ex-nav .no { background: var(--bad-soft); border-color: var(--bad); }
+#ex-ask { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } #ex-ask:empty { display: none; }
+.ex-q, .ex-h { scroll-margin-top: 170px; } .ex-h { font-family: var(--hand); color: var(--red); margin: 22px 0 10px; }
+.ex-q.good { border-left: 5px solid var(--ok); } .ex-q.badq { border-left: 5px solid var(--bad); }
+.ex-q .fill-row { flex-wrap: wrap; } .ex-q .fill-row .muted { white-space: normal; } .ex-q .fill-input { flex: 1 1 180px; }
+.ex-ok { color: var(--ok); font-weight: 700; } .ex-no { color: var(--bad); font-weight: 700; }
+.ex-sol { margin-top: 10px; } .ex-sol > summary { cursor: pointer; color: var(--accent); font-weight: 700; } .ex-sol .ls-pre { display: none; }
+.ex-tips { font-size: .92em; padding-left: 1.3em; } .ex-his { border-collapse: collapse; } .ex-his th, .ex-his td { border: 1px solid var(--border); padding: 5px 12px; text-align: center; }
+.ex-q .result button { margin-left: 8px; font-size: .85em; padding: 3px 10px; }
+@media (max-width: 760px) { .ex-bar { top: 0; padding: 6px 10px; } }
